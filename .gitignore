@@ -8,9 +8,6 @@
 Leo Rover Files/**/Plots/
 Leo Rover Files/**/Workspace/*.mat
 
-# Pre-cleanup copies of the CPU pipeline scripts (git history replaces them).
-Leo Rover Files/**/_backup_before_cleanup/
-
 # OS / editor clutter
 desktop.ini
 Thumbs.db
