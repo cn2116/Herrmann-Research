@@ -14,9 +14,8 @@
 %   compute            - per run and node: cumulative CPU, rates, refinement
 %   style              - colours, theme detection, shared labels
 %   1-6                - one block per plot type
-%   local functions    - the maths (nodeSeries, refineCpu, refinedRates), the
-%                        shared figure builders (stairFigure, rateFigure) and
-%                        small drawing/saving helpers
+%   local functions    - the maths (nodeSeries, refineCpu, refinedRates)
+%                        and small drawing/saving helpers
 %
 % Terms used below:
 %   run        = one CSV log (one rover session)
@@ -81,14 +80,14 @@ for v = validPlots, want.(v{1}) = ismember(lower(v{1}), req); end
 % The %CPU refinement is only needed by the rate-based plots (not the stairs),
 % so it is skipped when only stair plots are requested.
 needRefine = want.nodeRate || want.sessionRate || want.capacity || want.ratio;
-% qz = everything refineCpu needs about the log's resolution: ps quantises
-% %CPU so the true value lies in [pcpu - dLo, pcpu + dHi); ts = timestamp
-% resolution (s).
-switch lower(char(pcpuQuant))
+% qz describes how ps quantises %CPU: the true value lies in
+% [pcpu - dLo, pcpu + dHi). Used by refineCpu.
+switch lower(char(pcpuQuant))       % true %CPU in [pcpu - dLo, pcpu + dHi)
     case 'floor', qz = struct('dLo', 0,    'dHi', 0.1);
     case 'round', qz = struct('dLo', 0.05, 'dHi', 0.05);
     otherwise, error('plotRos2Procs:pcpuQuant', 'pcpuQuant must be ''floor'' or ''round''.');
 end
+% Timestamp resolution also goes into qz so refineCpu gets everything in one struct.
 qz.ts = stampRes_s;
 
 %% ------------------------------------------------------------------ load
@@ -114,8 +113,9 @@ nRuns  = numel(labels);
 % lack it, so count the nonzero entries of the zero-padded timedata instead.
 if isfield(M0, 'ncoll'), ncoll = M0.ncoll(:); else, ncoll = sum(M0.timedata > 0, 2); end
 
-% Node selection: sel(i) = true if node i should be plotted. sfx is a
-% filename suffix that marks session figures made from a subset of nodes.
+% node selection
+% sel(i) = true if node i should be plotted. sfx is a filename suffix that
+% marks session figures made from a subset of nodes.
 if isempty(nodeFilter)
     sel = true(nNodes, 1);  sfx = '';
 else
@@ -150,10 +150,11 @@ for r = 1:nRuns
     t = M0.timedata(r, 1:ncoll(r));  E{r} = t(:) - t(1);  e = E{r};
     % D = this run's ROS rows: [dc, cpu_s, pid, nodeIdx, pcpu, rss_kb].
     D = data{r};
-    inRun = unique(D(:,4)).';                     % nodes that appear in this run
+    % Nodes that appear in this run.
+    inRun = unique(D(:,4)).';
     % Nodes to compute: the selected ones, or all of them if the capacity
     % plot is wanted (it shows unselected nodes as "rest of ROS2").
-    todo  = inRun(sel(inRun) | want.capacity);
+    todo  = inRun(sel(inRun) | want.capacity);    % capacity needs every node
     fprintf('\n%s: %d collections over %.0f s, %d nodes\n', labels{r}, numel(e), e(end), numel(inRun));
     % Counters for the refinement summary line printed after the node loop.
     nClipAll = 0;  nSightAll = 0;  nFbAll = 0;  nPidAll = 0;
@@ -187,18 +188,20 @@ for r = 1:nRuns
     % Capacity plot also needs the non-ROS processes that the logger saw
     % ("other, visible"): refine them the same way, as one combined series.
     if want.capacity
-        % O = [dc cpu pid pcpu] (0x4 if the run had no non-ROS rows): split it
-        % by PID and refine all of them together (one summed series for "other").
         O = other{r};
+        % Guarantee a 0x4 matrix even if the run had no non-ROS rows.
         if isempty(O), O = zeros(0, 4); end
+        % O is already [dc cpu pid pcpu]: split it by PID and refine all of
+        % them together (one summed series for "other").
         [~, smO, ~, ~, infoO] = refinedRates(pidList(O), e, smoothWin_s, qz);
         smO(isnan(smO)) = 0;                % not in the top 40 = not counted
         oth{r} = smO;
         fprintf('  other, visible: %d non-ROS PIDs, %d TIME-based\n', numel(infoO), ...
             nnz([infoO.fallback]));
     end
-    % Session summary (TIME-based), per node: number of PIDs, total TIME, and
-    % average share of the whole rover (TIME / session length / number of cores).
+    % session summary (TIME-based)
+    % Per node: number of PIDs, total TIME, and average share of the whole
+    % rover (TIME / session length / number of cores).
     dT = e(end) - e(1);  nc = nCores.(device{r});
     fprintf('  %-26s %5s %8s %10s\n', 'node', 'PIDs', 'TIME (s)', '% of rover');
     for idx = todo
@@ -264,13 +267,25 @@ if want.nodeStair
         % Runs in which this node was computed (non-empty cells).
         rr = find(~cellfun(@isempty, ser(:, idx))).';
         if isempty(rr), continue, end
+        fig = figure('Name', ['Cumulative CPU - ' nodes{idx}]);
+        ax = axes(fig);  hold(ax, 'on')
+        for r = rr
+            s = ser{r, idx};
+            % x = elapsed time of each sighting, y = CPU since first sighting.
+            % stairs holds the value flat until the next sighting.
+            stairs(ax, E{r}(s.dc), s.cum, 'Color', col(r), 'LineWidth', 1.2, 'Marker', '.', ...
+                'MarkerSize', 8, 'DisplayName', labels{r});
+        end
+        hold(ax, 'off');  grid(ax, 'on')
+        title(ax, "CPU accumulated since each PID's first sighting: " + nodes{idx}, 'Interpreter', 'none')
         % Subtitle notes whether the node ran as one PID or several (e.g.
         % restarted), in which case the PIDs' curves are summed.
         nP = cellfun(@(s) s.nP, ser(rr, idx));
         if max(nP) == 1, note = 'one PID per run'; else, note = sprintf('%d-%d PIDs per run, summed', min(nP), max(nP)); end
-        fig = stairFigure({'Name', ['Cumulative CPU - ' nodes{idx}]}, E(rr), ser(rr, idx), col(rr.'), ...
-            labels(rr), nodes{idx}, [note '; dots = sightings, held flat between them; lines end at last sighting'], ...
-            'southeast', xlab);
+        subtitle(ax, [note '; dots = sightings, held flat between them; lines end at last sighting'], ...
+            'Interpreter', 'none')
+        xlabel(ax, xlab);  ylabel(ax, "CPU time since first sighting (s)")
+        legend(ax, 'show', 'Location', 'southeast', 'Interpreter', 'none');
         % Saved to Plots\<exp>\<node>\<node>_stair.png
         if saveFigures, savePng(fig, fullfile(outDir, safeName(nodes{idx})), [safeName(nodes{idx}) '_stair']); nSaved = nSaved + 1; end
     end
@@ -283,10 +298,21 @@ if want.nodeRate
     for idx = selIdx
         rr = find(~cellfun(@isempty, ser(:, idx))).';
         if isempty(rr), continue, end
+        % Same y limit on every tile so runs are comparable.
+        yMax = rateAxisMax(ser(rr, idx));
         % Up to 4 tiles per row; the figure grows with the number of tiles.
-        ncol = min(4, numel(rr));  nrow = ceil(numel(rr) / ncol);
-        fig = rateFigure(['CPU rate - ' nodes{idx}], [100 100 780 + 340*(ncol-1) 480 + 260*(nrow-1)], ...
-            [nrow ncol], nodes{idx}, rateSub, E(rr), ser(rr, idx), labels(rr), sty, xlab);
+        nc = min(4, numel(rr));
+        fig = figure('Name', ['CPU rate - ' nodes{idx}], 'Position', [100 100 780 + 340*(nc-1) 480 + 260*(ceil(numel(rr)/nc)-1)]);
+        tl = tiledlayout(fig, ceil(numel(rr)/nc), nc, 'TileSpacing', 'compact', 'Padding', 'compact');
+        title(tl, "Interval-average CPU rate between sightings: " + nodes{idx}, 'Interpreter', 'none')
+        subtitle(tl, rateSub, 'Interpreter', 'none')
+        xlabel(tl, xlab);  ylabel(tl, "CPU s per elapsed s")
+        for r = rr
+            ax = nexttile(tl);
+            % Bars, refined lines, band and lifetime average (see drawRateTile).
+            drawRateTile(ax, E{r}, ser{r, idx}, yMax, sty);
+            title(ax, labels{r}, 'Interpreter', 'none')
+        end
         if saveFigures, savePng(fig, fullfile(outDir, safeName(nodes{idx})), [safeName(nodes{idx}) '_rate']); nSaved = nSaved + 1; end
     end
 end
@@ -307,24 +333,42 @@ for r = 1:nRuns
     % ------------------------------------- 3. session_<label>_stair.png
     % Like plot 1, but every node of this run on one axes.
     if want.sessionStair
+        fig = figure('Name', ['Cumulative CPU - ' lab], 'Position', [100 100 1000 520]);
+        ax = axes(fig);  hold(ax, 'on')
+        for j = 1:numel(shown)
+            s = ser{r, shown(j)};
+            stairs(ax, e(s.dc), s.cum, 'Color', col(j), 'LineWidth', 1.2, 'Marker', '.', ...
+                'MarkerSize', 8, 'DisplayName', nodes{shown(j)});
+        end
+        hold(ax, 'off');  grid(ax, 'on')
+        title(ax, "CPU accumulated since each PID's first sighting: " + lab, 'Interpreter', 'none')
+        subtitle(ax, sprintf('%d nodes, PIDs summed per node; dots = sightings, held flat between them', ...
+            numel(shown)), 'Interpreter', 'none')
+        xlabel(ax, xlab);  ylabel(ax, "CPU time since first sighting (s)")
         % Legend outside the axes: there can be many nodes.
-        fig = stairFigure({'Name', ['Cumulative CPU - ' lab], 'Position', [100 100 1000 520]}, ...
-            repmat({e}, 1, numel(shown)), ser(r, shown), col((1:numel(shown)).'), nodes(shown), lab, ...
-            sprintf('%d nodes, PIDs summed per node; dots = sightings, held flat between them', numel(shown)), ...
-            'eastoutside', xlab);
+        legend(ax, 'show', 'Location', 'eastoutside', 'Interpreter', 'none');
         if saveFigures, savePng(fig, sesDir, ['session_' lab '_stair' sfx]); nSaved = nSaved + 1; end
     end
 
     % -------------------------------------- 4. session_<label>_rate.png
     % Like plot 2, but one tile per node of this run (sorted by total CPU).
     if want.sessionRate
-        % Grid of up to 4 columns; height capped at 880 px. Tile title = node
-        % name and its total TIME in seconds.
-        ncol = min(4, numel(shown));  nrow = ceil(numel(shown) / ncol);
-        fig = rateFigure(['CPU rate - ' lab], [60 60 330*ncol + 200 min(880, 190*nrow + 150)], [nrow ncol], lab, ...
-            [rateSub(1:2), {[rateSub{3} '; tiles sorted by total CPU (TIME s in brackets)']}], ...
-            repmat({e}, 1, numel(shown)), ser(r, shown), ...
-            arrayfun(@(i) sprintf('%s (%g s)', nodes{i}, ser{r, i}.total), shown, 'UniformOutput', false), sty, xlab);
+        % Shared y limit across all node tiles.
+        yMax = rateAxisMax(ser(r, shown));
+        % Grid of up to 4 columns; height capped at 880 px.
+        nt = numel(shown);  ncol = min(4, nt);  nrow = ceil(nt / ncol);
+        fig = figure('Name', ['CPU rate - ' lab], 'Position', [60 60 330*ncol + 200 min(880, 190*nrow + 150)]);
+        tl = tiledlayout(fig, nrow, ncol, 'TileSpacing', 'compact', 'Padding', 'compact');
+        title(tl, "Interval-average CPU rate between sightings: " + lab, 'Interpreter', 'none')
+        subtitle(tl, [rateSub(1:2), {[rateSub{3} '; tiles sorted by total CPU (TIME s in brackets)']}], ...
+            'Interpreter', 'none')
+        xlabel(tl, xlab);  ylabel(tl, "CPU s per elapsed s")
+        for j = 1:nt
+            ax = nexttile(tl);
+            drawRateTile(ax, e, ser{r, shown(j)}, yMax, sty);
+            % Tile title: node name and its total TIME in seconds.
+            title(ax, sprintf('%s (%g s)', nodes{shown(j)}, ser{r, shown(j)}.total), 'Interpreter', 'none')
+        end
         if saveFigures, savePng(fig, sesDir, ['session_' lab '_rate' sfx]); nSaved = nSaved + 1; end
     end
 
@@ -345,19 +389,20 @@ for r = 1:nRuns
         tPid = @(ii) sum(cellfun(@(s) s.nP,    ser(r, ii)));
         tRef = @(ii) sum(cellfun(@(s) s.refTotal, ser(r, ii)));
         % Build the stack layers, their names, colours and, for the bar
-        % chart, which node indices each layer covers (barIdx): every shown
-        % node in colour, in the order of shown.
-        [~, o] = ismember(shown, has);
-        layers = smAll(:, o);  names = nodes(shown(:));  colors = col((1:numel(shown)).');
-        barIdx = num2cell(shown);
-        if ~isempty(sfx)
-            % nodeFilter in use: unselected nodes are lumped into one gray
-            % "rest of ROS2" layer at the bottom, under the selection.
+        % chart, which node indices each layer covers (barIdx).
+        if isempty(sfx)                                 % every node in colour
+            [~, o] = ismember(shown, has);  layers = smAll(:, o);
+            names = nodes(shown);  colors = cell2mat(arrayfun(col, (1:numel(shown)).', 'UniformOutput', false));
+            barIdx = num2cell(shown);
+        else                                            % rest of ROS2 (gray) under the selection
+            % Unselected nodes are lumped into one gray "rest of ROS2" layer
+            % at the bottom; the selected nodes are stacked on top in colour.
             rest = setdiff(has, shown);
-            layers = [sum(smAll(:, ismember(has, rest)), 2), layers];
-            names  = [{'rest of ROS2'}; names];
-            colors = [0.55 0.55 0.55; colors];
-            barIdx = [{rest}, barIdx];
+            [~, o] = ismember(shown, has);
+            layers = [sum(smAll(:, ismember(has, rest)), 2), smAll(:, o)];
+            names  = [{'rest of ROS2'}; nodes(shown(:))];
+            colors = [0.55 0.55 0.55; cell2mat(arrayfun(col, (1:numel(shown)).', 'UniformOutput', false))];
+            barIdx = [{rest}, num2cell(shown)];
         end
         % Top layer: non-ROS processes seen in the log (light gray).
         layers = [layers, oth{r} * 100 / nc];
@@ -499,8 +544,9 @@ function S = nodeSeries(D, e, idx)
     n = numel(e);
     % This node's rows, reduced to [dc cpu pid pcpu] and split by PID.
     S.P = pidList(D(D(:,4) == idx, [1 2 3 5]));
-    % nP = number of PIDs, dc = collections where ANY of the node's PIDs was seen.
-    S.nP = numel(S.P);  S.dc = unique(D(D(:,4) == idx, 1));
+    % nP = number of PIDs, pids = their ids, dc = collections where ANY of
+    % the node's PIDs was seen.
+    S.nP = numel(S.P);  S.pids = [S.P.pid];  S.dc = unique(D(D(:,4) == idx, 1));
     % held = summed cumulative CPU at every collection; rate / life / nBr are
     % per interval (n-1 of them); nBr counts PIDs bracketing each interval.
     held = zeros(n, 1);  rate = zeros(n-1, 1);  life = rate;  nBr = rate;  S.total = 0;
@@ -534,7 +580,7 @@ function S = nodeSeries(D, e, idx)
     S.rate = rate;  S.life = life;  S.cover = nBr / max(S.nP, 1);
 end
 
-function [cpu, a, R] = refineCpu(t, time_s, pcpu, qz)
+function [cpu, err, a, R] = refineCpu(t, time_s, pcpu, qz)
 % Sharper CPU time of one PID. t = sighting times since its first sighting.
 % ps %CPU = 100*CPU/age, cut to 0.1: the true value is in
 % [pcpu - qz.dLo, pcpu + qz.dHi) (procps truncates: dLo = 0, dHi = 0.1), and
@@ -551,9 +597,7 @@ function [cpu, a, R] = refineCpu(t, time_s, pcpu, qz)
 % nondecreasing fit exists, or if the refined error reaches 0.5 s (no sharper
 % than TIME: an old PID, or an idle one whose age is barely bounded). Per
 % PID, not per row: mixing the two estimates would put false steps into its
-% rate. a = age at first sighting (NaN on fallback); R.e0 = half-width of
-% each row's box; R.da = +/- on a; R.nClip = rows whose %CPU box was cut by
-% TIME or by monotonicity; R.fallback / R.reason = whether and why it fell back.
+% rate. R.nClip = rows whose %CPU box was cut by TIME or by monotonicity.
     % pLo..pHi = range the true %CPU can be in at each sighting.
     n = numel(time_s);  pLo = pcpu - qz.dLo;  pHi = pcpu + qz.dHi;
     % Per-sighting lower / upper bounds on the age at first sighting (the
@@ -569,7 +613,7 @@ function [cpu, a, R] = refineCpu(t, time_s, pcpu, qz)
     else,                  R.reason = '';
     end
     % Default (fallback) answer: middle of TIME's whole-second step, +/- 0.5 s.
-    cpu = time_s + 0.5;  R.e0 = 0.5 * ones(n, 1);  R.nClip = 0;  a = NaN;  da = 0;
+    cpu = time_s + 0.5;  err = 0.5 * ones(n, 1);  R.e0 = err;  R.nClip = 0;  a = NaN;  da = 0;
     if isempty(R.reason)
         % Age estimate = middle of the feasible range, +/- half its width;
         % age at each sighting = a + time since first sighting.
@@ -585,14 +629,14 @@ function [cpu, a, R] = refineCpu(t, time_s, pcpu, qz)
         if any(Lm > Um)
             R.reason = 'no nondecreasing fit';
         else
-            % e0 = half-width of each box; the refined error adds the effect
-            % of the age uncertainty da on CPU (d CPU / d age = %CPU / 100).
-            e0 = (Um - Lm) / 2;
-            if max(e0 + pcpu * da / 100) >= 0.5
+            % e0 = half-width of each box; ee adds the effect of the age
+            % uncertainty da on CPU (d CPU / d age = %CPU / 100).
+            e0 = (Um - Lm) / 2;  ee = e0 + pcpu * da / 100;
+            if max(ee) >= 0.5
                 R.reason = 'refined error >= 0.5 s';
             else
                 % Accept: CPU = centre of each box.
-                cpu = (Lm + Um) / 2;  R.e0 = e0;
+                cpu = (Lm + Um) / 2;  err = ee;  R.e0 = e0;
                 % Count rows where TIME or monotonicity narrowed the %CPU box.
                 R.nClip = nnz(Lm > bLo | Um < bHi);
             end
@@ -623,7 +667,7 @@ function [thin, sm, smErr, refTotal, info] = refinedRates(P, e, W, qz)
     for p = 1:numel(P)
         dc = P(p).dc;
         % Refine this PID's CPU at its sightings (times relative to its first).
-        [cpu, a, R] = refineCpu(e(dc) - e(dc(1)), P(p).time, P(p).pcpu, qz);
+        [cpu, ~, a, R] = refineCpu(e(dc) - e(dc(1)), P(p).time, P(p).pcpu, qz);
         info(end+1) = struct('pid', P(p).pid, 'a', a, 'da', R.da, 'nClip', R.nClip, ...
             'n', numel(dc), 'fallback', R.fallback, 'reason', R.reason); %#ok<AGROW>
         % A single sighting gives no rate.
@@ -668,14 +712,16 @@ function drawRateTile(ax, e, s, yMax, sty)
     % TIME-based rate bars: light blue for partial, blue for full.
     drawBars(ax, x0(part),  x1(part),  s.rate(part), sty.partial, 1, sty.edge);
     drawBars(ax, x0(full),  x1(full),  s.rate(full), sty.bar,     1, sty.edge);
-    % Refined layers (always present here: rate plots set needRefine).
-    % +/- band around the moving average.
-    drawBand(ax, mid, s.sm - s.smErr, s.sm + s.smErr, ~isnan(s.sm), sty.refined, 0.3);
-    % Thin refined rate as steps (last value repeated to close the step).
-    stairs(ax, [x0; x1(end)], [s.thin; s.thin(end)], 'Color', sty.refined, 'LineWidth', 0.6);
-    % Thick moving average and dashed lifetime average.
-    plot(ax, mid, s.sm, '-', 'Color', sty.refined, 'LineWidth', 2.2);
-    plot(ax, mid, s.life, '--', 'Color', sty.life, 'LineWidth', 1.1);
+    % Refined layers exist only if the refinement was run (needRefine).
+    if isfield(s, 'sm')
+        % +/- band around the moving average.
+        drawBand(ax, mid, s.sm - s.smErr, s.sm + s.smErr, ~isnan(s.sm), sty.refined, 0.3);
+        % Thin refined rate as steps (last value repeated to close the step).
+        stairs(ax, [x0; x1(end)], [s.thin; s.thin(end)], 'Color', sty.refined, 'LineWidth', 0.6);
+        % Thick moving average and dashed lifetime average.
+        plot(ax, mid, s.sm, '-', 'Color', sty.refined, 'LineWidth', 2.2);
+        plot(ax, mid, s.life, '--', 'Color', sty.life, 'LineWidth', 1.1);
+    end
     hold(ax, 'off')
     if e(end) > 0, xlim(ax, [0 e(end)]); end
     ylim(ax, [0 yMax]);  box(ax, 'on');  grid(ax, 'on')
@@ -683,44 +729,16 @@ end
 
 function y = rateAxisMax(S)
 % Shared y limit: largest bar / refined value, up to the next 0.1, >= 0.5.
-    % Per series: max over TIME rate, thin refined rate and top of the band.
-    v = cellfun(@(s) max([0; s.rate(:); s.thin(:); s.sm(:) + s.smErr(:)], [], 'omitnan'), S);
+    % Per series: max over TIME rate, thin refined rate and top of the band
+    % (getOr returns 0 for fields that don't exist, i.e. no refinement).
+    v = cellfun(@(s) max([0; s.rate(:); getOr(s, 'thin'); getOr(s, 'sm') + getOr(s, 'smErr')], [], 'omitnan'), S);
     % Round up to 0.1 (the -1e-9 stops e.g. 0.3 rounding up to 0.4).
     y = max(0.5, ceil(10 * max(v) - 1e-9) / 10);
 end
 
-function fig = stairFigure(figArgs, x, S, colors, names, ttl, sub, legLoc, xlab)
-% Cumulative-CPU figure (plots 1 and 3): one stair line per series S{j}, at
-% its sightings x{j}(S{j}.dc), held flat until the next sighting.
-% colors(j,:) / names{j} = line colour / legend entry; ttl ends the title.
-    fig = figure(figArgs{:});
-    ax = axes(fig);  hold(ax, 'on')
-    for j = 1:numel(S)
-        stairs(ax, x{j}(S{j}.dc), S{j}.cum, 'Color', colors(j,:), 'LineWidth', 1.2, 'Marker', '.', ...
-            'MarkerSize', 8, 'DisplayName', names{j});
-    end
-    hold(ax, 'off');  grid(ax, 'on')
-    title(ax, "CPU accumulated since each PID's first sighting: " + ttl, 'Interpreter', 'none')
-    subtitle(ax, sub, 'Interpreter', 'none')
-    xlabel(ax, xlab);  ylabel(ax, "CPU time since first sighting (s)")
-    legend(ax, 'show', 'Location', legLoc, 'Interpreter', 'none');
-end
-
-function fig = rateFigure(name, pos, tiles, ttl, sub, x, S, tileTitles, sty, xlab)
-% CPU-rate figure (plots 2 and 4): a tiles(1) x tiles(2) layout with one
-% drawRateTile per series S{j} (x{j} = its run's elapsed times), titled
-% tileTitles{j}. Every tile gets the same y limit so they are comparable.
-    yMax = rateAxisMax(S);
-    fig = figure('Name', name, 'Position', pos);
-    tl = tiledlayout(fig, tiles(1), tiles(2), 'TileSpacing', 'compact', 'Padding', 'compact');
-    title(tl, "Interval-average CPU rate between sightings: " + ttl, 'Interpreter', 'none')
-    subtitle(tl, sub, 'Interpreter', 'none')
-    xlabel(tl, xlab);  ylabel(tl, "CPU s per elapsed s")
-    for j = 1:numel(S)
-        ax = nexttile(tl);
-        drawRateTile(ax, x{j}, S{j}, yMax, sty);
-        title(ax, tileTitles{j}, 'Interpreter', 'none')
-    end
+function v = getOr(s, f)
+% s.(f) as a column if the field exists, else 0.
+    if isfield(s, f), v = s.(f)(:); else, v = 0; end
 end
 
 function drawBars(ax, x0, x1, h, color, alpha, edgeColor)
