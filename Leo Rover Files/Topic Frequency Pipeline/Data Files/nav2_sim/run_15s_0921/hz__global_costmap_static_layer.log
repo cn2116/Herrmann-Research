@@ -1,0 +1,9 @@
+WARNING: topic [/global_costmap/static_layer] does not appear to be published yet
+average rate: 0.500
+	min: 1.998s max: 1.999s std dev: 0.00055s window: 2
+average rate: 0.500
+	min: 1.998s max: 2.000s std dev: 0.00085s window: 3
+average rate: 0.500
+	min: 1.998s max: 2.000s std dev: 0.00077s window: 4
+average rate: 0.500
+	min: 1.998s max: 2.002s std dev: 0.00117s window: 5

@@ -1,0 +1,14 @@
+average rate: 1.127
+	min: 0.814s max: 1.027s std dev: 0.09848s window: 3
+average rate: 0.817
+	min: 0.814s max: 2.231s std dev: 0.58821s window: 4
+average rate: 0.817
+	min: 0.814s max: 2.231s std dev: 0.52611s window: 5
+average rate: 0.818
+	min: 0.814s max: 2.231s std dev: 0.48027s window: 6
+average rate: 0.913
+	min: 0.600s max: 2.231s std dev: 0.47402s window: 8
+average rate: 0.982
+	min: 0.600s max: 2.231s std dev: 0.45394s window: 10
+average rate: 0.901
+	min: 0.600s max: 2.231s std dev: 0.52182s window: 11

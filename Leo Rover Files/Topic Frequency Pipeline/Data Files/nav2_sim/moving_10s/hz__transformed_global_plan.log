@@ -1,0 +1,15 @@
+WARNING: topic [/transformed_global_plan] does not appear to be published yet
+average rate: 3.806
+	min: 0.049s max: 0.902s std dev: 0.36923s window: 4
+average rate: 11.694
+	min: 0.046s max: 0.902s std dev: 0.17031s window: 24
+average rate: 14.509
+	min: 0.046s max: 0.902s std dev: 0.12564s window: 45
+average rate: 15.902
+	min: 0.045s max: 0.902s std dev: 0.10413s window: 66
+average rate: 16.688
+	min: 0.045s max: 0.902s std dev: 0.09138s window: 86
+average rate: 17.255
+	min: 0.045s max: 0.902s std dev: 0.08203s window: 107
+average rate: 17.658
+	min: 0.045s max: 0.902s std dev: 0.07506s window: 128

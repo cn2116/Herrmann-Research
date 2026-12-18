@@ -1,0 +1,21 @@
+WARNING: topic [/behavior_tree_log] does not appear to be published yet
+average rate: 1.938
+	min: 0.021s max: 1.011s std dev: 0.49483s window: 2
+average rate: 1.943
+	min: 0.020s max: 1.011s std dev: 0.49411s window: 4
+average rate: 1.946
+	min: 0.020s max: 1.011s std dev: 0.49309s window: 6
+average rate: 1.947
+	min: 0.018s max: 1.011s std dev: 0.49363s window: 8
+average rate: 1.949
+	min: 0.018s max: 1.011s std dev: 0.49264s window: 10
+average rate: 1.952
+	min: 0.009s max: 1.011s std dev: 0.49394s window: 12
+average rate: 1.950
+	min: 0.009s max: 1.011s std dev: 0.49404s window: 14
+average rate: 1.874
+	min: 0.007s max: 1.011s std dev: 0.48755s window: 17
+average rate: 1.883
+	min: 0.007s max: 1.011s std dev: 0.48894s window: 19
+average rate: 1.802
+	min: 0.007s max: 1.011s std dev: 0.48777s window: 20

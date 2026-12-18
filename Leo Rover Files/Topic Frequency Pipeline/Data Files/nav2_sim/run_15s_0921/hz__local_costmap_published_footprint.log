@@ -1,0 +1,21 @@
+WARNING: topic [/local_costmap/published_footprint] does not appear to be published yet
+average rate: 4.987
+	min: 0.199s max: 0.204s std dev: 0.00146s window: 7
+average rate: 4.999
+	min: 0.196s max: 0.204s std dev: 0.00156s window: 13
+average rate: 5.000
+	min: 0.194s max: 0.204s std dev: 0.00205s window: 19
+average rate: 4.998
+	min: 0.194s max: 0.204s std dev: 0.00186s window: 24
+average rate: 5.000
+	min: 0.194s max: 0.204s std dev: 0.00171s window: 30
+average rate: 4.998
+	min: 0.194s max: 0.204s std dev: 0.00164s window: 35
+average rate: 5.000
+	min: 0.194s max: 0.204s std dev: 0.00157s window: 41
+average rate: 5.000
+	min: 0.194s max: 0.204s std dev: 0.00154s window: 46
+average rate: 5.000
+	min: 0.194s max: 0.204s std dev: 0.00160s window: 52
+average rate: 5.000
+	min: 0.194s max: 0.204s std dev: 0.00153s window: 58

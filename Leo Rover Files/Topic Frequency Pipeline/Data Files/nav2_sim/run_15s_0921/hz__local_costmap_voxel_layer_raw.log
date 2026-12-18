@@ -1,0 +1,21 @@
+WARNING: topic [/local_costmap/voxel_layer_raw] does not appear to be published yet
+average rate: 1.666
+	min: 0.600s max: 0.601s std dev: 0.00049s window: 3
+average rate: 1.666
+	min: 0.599s max: 0.602s std dev: 0.00098s window: 5
+average rate: 1.667
+	min: 0.598s max: 0.602s std dev: 0.00110s window: 7
+average rate: 1.666
+	min: 0.598s max: 0.602s std dev: 0.00107s window: 9
+average rate: 1.667
+	min: 0.598s max: 0.602s std dev: 0.00107s window: 11
+average rate: 1.666
+	min: 0.598s max: 0.602s std dev: 0.00107s window: 13
+average rate: 1.667
+	min: 0.598s max: 0.602s std dev: 0.00117s window: 15
+average rate: 1.667
+	min: 0.598s max: 0.602s std dev: 0.00115s window: 17
+average rate: 1.667
+	min: 0.598s max: 0.602s std dev: 0.00110s window: 19
+average rate: 1.667
+	min: 0.598s max: 0.602s std dev: 0.00105s window: 21

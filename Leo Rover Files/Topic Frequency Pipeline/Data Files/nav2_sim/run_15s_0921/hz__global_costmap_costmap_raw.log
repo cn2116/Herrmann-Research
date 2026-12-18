@@ -1,0 +1,9 @@
+WARNING: topic [/global_costmap/costmap_raw] does not appear to be published yet
+average rate: 0.500
+	min: 1.997s max: 2.002s std dev: 0.00288s window: 2
+average rate: 0.500
+	min: 1.997s max: 2.002s std dev: 0.00255s window: 3
+average rate: 0.500
+	min: 1.997s max: 2.002s std dev: 0.00226s window: 4
+average rate: 0.500
+	min: 1.997s max: 2.002s std dev: 0.00205s window: 5

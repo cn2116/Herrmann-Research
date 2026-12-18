@@ -1,0 +1,15 @@
+WARNING: topic [/cmd_vel_nav] does not appear to be published yet
+average rate: 20.003
+	min: 0.000s max: 0.340s std dev: 0.06839s window: 21
+average rate: 19.963
+	min: 0.000s max: 0.340s std dev: 0.04839s window: 42
+average rate: 20.017
+	min: 0.000s max: 0.340s std dev: 0.03955s window: 63
+average rate: 20.012
+	min: 0.000s max: 0.340s std dev: 0.03448s window: 83
+average rate: 17.365
+	min: 0.000s max: 0.853s std dev: 0.08643s window: 99
+average rate: 17.772
+	min: 0.000s max: 0.853s std dev: 0.07856s window: 120
+average rate: 18.055
+	min: 0.000s max: 0.853s std dev: 0.07251s window: 141

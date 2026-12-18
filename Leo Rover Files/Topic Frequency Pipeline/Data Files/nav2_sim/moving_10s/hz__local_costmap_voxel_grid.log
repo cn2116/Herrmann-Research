@@ -1,0 +1,9 @@
+WARNING: topic [/local_costmap/voxel_grid] does not appear to be published yet
+average rate: 5.028
+	min: 0.195s max: 0.205s std dev: 0.00324s window: 7
+average rate: 5.016
+	min: 0.195s max: 0.205s std dev: 0.00263s window: 13
+average rate: 5.011
+	min: 0.193s max: 0.207s std dev: 0.00334s window: 18
+average rate: 5.000
+	min: 0.192s max: 0.208s std dev: 0.00412s window: 24

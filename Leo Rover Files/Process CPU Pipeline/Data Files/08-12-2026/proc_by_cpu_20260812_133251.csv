@@ -1,0 +1,1641 @@
+timestamp,pid,ppid,pcpu,pmem,rss_kb,vsz_kb,time,comm,args
+12-08-26 13:32,1983,1979,100,0,3584,8268,0,ps,ps -eo
+12-08-26 13:32,756,651,7.4,0.8,34928,1832516,12,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:32,822,650,7.2,2.4,98588,2521524,11,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:32,830,650,4.5,1.7,72360,948628,7,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:32,824,650,2.7,0.8,33792,899336,4,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:32,826,650,2.5,0.8,34944,902436,4,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:32,823,650,2.5,1.9,81400,956856,4,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:32,825,650,2.2,0.8,34304,900876,3,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:32,650,605,1.4,1.9,79532,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:32,827,650,1.2,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:32,820,650,1.1,0.8,34176,827360,1,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:32,829,650,1,1.6,66948,941900,1,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:32,828,650,0.9,1.9,80740,1147684,1,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:32,821,650,0.9,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:32,627,611,0.7,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:32,355,2,0.7,0,0,0,1,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:32,1133,1075,0.5,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:32,1,0,0.5,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:32,1129,1075,0.5,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:32,1325,1075,0.3,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:32,651,605,0.2,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:32,225,1,0.2,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:32,1201,1075,0.2,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:32,670,628,0.2,0.4,16944,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:32,1130,1075,0.2,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:32,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:32,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:32,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:32,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:32,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:32,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:32,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:32,50,2,0.1,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:32,1132,1075,0.1,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:32,1223,1075,0.1,0.9,40128,278132,0,nm-tray,/usr/bin/nm-tray 
+12-08-26 13:32,471,1,0.1,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:32,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:32,56,2,0,0,0,0,0,kworker/0:1H-mm,[kworker/0:1H-mmc_complete] 
+12-08-26 13:32,11,2,0,0,0,0,0,kworker/u8:0-v3,[kworker/u8:0-v3d_render] 
+12-08-26 13:32,23,2,0,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:32,2022,1979,100,0,3584,8268,0,ps,ps -eo
+12-08-26 13:32,756,651,7.6,0.8,34928,1832516,12,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:32,822,650,7.3,2.4,98416,2529796,12,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:32,830,650,4.5,1.7,72360,948628,7,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:32,824,650,2.7,0.8,33792,899336,4,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:32,826,650,2.5,0.8,34944,902436,4,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:32,823,650,2.5,1.9,81400,956856,4,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:32,825,650,2.2,0.8,34304,900876,3,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:32,650,605,1.4,1.9,79532,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:32,827,650,1.2,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:32,820,650,1.1,0.8,34176,827360,1,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:32,829,650,1,1.6,66948,941900,1,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:32,828,650,0.9,1.9,80740,1147684,1,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:32,821,650,0.9,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:32,355,2,0.7,0,0,0,1,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:32,627,611,0.7,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:32,1133,1075,0.5,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:32,1,0,0.5,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:32,1129,1075,0.5,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:32,1979,1328,0.3,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:32,1325,1075,0.2,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:32,670,628,0.2,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:32,651,605,0.2,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:32,225,1,0.2,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:32,1201,1075,0.2,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:32,1130,1075,0.2,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:32,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:32,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:32,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:32,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:32,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:32,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:32,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:32,50,2,0.1,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:32,1132,1075,0.1,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:32,1223,1075,0.1,0.9,40128,278132,0,nm-tray,/usr/bin/nm-tray 
+12-08-26 13:32,471,1,0.1,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:32,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:32,56,2,0,0,0,0,0,kworker/0:1H-mm,[kworker/0:1H-mmc_complete] 
+12-08-26 13:32,61,2,0,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:32,2031,1979,100,0,3584,8268,0,ps,ps -eo
+12-08-26 13:32,756,651,7.5,0.8,34928,1832516,12,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:32,822,650,7.2,2.4,98416,2521524,12,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:32,830,650,4.5,1.7,72360,948628,7,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:32,824,650,2.7,0.8,33792,899336,4,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:32,826,650,2.5,0.8,34944,902436,4,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:32,823,650,2.5,1.9,81400,956856,4,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:32,825,650,2.2,0.8,34304,900876,3,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:32,650,605,1.4,1.9,79532,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:32,827,650,1.2,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:32,820,650,1.1,0.8,34176,827360,1,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:32,829,650,1,1.6,66948,941900,1,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:32,828,650,0.9,1.9,80740,1147684,1,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:32,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:32,355,2,0.8,0,0,0,1,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:32,627,611,0.7,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:32,1133,1075,0.5,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:32,1,0,0.5,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:32,1129,1075,0.4,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:32,1325,1075,0.2,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:32,1201,1075,0.2,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:32,670,628,0.2,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:32,651,605,0.2,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:32,225,1,0.2,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:32,1130,1075,0.2,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:32,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:32,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:32,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:32,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:32,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:32,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:32,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:32,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:32,50,2,0.1,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:32,1132,1075,0.1,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:32,1223,1075,0.1,0.9,40128,278132,0,nm-tray,/usr/bin/nm-tray 
+12-08-26 13:32,471,1,0.1,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:32,61,2,0,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:32,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:32,56,2,0,0,0,0,0,kworker/0:1H-mm,[kworker/0:1H-mmc_complete] 
+12-08-26 13:33,2070,1979,100,0,3584,8268,0,ps,ps -eo
+12-08-26 13:33,756,651,7.6,0.8,34928,1832516,13,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:33,822,650,7.3,2.4,98544,2521524,12,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:33,830,650,4.5,1.7,72360,948628,7,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:33,824,650,2.7,0.8,33792,899336,4,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:33,826,650,2.5,0.8,34944,902436,4,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:33,823,650,2.5,1.9,81400,956856,4,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:33,825,650,2.2,0.8,34304,900876,3,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:33,650,605,1.4,1.9,79532,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,827,650,1.2,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:33,820,650,1.1,0.8,34176,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:33,829,650,1,1.6,66948,941900,1,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:33,828,650,0.9,1.9,80740,1147684,1,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:33,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:33,355,2,0.8,0,0,0,1,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:33,627,611,0.7,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:33,1133,1075,0.5,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:33,1,0,0.5,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:33,1129,1075,0.4,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:33,1325,1075,0.2,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:33,670,628,0.2,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:33,1201,1075,0.2,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:33,651,605,0.2,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,225,1,0.2,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:33,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:33,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:33,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:33,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:33,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:33,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:33,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:33,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:33,50,2,0.1,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:33,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:33,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:33,1132,1075,0.1,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:33,1223,1075,0.1,0.9,40128,278132,0,nm-tray,/usr/bin/nm-tray 
+12-08-26 13:33,471,1,0.1,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:33,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:33,56,2,0,0,0,0,0,kworker/0:1H-mm,[kworker/0:1H-mmc_complete] 
+12-08-26 13:33,756,651,7.5,0.8,34928,1832516,13,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:33,822,650,7.2,2.4,98544,2521524,12,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:33,830,650,4.5,1.7,72360,948628,7,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:33,824,650,2.7,0.8,33792,899336,4,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:33,826,650,2.5,0.8,34944,902436,4,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:33,823,650,2.4,1.9,81400,956856,4,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:33,825,650,2.2,0.8,34304,900876,3,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:33,650,605,1.4,1.9,79532,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,827,650,1.1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:33,820,650,1.1,0.8,34176,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:33,829,650,0.9,1.6,66948,941900,1,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:33,828,650,0.9,1.9,80740,1147684,1,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:33,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:33,355,2,0.8,0,0,0,1,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:33,627,611,0.7,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:33,1133,1075,0.5,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:33,1,0,0.5,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:33,1129,1075,0.4,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:33,1325,1075,0.2,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:33,670,628,0.2,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:33,651,605,0.2,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,225,1,0.2,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:33,1201,1075,0.2,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:33,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:33,87,2,0.1,0,0,0,0,kworker/1:1-mm_,[kworker/1:1-mm_percpu_wq] 
+12-08-26 13:33,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:33,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:33,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:33,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:33,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:33,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:33,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:33,50,2,0.1,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:33,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:33,1132,1075,0.1,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:33,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:33,1223,1075,0,0.9,40128,278132,0,nm-tray,/usr/bin/nm-tray 
+12-08-26 13:33,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:33,56,2,0,0,0,0,0,kworker/0:1H-mm,[kworker/0:1H-mmc_complete] 
+12-08-26 13:33,11,2,0,0,0,0,0,kworker/u8:0-ex,[kworker/u8:0-ext4-rsv-conversion] 
+12-08-26 13:33,2118,1979,100,0,3584,8268,0,ps,ps -eo
+12-08-26 13:33,756,651,7.6,0.8,34928,1832516,13,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:33,822,650,7.3,2.4,98672,2521524,13,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:33,830,650,4.5,1.7,72360,948628,8,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:33,824,650,2.7,0.8,33792,899336,4,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:33,826,650,2.5,0.8,34944,902436,4,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:33,823,650,2.5,1.9,81400,956856,4,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:33,825,650,2.2,0.8,34304,900876,4,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:33,650,605,1.4,1.9,79532,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,827,650,1.2,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:33,820,650,1.1,0.8,34176,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:33,829,650,0.9,1.6,66948,941900,1,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:33,828,650,0.9,1.9,80740,1147684,1,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:33,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:33,355,2,0.8,0,0,0,1,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:33,627,611,0.6,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:33,1,0,0.4,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:33,1133,1075,0.4,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:33,1129,1075,0.4,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:33,1325,1075,0.2,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:33,670,628,0.2,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:33,651,605,0.2,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,225,1,0.2,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:33,1201,1075,0.2,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:33,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:33,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:33,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:33,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:33,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:33,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:33,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:33,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:33,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:33,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:33,50,2,0.1,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:33,1132,1075,0.1,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:33,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:33,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:33,1223,1075,0,0.9,40128,278132,0,nm-tray,/usr/bin/nm-tray 
+12-08-26 13:33,56,2,0,0,0,0,0,kworker/0:1H-mm,[kworker/0:1H-mmc_complete] 
+12-08-26 13:33,756,651,7.7,0.8,34928,1832516,14,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:33,822,650,7.4,2.4,98540,2521524,13,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:33,830,650,4.5,1.7,72360,948628,8,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:33,824,650,2.7,0.8,33792,899336,4,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:33,826,650,2.5,0.8,34944,902436,4,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:33,823,650,2.5,1.9,81400,956856,4,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:33,825,650,2.2,0.8,34304,900876,4,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:33,650,605,1.4,1.9,79532,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,827,650,1.1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:33,820,650,1.1,0.8,34176,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:33,829,650,0.9,1.6,66948,941900,1,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:33,828,650,0.9,1.9,80740,1147684,1,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:33,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:33,355,2,0.8,0,0,0,1,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:33,627,611,0.6,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:33,1133,1075,0.4,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:33,1,0,0.4,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:33,1129,1075,0.4,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:33,1325,1075,0.2,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:33,670,628,0.2,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:33,1201,1075,0.2,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:33,651,605,0.2,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,225,1,0.2,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:33,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:33,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:33,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:33,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:33,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:33,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:33,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:33,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:33,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:33,50,2,0.1,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:33,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:33,1132,1075,0.1,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:33,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:33,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:33,1223,1075,0,0.9,40128,278132,0,nm-tray,/usr/bin/nm-tray 
+12-08-26 13:33,56,2,0,0,0,0,0,kworker/0:1H-mm,[kworker/0:1H-mmc_complete] 
+12-08-26 13:33,11,2,0,0,0,0,0,kworker/u8:0-ev,[kworker/u8:0-events_unbound] 
+12-08-26 13:33,2166,1979,100,0,3584,8268,0,ps,ps -eo
+12-08-26 13:33,756,651,7.6,0.8,34928,1832516,14,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:33,822,650,7.4,2.4,98540,2521524,13,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:33,830,650,4.5,1.7,72360,948628,8,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:33,824,650,2.7,0.8,33792,899336,5,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:33,826,650,2.5,0.8,34944,902436,4,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:33,823,650,2.4,1.9,81400,956856,4,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:33,825,650,2.2,0.8,34304,900876,4,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:33,650,605,1.3,1.9,79532,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,827,650,1.1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:33,820,650,1.1,0.8,34176,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:33,829,650,0.9,1.6,66948,941900,1,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:33,828,650,0.9,1.9,80740,1147684,1,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:33,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:33,355,2,0.8,0,0,0,1,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:33,627,611,0.6,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:33,1,0,0.4,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:33,1133,1075,0.4,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:33,1129,1075,0.4,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:33,1325,1075,0.2,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:33,670,628,0.2,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:33,1201,1075,0.2,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:33,651,605,0.2,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,225,1,0.2,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:33,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:33,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:33,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:33,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:33,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:33,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:33,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:33,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:33,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:33,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:33,50,2,0.1,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:33,1132,1075,0,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:33,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:33,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:33,1223,1075,0,0.9,40128,278132,0,nm-tray,/usr/bin/nm-tray 
+12-08-26 13:33,56,2,0,0,0,0,0,kworker/0:1H-mm,[kworker/0:1H-mmc_complete] 
+12-08-26 13:33,756,651,7.7,0.8,34928,1832516,14,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:33,822,650,7.4,2.4,98540,2521524,13,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:33,830,650,4.5,1.7,72360,948628,8,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:33,824,650,2.7,0.8,33792,899336,5,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:33,826,650,2.5,0.8,34944,902436,4,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:33,823,650,2.5,1.9,81400,956856,4,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:33,825,650,2.2,0.8,34304,900876,4,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:33,650,605,1.3,1.9,79532,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,827,650,1.1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:33,820,650,1.1,0.8,34176,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:33,829,650,0.9,1.6,66948,941900,1,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:33,828,650,0.9,1.9,80740,1147684,1,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:33,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:33,355,2,0.8,0,0,0,1,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:33,627,611,0.6,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:33,1,0,0.4,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:33,1133,1075,0.4,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:33,1129,1075,0.4,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:33,1325,1075,0.2,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:33,670,628,0.2,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:33,1201,1075,0.2,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:33,651,605,0.2,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,225,1,0.2,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:33,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:33,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:33,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:33,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:33,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:33,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:33,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:33,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:33,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:33,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:33,50,2,0.1,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:33,1132,1075,0,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:33,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:33,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:33,1223,1075,0,0.9,40128,278132,0,nm-tray,/usr/bin/nm-tray 
+12-08-26 13:33,56,2,0,0,0,0,0,kworker/0:1H-mm,[kworker/0:1H-mmc_complete] 
+12-08-26 13:33,11,2,0,0,0,0,0,kworker/u8:0-ev,[kworker/u8:0-events_unbound] 
+12-08-26 13:33,2214,1979,100,0,3584,8268,0,ps,ps -eo
+12-08-26 13:33,756,651,7.6,0.8,34928,1832516,14,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:33,822,650,7.4,2.4,98540,2521524,14,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:33,830,650,4.5,1.7,72360,948628,8,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:33,824,650,2.7,0.8,33792,899336,5,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:33,826,650,2.5,0.8,34944,902436,4,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:33,823,650,2.4,1.9,81400,956856,4,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:33,825,650,2.2,0.8,34304,900876,4,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:33,650,605,1.3,1.9,79532,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,820,650,1.1,0.8,34176,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:33,827,650,1.1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:33,829,650,0.9,1.6,66948,941900,1,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:33,828,650,0.9,1.9,80740,1147684,1,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:33,355,2,0.8,0,0,0,1,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:33,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:33,627,611,0.6,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:33,1,0,0.4,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:33,1133,1075,0.4,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:33,1129,1075,0.4,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:33,1325,1075,0.2,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:33,670,628,0.2,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:33,651,605,0.2,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,225,1,0.2,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:33,1201,1075,0.2,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:33,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:33,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:33,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:33,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:33,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:33,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:33,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:33,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:33,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:33,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:33,50,2,0.1,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:33,1132,1075,0,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:33,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:33,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:33,1223,1075,0,0.9,40128,278132,0,nm-tray,/usr/bin/nm-tray 
+12-08-26 13:33,56,2,0,0,0,0,0,kworker/0:1H-mm,[kworker/0:1H-mmc_complete] 
+12-08-26 13:33,756,651,7.7,0.8,34960,1832516,15,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:33,822,650,7.5,2.4,98396,2521524,14,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:33,830,650,4.5,1.7,72360,948628,8,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:33,824,650,2.7,0.8,33792,899336,5,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:33,826,650,2.5,0.8,34944,902436,4,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:33,823,650,2.4,1.9,81400,956856,4,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:33,825,650,2.2,0.8,34304,900876,4,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:33,650,605,1.3,1.9,79532,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,820,650,1.1,0.8,34176,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:33,827,650,1.1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:33,829,650,0.9,1.6,66948,941900,1,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:33,828,650,0.9,1.9,80740,1147684,1,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:33,355,2,0.8,0,0,0,1,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:33,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:33,627,611,0.6,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:33,1,0,0.4,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:33,1133,1075,0.4,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:33,1129,1075,0.4,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:33,1325,1075,0.2,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:33,670,628,0.2,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:33,651,605,0.2,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,225,1,0.2,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:33,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:33,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:33,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:33,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:33,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:33,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:33,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:33,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:33,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:33,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:33,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:33,50,2,0.1,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:33,1132,1075,0,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:33,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:33,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:33,1223,1075,0,0.9,40128,278132,0,nm-tray,/usr/bin/nm-tray 
+12-08-26 13:33,56,2,0,0,0,0,0,kworker/0:1H-mm,[kworker/0:1H-mmc_complete] 
+12-08-26 13:33,11,2,0,0,0,0,0,kworker/u8:0-ev,[kworker/u8:0-events_unbound] 
+12-08-26 13:33,2292,1979,100,0,3584,8268,0,ps,ps -eo
+12-08-26 13:33,756,651,7.8,0.8,34960,1832516,15,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:33,822,650,7.5,2.4,98524,2521524,14,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:33,830,650,4.5,1.7,72360,948628,8,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:33,824,650,2.7,0.8,33792,899336,5,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:33,826,650,2.5,0.8,34944,902436,5,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:33,823,650,2.5,1.9,81400,956856,4,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:33,825,650,2.2,0.8,34304,900876,4,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:33,650,605,1.3,1.9,79532,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,820,650,1.1,0.8,34176,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:33,827,650,1.1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:33,829,650,0.9,1.6,66948,941900,1,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:33,828,650,0.9,1.9,80740,1147684,1,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:33,355,2,0.8,0,0,0,1,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:33,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:33,627,611,0.6,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:33,1,0,0.4,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:33,1133,1075,0.4,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:33,1129,1075,0.4,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:33,1325,1075,0.2,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:33,670,628,0.2,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:33,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:33,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:33,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:33,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:33,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:33,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:33,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:33,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:33,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:33,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:33,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:33,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:33,50,2,0.1,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:33,1132,1075,0,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:33,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:33,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:33,1223,1075,0,0.9,40128,278132,0,nm-tray,/usr/bin/nm-tray 
+12-08-26 13:33,56,2,0,0,0,0,0,kworker/0:1H-mm,[kworker/0:1H-mmc_complete] 
+12-08-26 13:33,756,651,7.7,0.8,34960,1832516,15,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:33,822,650,7.5,2.4,98524,2521524,14,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:33,830,650,4.5,1.7,72360,948628,8,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:33,824,650,2.7,0.8,33792,899336,5,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:33,826,650,2.5,0.8,34944,902436,5,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:33,823,650,2.4,1.9,81400,956856,4,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:33,825,650,2.2,0.8,34304,900876,4,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:33,650,605,1.3,1.9,79532,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,820,650,1.1,0.8,34176,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:33,827,650,1.1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:33,829,650,0.9,1.6,66948,941900,1,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:33,828,650,0.9,1.9,80740,1147684,1,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:33,355,2,0.8,0,0,0,1,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:33,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:33,627,611,0.6,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:33,1,0,0.4,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:33,1133,1075,0.4,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:33,1129,1075,0.3,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:33,1325,1075,0.2,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:33,670,628,0.2,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:33,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:33,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:33,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:33,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:33,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:33,59,2,0.1,0,0,0,0,kworker/0:3-mm_,[kworker/0:3-mm_percpu_wq] 
+12-08-26 13:33,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:33,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:33,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:33,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:33,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:33,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:33,50,2,0.1,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:33,1132,1075,0,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:33,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:33,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:33,1223,1075,0,0.9,40128,278132,0,nm-tray,/usr/bin/nm-tray 
+12-08-26 13:33,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:33,56,2,0,0,0,0,0,kworker/0:1H-mm,[kworker/0:1H-mmc_complete] 
+12-08-26 13:33,2340,1979,100,0,3584,8268,0,ps,ps -eo
+12-08-26 13:33,756,651,7.9,0.8,34924,1832516,16,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:33,822,650,7.5,2.4,98524,2521524,15,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:33,830,650,4.5,1.7,72360,948628,9,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:33,824,650,2.7,0.8,33792,899336,5,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:33,826,650,2.5,0.8,34944,902436,5,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:33,823,650,2.4,1.9,81400,956856,5,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:33,825,650,2.2,0.8,34304,900876,4,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:33,650,605,1.3,1.9,79532,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,820,650,1.1,0.8,34176,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:33,827,650,1.1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:33,829,650,0.9,1.6,66948,941900,1,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:33,828,650,0.9,1.9,80740,1147684,1,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:33,355,2,0.8,0,0,0,1,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:33,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:33,627,611,0.6,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:33,1,0,0.4,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:33,1133,1075,0.4,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:33,1129,1075,0.3,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:33,1325,1075,0.2,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:33,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:33,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:33,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:33,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:33,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:33,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:33,59,2,0.1,0,0,0,0,kworker/0:3-mm_,[kworker/0:3-mm_percpu_wq] 
+12-08-26 13:33,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:33,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:33,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:33,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:33,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:33,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:33,50,2,0.1,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:33,23,2,0.1,0,0,0,0,kworker/1:0+eve,[kworker/1:0+events] 
+12-08-26 13:33,1132,1075,0,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:33,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:33,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:33,1223,1075,0,0.9,40128,278132,0,nm-tray,/usr/bin/nm-tray 
+12-08-26 13:33,756,651,7.8,0.8,34924,1832516,16,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:33,822,650,7.5,2.4,98524,2521524,15,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:33,830,650,4.5,1.7,72360,948628,9,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:33,824,650,2.7,0.8,33792,899336,5,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:33,826,650,2.5,0.8,34944,902436,5,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:33,823,650,2.4,1.9,81400,956856,5,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:33,825,650,2.2,0.8,34304,900876,4,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:33,650,605,1.3,1.9,79532,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,820,650,1.1,0.8,34176,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:33,827,650,1.1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:33,829,650,0.9,1.6,66948,941900,1,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:33,828,650,0.9,1.9,80740,1147684,1,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:33,355,2,0.9,0,0,0,1,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:33,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:33,627,611,0.6,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:33,1,0,0.4,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:33,1133,1075,0.4,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:33,1129,1075,0.3,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:33,1325,1075,0.2,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:33,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:33,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:33,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:33,87,2,0.1,0,0,0,0,kworker/1:1-mm_,[kworker/1:1-mm_percpu_wq] 
+12-08-26 13:33,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:33,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:33,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:33,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:33,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:33,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:33,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:33,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:33,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:33,50,2,0.1,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:33,23,2,0.1,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:33,1132,1075,0,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:33,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:33,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:33,1223,1075,0,0.9,40128,278132,0,nm-tray,/usr/bin/nm-tray 
+12-08-26 13:33,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:33,756,651,7.9,0.8,34924,1832516,16,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:33,822,650,7.6,2.4,98652,2521524,15,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:33,830,650,4.5,1.7,72360,948628,9,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:33,824,650,2.7,0.8,33792,899336,5,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:33,826,650,2.5,0.8,34944,902436,5,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:33,823,650,2.4,1.9,81400,956856,5,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:33,825,650,2.2,0.8,34304,900876,4,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:33,650,605,1.3,1.9,79532,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,820,650,1.1,0.8,34176,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:33,827,650,1.1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:33,829,650,0.9,1.6,66948,941900,1,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:33,828,650,0.9,1.9,80740,1147684,1,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:33,355,2,0.9,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:33,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:33,627,611,0.5,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:33,1,0,0.4,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:33,1133,1075,0.4,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:33,1129,1075,0.3,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:33,1325,1075,0.2,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:33,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:33,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:33,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:33,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:33,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:33,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:33,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:33,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:33,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:33,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:33,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:33,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:33,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:33,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:33,23,2,0,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:33,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:33,1132,1075,0,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:33,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:33,1223,1075,0,0.9,40128,278132,0,nm-tray,/usr/bin/nm-tray 
+12-08-26 13:33,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:33,2427,1979,100,0,3584,8268,0,ps,ps -eo
+12-08-26 13:33,756,651,8,0.8,34924,1832516,17,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:33,822,650,7.6,2.4,98500,2521524,16,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:33,830,650,4.5,1.7,72360,948628,9,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:33,824,650,2.7,0.8,33792,899336,5,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:33,826,650,2.5,0.8,34944,902436,5,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:33,823,650,2.4,1.9,81400,956856,5,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:33,825,650,2.2,0.8,34304,900876,4,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:33,650,605,1.3,1.9,79532,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,820,650,1.1,0.8,34176,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:33,827,650,1.1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:33,829,650,0.9,1.6,66948,941900,1,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:33,828,650,0.9,1.9,80740,1147684,1,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:33,355,2,0.9,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:33,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:33,627,611,0.5,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:33,1,0,0.4,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:33,1133,1075,0.3,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:33,1129,1075,0.3,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:33,1325,1075,0.2,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:33,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:33,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:33,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:33,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:33,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:33,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:33,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:33,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:33,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:33,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:33,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:33,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:33,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:33,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:33,23,2,0,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:33,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:33,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:33,1132,1075,0,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:33,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:33,756,651,7.9,0.8,34924,1832516,17,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:33,822,650,7.6,2.4,98500,2521524,16,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:33,830,650,4.5,1.7,72360,948628,9,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:33,824,650,2.7,0.8,33792,899336,5,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:33,826,650,2.5,0.8,34944,902436,5,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:33,823,650,2.4,1.9,81400,956856,5,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:33,825,650,2.2,0.8,34304,900876,4,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:33,650,605,1.3,1.9,79532,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,820,650,1.1,0.8,34176,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:33,827,650,1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:33,355,2,0.9,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:33,829,650,0.9,1.6,66948,941900,1,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:33,828,650,0.9,1.9,80740,1147684,1,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:33,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:33,627,611,0.5,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:33,1,0,0.4,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:33,1133,1075,0.3,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:33,1129,1075,0.3,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:33,1325,1075,0.2,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:33,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:33,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:33,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:33,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:33,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:33,59,2,0.1,0,0,0,0,kworker/0:3+eve,[kworker/0:3+events] 
+12-08-26 13:33,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:33,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:33,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:33,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:33,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:33,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:33,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:33,23,2,0.1,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:33,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:33,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:33,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:33,1132,1075,0,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:33,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:33,56,2,0,0,0,0,0,kworker/0:1H-mm,[kworker/0:1H-mmc_complete] 
+12-08-26 13:33,2475,1979,100,0,3584,8268,0,ps,ps -eo
+12-08-26 13:33,756,651,8,0.8,34924,1832516,17,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:33,822,650,7.6,2.4,98500,2521524,16,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:33,830,650,4.5,1.7,72360,948628,9,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:33,824,650,2.7,0.8,33792,899336,5,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:33,826,650,2.5,0.8,34944,902436,5,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:33,823,650,2.4,1.9,81400,956856,5,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:33,825,650,2.2,0.8,34304,900876,4,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:33,650,605,1.2,1.9,79532,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,820,650,1.1,0.8,34176,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:33,827,650,1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:33,355,2,0.9,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:33,829,650,0.9,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:33,828,650,0.9,1.9,80740,1147684,1,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:33,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:33,627,611,0.5,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:33,1,0,0.4,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:33,1133,1075,0.3,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:33,1129,1075,0.3,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:33,1325,1075,0.2,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:33,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:33,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:33,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:33,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:33,60,2,0.1,0,0,0,0,kworker/0:4-mm_,[kworker/0:4-mm_percpu_wq] 
+12-08-26 13:33,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:33,61,2,0.1,0,0,0,0,kworker/0:5+eve,[kworker/0:5+events] 
+12-08-26 13:33,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:33,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:33,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:33,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:33,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:33,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:33,23,2,0,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:33,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:33,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:33,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:33,1132,1075,0,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:33,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_power_efficient] 
+12-08-26 13:33,756,651,7.9,0.8,34924,1832516,17,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:33,822,650,7.6,2.4,98500,2521524,16,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:33,830,650,4.4,1.7,72360,948628,9,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:33,824,650,2.7,0.8,33792,899336,6,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:33,826,650,2.5,0.8,34944,902436,5,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:33,823,650,2.4,1.9,81400,956856,5,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:33,825,650,2.2,0.8,34304,900876,5,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:33,650,605,1.2,1.9,79532,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,820,650,1.1,0.8,34176,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:33,827,650,1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:33,355,2,0.9,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:33,829,650,0.9,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:33,828,650,0.9,1.9,80740,1147684,1,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:33,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:33,627,611,0.5,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:33,1,0,0.4,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:33,1133,1075,0.3,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:33,1129,1075,0.3,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:33,1325,1075,0.2,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:33,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:33,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:33,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:33,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:33,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,60,2,0.1,0,0,0,0,kworker/0:4-mm_,[kworker/0:4-mm_percpu_wq] 
+12-08-26 13:33,59,2,0.1,0,0,0,0,kworker/0:3+eve,[kworker/0:3+events] 
+12-08-26 13:33,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:33,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:33,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:33,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:33,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:33,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:33,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:33,23,2,0,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:33,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:33,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:33,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:33,1132,1075,0,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:33,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:33,56,2,0,0,0,0,0,kworker/0:1H-mm,[kworker/0:1H-mmc_complete] 
+12-08-26 13:33,2523,1979,100,0,3584,8268,0,ps,ps -eo
+12-08-26 13:33,756,651,7.9,0.8,34924,1832516,17,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:33,822,650,7.7,2.4,98844,2529796,17,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:33,830,650,4.5,1.7,72360,948628,10,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:33,824,650,2.7,0.8,33792,899336,6,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:33,826,650,2.5,0.8,34944,902436,5,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:33,823,650,2.4,1.9,81400,956856,5,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:33,825,650,2.2,0.8,34304,900876,5,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:33,650,605,1.2,1.9,79660,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,820,650,1.1,0.8,34304,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:33,827,650,1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:33,355,2,0.9,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:33,829,650,0.9,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:33,828,650,0.9,1.9,80740,1147684,2,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:33,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:33,627,611,0.5,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:33,1,0,0.3,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:33,1133,1075,0.3,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:33,1129,1075,0.3,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:33,1325,1075,0.1,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:33,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:33,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:33,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:33,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:33,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:33,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:33,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:33,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:33,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:33,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:33,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:33,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:33,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:33,23,2,0,0,0,0,0,kworker/1:0-mm_,[kworker/1:0-mm_percpu_wq] 
+12-08-26 13:33,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:33,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:33,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:33,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:33,1132,1075,0,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:33,756,651,8,0.8,34924,1832516,18,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:33,822,650,7.7,2.4,98636,2521524,17,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:33,830,650,4.5,1.7,72360,948628,10,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:33,824,650,2.7,0.8,33792,899336,6,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:33,826,650,2.5,0.8,34944,902436,5,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:33,823,650,2.4,1.9,81400,956856,5,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:33,825,650,2.3,0.8,34304,900876,5,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:33,650,605,1.2,1.9,79660,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,820,650,1.1,0.8,34304,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:33,827,650,1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:33,355,2,0.9,0,0,0,2,kworker/u9:1+br,[kworker/u9:1+brcmf_wq/mmc1:0001:1] 
+12-08-26 13:33,829,650,0.9,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:33,828,650,0.9,1.9,80740,1147684,2,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:33,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:33,627,611,0.5,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:33,1,0,0.3,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:33,1133,1075,0.3,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:33,1129,1075,0.3,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:33,1325,1075,0.1,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:33,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:33,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:33,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:33,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:33,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:33,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:33,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:33,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:33,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:33,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:33,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:33,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:33,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:33,23,2,0,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:33,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:33,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:33,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:33,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:33,1132,1075,0,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:33,56,2,0,0,0,0,0,kworker/0:1H-mm,[kworker/0:1H-mmc_complete] 
+12-08-26 13:33,2571,1979,100,0,3584,8268,0,ps,ps -eo
+12-08-26 13:33,756,651,8,0.8,34924,1832516,18,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:33,822,650,7.7,2.4,98636,2521524,17,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:33,830,650,4.4,1.7,72360,948628,10,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:33,824,650,2.7,0.8,33792,899336,6,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:33,826,650,2.5,0.8,34944,902436,5,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:33,823,650,2.4,1.9,81400,956856,5,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:33,825,650,2.2,0.8,34304,900876,5,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:33,650,605,1.2,1.9,79660,974608,2,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,820,650,1.1,0.8,34304,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:33,827,650,1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:33,355,2,0.9,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:33,829,650,0.9,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:33,828,650,0.9,1.9,80740,1147684,2,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:33,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:33,627,611,0.5,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:33,1,0,0.3,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:33,1133,1075,0.3,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:33,1129,1075,0.3,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:33,1325,1075,0.1,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:33,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:33,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:33,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:33,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:33,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:33,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:33,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:33,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:33,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:33,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:33,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:33,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:33,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:33,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:33,23,2,0,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:33,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:33,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:33,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:33,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:33,1132,1075,0,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:34,756,651,8,0.8,34924,1832516,18,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:34,822,650,7.7,2.4,98764,2521524,18,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:34,830,650,4.4,1.7,72360,948628,10,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:34,824,650,2.7,0.8,33792,899336,6,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:34,826,650,2.5,0.8,34944,902436,6,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:34,823,650,2.4,1.9,81400,956856,5,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:34,825,650,2.2,0.8,34304,900876,5,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:34,650,605,1.2,1.9,79660,974608,3,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,820,650,1.1,0.8,34304,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:34,827,650,1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:34,355,2,0.9,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:34,829,650,0.9,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:34,828,650,0.9,1.9,80740,1147684,2,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:34,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:34,627,611,0.5,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:34,1,0,0.3,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:34,1133,1075,0.3,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:34,1129,1075,0.3,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:34,1325,1075,0.1,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:34,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:34,59,2,0.1,0,0,0,0,kworker/0:3+eve,[kworker/0:3+events] 
+12-08-26 13:34,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:34,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:34,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:34,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:34,61,2,0.1,0,0,0,0,kworker/0:5+eve,[kworker/0:5+events] 
+12-08-26 13:34,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:34,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:34,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:34,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:34,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:34,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:34,23,2,0,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:34,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:34,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:34,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:34,146,2,0,0,0,0,0,kworker/u8:4-v3,[kworker/u8:4-v3d_render] 
+12-08-26 13:34,1132,1075,0,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:34,404,2,0,0,0,0,0,RTW_CMD_THREAD,[RTW_CMD_THREAD] 
+12-08-26 13:34,2619,1979,100,0,3584,8268,0,ps,ps -eo
+12-08-26 13:34,756,651,8,0.8,34924,1832516,19,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:34,822,650,7.7,2.4,98764,2521524,18,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:34,830,650,4.4,1.7,72360,948628,10,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:34,824,650,2.7,0.8,33792,899336,6,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:34,826,650,2.5,0.8,34944,902436,6,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:34,823,650,2.4,1.9,81400,956856,5,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:34,825,650,2.2,0.8,34304,900876,5,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:34,650,605,1.2,1.9,79660,974608,3,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,820,650,1.1,0.8,34304,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:34,827,650,1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:34,355,2,0.9,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:34,829,650,0.8,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:34,828,650,0.8,1.9,80740,1147684,2,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:34,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:34,627,611,0.5,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:34,1,0,0.3,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:34,1133,1075,0.3,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:34,1129,1075,0.3,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:34,1325,1075,0.1,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:34,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:34,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:34,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:34,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:34,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:34,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:34,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:34,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:34,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:34,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:34,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:34,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:34,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:34,23,2,0,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:34,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:34,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:34,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:34,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:34,1223,1075,0,0.9,40128,278132,0,nm-tray,/usr/bin/nm-tray 
+12-08-26 13:34,756,651,8,0.8,34924,1832516,19,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:34,822,650,7.7,2.4,98876,2521524,18,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:34,830,650,4.4,1.7,72360,948628,10,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:34,824,650,2.7,0.8,33792,899336,6,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:34,826,650,2.5,0.8,34944,902436,6,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:34,823,650,2.4,1.9,81400,956856,5,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:34,825,650,2.2,0.8,34304,900876,5,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:34,650,605,1.2,1.9,79660,974608,3,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,820,650,1.1,0.8,34304,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:34,827,650,1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:34,355,2,1,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:34,828,650,0.9,1.9,80740,1147684,2,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:34,829,650,0.8,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:34,821,650,0.8,1.9,81280,1253212,1,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:34,627,611,0.5,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:34,1,0,0.3,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:34,1133,1075,0.3,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:34,1129,1075,0.3,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:34,1325,1075,0.1,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:34,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:34,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:34,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:34,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:34,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:34,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:34,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:34,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:34,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:34,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:34,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:34,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:34,411,1,0.1,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:34,23,2,0,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:34,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:34,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:34,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:34,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:34,1223,1075,0,0.9,40128,278132,0,nm-tray,/usr/bin/nm-tray 
+12-08-26 13:34,1132,1075,0,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:34,2697,1979,100,0,3584,8268,0,ps,ps -eo
+12-08-26 13:34,756,651,8.1,0.8,34924,1832516,19,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:34,822,650,7.8,2.4,98872,2521524,18,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:34,830,650,4.4,1.7,72360,948628,10,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:34,824,650,2.7,0.8,33792,899336,6,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:34,826,650,2.5,0.8,34944,902436,6,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:34,823,650,2.4,1.9,81400,956856,5,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:34,825,650,2.3,0.8,34304,900876,5,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:34,650,605,1.2,1.9,79660,974608,3,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,820,650,1.1,0.8,34304,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:34,827,650,1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:34,355,2,1,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:34,828,650,0.9,1.9,80740,1147684,2,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:34,829,650,0.8,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:34,821,650,0.8,1.9,81280,1253212,2,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:34,627,611,0.5,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:34,1,0,0.3,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:34,1133,1075,0.3,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:34,1129,1075,0.3,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:34,1325,1075,0.1,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:34,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:34,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:34,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:34,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:34,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:34,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:34,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:34,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:34,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:34,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:34,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:34,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:34,411,1,0,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:34,23,2,0,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:34,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:34,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:34,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:34,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:34,1223,1075,0,0.9,40128,278132,0,nm-tray,/usr/bin/nm-tray 
+12-08-26 13:34,756,651,8,0.8,34924,1832516,19,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:34,822,650,7.7,2.4,98872,2521524,19,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:34,830,650,4.4,1.7,72360,948628,10,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:34,824,650,2.7,0.8,33792,899336,6,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:34,826,650,2.5,0.8,34944,902436,6,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:34,823,650,2.4,1.9,81400,956856,5,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:34,825,650,2.2,0.8,34304,900876,5,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:34,650,605,1.2,1.9,79660,974608,3,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,820,650,1.1,0.8,34304,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:34,827,650,1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:34,355,2,1,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:34,828,650,0.8,1.9,80740,1147684,2,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:34,829,650,0.8,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:34,821,650,0.8,1.9,81280,1253212,2,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:34,627,611,0.5,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:34,1,0,0.3,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:34,1133,1075,0.3,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:34,1129,1075,0.2,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:34,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:34,1325,1075,0.1,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:34,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events_freezable] 
+12-08-26 13:34,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:34,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:34,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:34,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:34,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:34,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:34,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:34,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:34,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:34,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:34,411,1,0,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:34,23,2,0,0,0,0,0,kworker/1:0+eve,[kworker/1:0+events] 
+12-08-26 13:34,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:34,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:34,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:34,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:34,1223,1075,0,0.9,40128,278132,0,nm-tray,/usr/bin/nm-tray 
+12-08-26 13:34,1132,1075,0,0.9,40248,281340,0,lxqt-notificati,/usr/bin/lxqt-notificationd 
+12-08-26 13:34,2745,1979,100,0,3584,8268,0,ps,ps -eo
+12-08-26 13:34,756,651,8.1,0.8,34924,1832516,20,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:34,822,650,7.8,2.4,98872,2521524,19,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:34,830,650,4.4,1.7,72360,948628,11,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:34,824,650,2.7,0.8,33792,899336,6,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:34,826,650,2.5,0.8,34944,902436,6,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:34,823,650,2.4,1.9,81400,956856,6,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:34,825,650,2.3,0.8,34304,900876,5,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:34,650,605,1.2,1.9,79660,974608,3,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,820,650,1.1,0.8,34304,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:34,827,650,1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:34,355,2,1,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:34,828,650,0.9,1.9,80740,1147684,2,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:34,829,650,0.8,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:34,821,650,0.8,1.9,81280,1253212,2,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:34,627,611,0.5,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:34,1,0,0.3,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:34,1133,1075,0.3,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:34,1129,1075,0.2,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:34,59,2,0.1,0,0,0,0,kworker/0:3+eve,[kworker/0:3+events] 
+12-08-26 13:34,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:34,1325,1075,0.1,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:34,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events_freezable] 
+12-08-26 13:34,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:34,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:34,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:34,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:34,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:34,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:34,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:34,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:34,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:34,411,1,0,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:34,23,2,0,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:34,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:34,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:34,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:34,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:34,17,2,0,0,0,0,0,rcu_preempt,[rcu_preempt] 
+12-08-26 13:34,756,651,8,0.8,34924,1832516,20,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:34,822,650,7.8,2.4,98872,2521524,19,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:34,830,650,4.4,1.7,72360,948628,11,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:34,824,650,2.7,0.8,33792,899336,6,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:34,826,650,2.5,0.8,34944,902436,6,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:34,823,650,2.4,1.9,81400,956856,6,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:34,825,650,2.2,0.8,34304,900876,5,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:34,650,605,1.2,1.9,79660,974608,3,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,820,650,1.1,0.8,34304,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:34,355,2,1,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:34,827,650,1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:34,828,650,0.8,1.9,80740,1147684,2,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:34,829,650,0.8,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:34,821,650,0.8,1.9,81280,1253212,2,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:34,627,611,0.5,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:34,1,0,0.3,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:34,1133,1075,0.3,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:34,1129,1075,0.2,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:34,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:34,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:34,1325,1075,0.1,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:34,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:34,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:34,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:34,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:34,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:34,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:34,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:34,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:34,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:34,1135,1075,0.1,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:34,411,1,0,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:34,23,2,0,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:34,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:34,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:34,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:34,404,2,0,0,0,0,0,RTW_CMD_THREAD,[RTW_CMD_THREAD] 
+12-08-26 13:34,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:34,17,2,0,0,0,0,0,rcu_preempt,[rcu_preempt] 
+12-08-26 13:34,2793,1979,100,0,3584,8268,0,ps,ps -eo
+12-08-26 13:34,756,651,8.1,0.8,34924,1832516,20,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:34,822,650,7.8,2.4,98836,2521524,19,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:34,830,650,4.4,1.7,72360,948628,11,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:34,824,650,2.7,0.8,33792,899336,7,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:34,826,650,2.5,0.8,34944,902436,6,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:34,823,650,2.4,1.9,81400,956856,6,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:34,825,650,2.3,0.8,34304,900876,5,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:34,650,605,1.2,1.9,79660,974608,3,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,820,650,1.1,0.8,34304,827360,2,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:34,355,2,1,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:34,827,650,1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:34,828,650,0.8,1.9,80740,1147684,2,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:34,829,650,0.8,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:34,821,650,0.8,1.9,81280,1253212,2,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:34,627,611,0.4,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:34,1,0,0.3,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:34,1133,1075,0.3,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:34,1129,1075,0.2,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:34,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:34,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:34,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:34,1325,1075,0.1,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:34,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:34,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:34,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:34,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:34,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:34,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:34,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:34,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:34,1135,1075,0,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:34,411,1,0,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:34,23,2,0,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:34,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:34,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:34,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_power_efficient] 
+12-08-26 13:34,404,2,0,0,0,0,0,RTW_CMD_THREAD,[RTW_CMD_THREAD] 
+12-08-26 13:34,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:34,756,651,8.2,0.8,34904,1832516,21,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:34,822,650,7.9,2.4,98680,2521524,20,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:34,830,650,4.4,1.7,72360,948628,11,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:34,824,650,2.7,0.8,33792,899336,7,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:34,826,650,2.5,0.8,34944,902436,6,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:34,823,650,2.4,1.9,81400,956856,6,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:34,825,650,2.3,0.8,34304,900876,5,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:34,650,605,1.2,1.9,79660,974608,3,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,820,650,1.1,0.8,34304,827360,3,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:34,355,2,1,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:34,827,650,1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:34,828,650,0.9,1.9,80740,1147684,2,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:34,829,650,0.8,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:34,821,650,0.8,1.9,81280,1253212,2,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:34,627,611,0.4,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:34,1,0,0.3,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:34,1133,1075,0.3,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:34,1129,1075,0.2,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:34,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:34,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:34,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:34,1325,1075,0.1,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:34,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:34,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:34,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:34,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:34,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:34,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:34,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:34,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:34,1135,1075,0,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:34,411,1,0,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:34,23,2,0,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:34,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:34,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:34,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:34,404,2,0,0,0,0,0,RTW_CMD_THREAD,[RTW_CMD_THREAD] 
+12-08-26 13:34,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:34,17,2,0,0,0,0,0,rcu_preempt,[rcu_preempt] 
+12-08-26 13:34,2841,1979,100,0,3584,8268,0,ps,ps -eo
+12-08-26 13:34,756,651,8.1,0.8,34904,1832516,21,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:34,822,650,7.8,2.4,98680,2521524,20,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:34,830,650,4.4,1.7,72360,948628,11,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:34,824,650,2.7,0.8,33792,899336,7,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:34,826,650,2.5,0.8,34944,902436,6,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:34,823,650,2.4,1.9,81400,956856,6,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:34,825,650,2.3,0.8,34304,900876,5,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:34,650,605,1.1,1.9,79660,974608,3,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,820,650,1.1,0.8,34304,827360,3,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:34,355,2,1,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:34,827,650,1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:34,828,650,0.8,1.9,80740,1147684,2,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:34,829,650,0.8,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:34,821,650,0.8,1.9,81280,1253212,2,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:34,627,611,0.4,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:34,1,0,0.3,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:34,1133,1075,0.3,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:34,1129,1075,0.2,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:34,59,2,0.1,0,0,0,0,kworker/0:3+eve,[kworker/0:3+events] 
+12-08-26 13:34,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:34,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:34,1325,1075,0.1,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:34,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:34,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:34,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:34,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:34,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:34,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:34,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:34,1131,1075,0.1,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:34,1135,1075,0,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:34,411,1,0,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:34,23,2,0,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:34,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:34,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:34,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:34,404,2,0,0,0,0,0,RTW_CMD_THREAD,[RTW_CMD_THREAD] 
+12-08-26 13:34,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:34,756,651,8.2,0.8,34904,1832516,21,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:34,822,650,7.9,2.4,98808,2521524,20,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:34,830,650,4.4,1.7,72360,948628,11,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:34,824,650,2.7,0.8,33792,899336,7,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:34,826,650,2.5,0.8,34944,902436,6,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:34,823,650,2.4,1.9,81400,956856,6,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:34,825,650,2.3,0.8,34304,900876,6,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:34,650,605,1.1,1.9,79660,974608,3,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,820,650,1.1,0.8,34304,827360,3,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:34,355,2,1,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:34,827,650,1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:34,828,650,0.8,1.9,80740,1147684,2,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:34,829,650,0.8,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:34,821,650,0.8,1.9,81280,1253212,2,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:34,627,611,0.4,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:34,1,0,0.3,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:34,1133,1075,0.3,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:34,1129,1075,0.2,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:34,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:34,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:34,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:34,1325,1075,0.1,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:34,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:34,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:34,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:34,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:34,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:34,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:34,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:34,1131,1075,0,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:34,1135,1075,0,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:34,411,1,0,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:34,23,2,0,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:34,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:34,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:34,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:34,404,2,0,0,0,0,0,RTW_CMD_THREAD,[RTW_CMD_THREAD] 
+12-08-26 13:34,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:34,17,2,0,0,0,0,0,rcu_preempt,[rcu_preempt] 
+12-08-26 13:34,2889,1979,100,0,3584,8268,0,ps,ps -eo
+12-08-26 13:34,756,651,8.1,0.8,34904,1832516,21,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:34,822,650,7.8,2.4,98808,2521524,20,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:34,830,650,4.4,1.7,72360,948628,11,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:34,824,650,2.7,0.8,33792,899336,7,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:34,826,650,2.5,0.8,34944,902436,6,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:34,823,650,2.4,1.9,81400,956856,6,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:34,825,650,2.3,0.8,34304,900876,6,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:34,650,605,1.1,1.9,79660,974608,3,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,820,650,1.1,0.8,34304,827360,3,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:34,355,2,1,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:34,827,650,1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:34,828,650,0.8,1.9,80740,1147684,2,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:34,829,650,0.8,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:34,821,650,0.8,1.9,81280,1253212,2,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:34,627,611,0.4,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:34,1,0,0.3,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:34,1133,1075,0.2,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:34,1129,1075,0.2,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:34,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:34,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:34,87,2,0.1,0,0,0,0,kworker/1:1-mm_,[kworker/1:1-mm_percpu_wq] 
+12-08-26 13:34,1325,1075,0.1,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:34,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:34,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:34,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:34,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:34,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:34,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:34,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:34,1131,1075,0,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:34,1135,1075,0,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:34,411,1,0,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:34,23,2,0,0,0,0,0,kworker/1:0+eve,[kworker/1:0+events] 
+12-08-26 13:34,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:34,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:34,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_power_efficient] 
+12-08-26 13:34,404,2,0,0,0,0,0,RTW_CMD_THREAD,[RTW_CMD_THREAD] 
+12-08-26 13:34,17,2,0,0,0,0,0,rcu_preempt,[rcu_preempt] 
+12-08-26 13:34,756,651,8.2,0.8,34904,1832516,22,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:34,822,650,7.9,2.4,98672,2521524,21,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:34,830,650,4.4,1.7,72360,948628,12,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:34,824,650,2.7,0.8,33792,899336,7,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:34,826,650,2.5,0.8,34944,902436,6,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:34,823,650,2.4,1.9,81400,956856,6,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:34,825,650,2.3,0.8,34304,900876,6,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:34,650,605,1.1,1.9,79660,974608,3,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,820,650,1.1,0.8,34304,827360,3,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:34,355,2,1,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:34,827,650,1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:34,828,650,0.8,1.9,80740,1147684,2,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:34,829,650,0.8,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:34,821,650,0.8,1.9,81280,1253212,2,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:34,627,611,0.4,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:34,1,0,0.3,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:34,1133,1075,0.2,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:34,1129,1075,0.2,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:34,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:34,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:34,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:34,1325,1075,0.1,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:34,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:34,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:34,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:34,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:34,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:34,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:34,23,2,0.1,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:34,1075,744,0.1,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:34,1131,1075,0,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:34,1135,1075,0,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:34,411,1,0,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:34,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:34,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:34,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:34,404,2,0,0,0,0,0,RTW_CMD_THREAD,[RTW_CMD_THREAD] 
+12-08-26 13:34,17,2,0,0,0,0,0,rcu_preempt,[rcu_preempt] 
+12-08-26 13:34,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:34,2967,1979,100,0,3584,8268,0,ps,ps -eo
+12-08-26 13:34,756,651,8.3,0.8,34904,1832516,22,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:34,822,650,7.9,2.4,98800,2521524,21,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:34,830,650,4.4,1.7,72360,948628,12,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:34,824,650,2.7,0.8,33792,899336,7,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:34,826,650,2.5,0.8,34944,902436,7,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:34,823,650,2.4,1.9,81400,956856,6,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:34,825,650,2.3,0.8,34304,900876,6,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:34,650,605,1.1,1.9,79660,974608,3,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,820,650,1.1,0.8,34304,827360,3,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:34,355,2,1,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:34,827,650,1,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:34,828,650,0.8,1.9,80740,1147684,2,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:34,829,650,0.8,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:34,821,650,0.8,1.9,81280,1253212,2,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:34,627,611,0.4,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:34,1,0,0.3,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:34,1133,1075,0.2,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:34,1129,1075,0.2,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:34,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:34,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:34,87,2,0.1,0,0,0,0,kworker/1:1+eve,[kworker/1:1+events] 
+12-08-26 13:34,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:34,1325,1075,0.1,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:34,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:34,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:34,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:34,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:34,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:34,23,2,0.1,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:34,1075,744,0,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:34,1131,1075,0,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:34,1135,1075,0,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:34,411,1,0,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:34,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:34,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:34,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:34,404,2,0,0,0,0,0,RTW_CMD_THREAD,[RTW_CMD_THREAD] 
+12-08-26 13:34,17,2,0,0,0,0,0,rcu_preempt,[rcu_preempt] 
+12-08-26 13:34,756,651,8.2,0.8,34904,1832516,22,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:34,822,650,7.9,2.4,98800,2521524,21,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:34,830,650,4.4,1.7,72360,948628,12,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:34,824,650,2.7,0.8,33792,899336,7,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:34,826,650,2.5,0.8,34944,902436,7,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:34,823,650,2.4,1.9,81400,956856,6,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:34,825,650,2.3,0.8,34304,900876,6,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:34,650,605,1.1,1.9,79660,974608,3,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,820,650,1.1,0.8,34304,827360,3,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:34,355,2,1,0,0,0,2,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:34,827,650,0.9,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:34,828,650,0.8,1.9,80740,1147684,2,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:34,829,650,0.8,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:34,821,650,0.8,1.9,81280,1253212,2,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:34,627,611,0.4,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:34,1,0,0.3,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:34,1133,1075,0.2,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:34,1129,1075,0.2,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:34,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:34,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:34,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:34,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:34,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:34,1325,1075,0.1,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:34,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:34,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:34,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:34,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:34,23,2,0.1,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:34,1075,744,0,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:34,1131,1075,0,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:34,1135,1075,0,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:34,411,1,0,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:34,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:34,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:34,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_power_efficient] 
+12-08-26 13:34,404,2,0,0,0,0,0,RTW_CMD_THREAD,[RTW_CMD_THREAD] 
+12-08-26 13:34,17,2,0,0,0,0,0,rcu_preempt,[rcu_preempt] 
+12-08-26 13:34,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:34,756,651,8.3,0.8,34968,1832516,23,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:34,822,650,7.9,2.4,98880,2521524,22,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:34,830,650,4.4,1.7,72360,948628,12,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:34,824,650,2.7,0.8,33792,899336,7,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:34,826,650,2.5,0.8,34944,902436,7,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:34,823,650,2.4,1.9,81400,956856,6,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:34,825,650,2.3,0.8,34304,900876,6,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:34,650,605,1.1,1.9,79660,974608,3,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,820,650,1.1,0.8,34304,827360,3,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:34,355,2,1,0,0,0,3,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:34,827,650,0.9,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:34,828,650,0.8,1.9,80740,1147684,2,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:34,829,650,0.8,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:34,821,650,0.8,1.9,81280,1253212,2,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:34,627,611,0.4,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:34,1,0,0.3,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:34,1133,1075,0.2,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:34,1129,1075,0.2,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:34,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:34,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:34,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:34,670,628,0.1,0.4,16820,29076,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:34,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:34,1325,1075,0.1,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:34,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:34,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:34,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:34,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:34,23,2,0.1,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:34,1075,744,0,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:34,1131,1075,0,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:34,1135,1075,0,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:34,411,1,0,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:34,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:34,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:34,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_power_efficient] 
+12-08-26 13:34,404,2,0,0,0,0,0,RTW_CMD_THREAD,[RTW_CMD_THREAD] 
+12-08-26 13:34,17,2,0,0,0,0,0,rcu_preempt,[rcu_preempt] 
+12-08-26 13:34,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:34,756,651,8.2,0.8,34968,1832516,23,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:34,822,650,7.9,2.4,98880,2521524,22,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:34,830,650,4.4,1.7,72360,948628,12,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:34,824,650,2.7,0.8,33792,899336,7,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:34,826,650,2.5,0.8,34944,902436,7,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:34,823,650,2.4,1.9,81400,956856,6,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:34,825,650,2.3,0.8,34304,900876,6,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:34,820,650,1.1,0.8,34304,827360,3,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:34,650,605,1.1,1.9,79660,974608,3,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,355,2,1,0,0,0,3,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:34,827,650,0.9,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:34,828,650,0.8,1.9,80740,1147684,2,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:34,829,650,0.8,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:34,821,650,0.7,1.9,81280,1253212,2,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:34,627,611,0.4,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:34,1,0,0.3,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:34,1133,1075,0.2,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:34,1129,1075,0.2,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:34,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:34,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:34,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:34,670,628,0.1,0.4,16820,29248,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:34,1325,1075,0.1,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:34,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:34,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:34,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:34,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:34,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:34,23,2,0.1,0,0,0,0,kworker/1:0-eve,[kworker/1:0-events] 
+12-08-26 13:34,1075,744,0,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:34,1131,1075,0,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:34,1135,1075,0,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:34,411,1,0,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:34,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:34,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:34,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:34,404,2,0,0,0,0,0,RTW_CMD_THREAD,[RTW_CMD_THREAD] 
+12-08-26 13:34,17,2,0,0,0,0,0,rcu_preempt,[rcu_preempt] 
+12-08-26 13:34,400,1,0,0.2,12032,21628,0,systemd-resolve,/usr/lib/systemd/systemd-resolved 
+12-08-26 13:34,3063,1979,100,0,3584,8268,0,ps,ps -eo
+12-08-26 13:34,756,651,8.3,0.8,34968,1832516,23,micro_ros_agent,/opt/ros/jazzy/lib/micro_ros_agent/micro_ros_agent serial
+12-08-26 13:34,822,650,8,2.4,98880,2521524,22,python3,python3 /opt/ros/jazzy/lib/rosbridge_server/rosbridge_websocket
+12-08-26 13:34,830,650,4.4,1.7,72360,948628,12,python3,python3 /opt/ros/jazzy/lib/leo_bringup/heading_controller
+12-08-26 13:34,824,650,2.7,0.8,33792,899336,7,firmware_messag,/opt/ros/jazzy/lib/leo_fw/firmware_message_converter --ros-args
+12-08-26 13:34,826,650,2.5,0.8,34944,902436,7,odom_filter,/opt/ros/jazzy/lib/leo_filters/odom_filter --ros-args
+12-08-26 13:34,823,650,2.4,1.9,81400,956856,6,python3,python3 /opt/ros/jazzy/lib/rosapi/rosapi_node
+12-08-26 13:34,825,650,2.3,0.8,34304,900876,6,imu_filter,/opt/ros/jazzy/lib/leo_filters/imu_filter --ros-args
+12-08-26 13:34,820,650,1.1,0.8,34304,827360,3,robot_state_pub,/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args
+12-08-26 13:34,650,605,1.1,1.9,79660,974608,3,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,355,2,1,0,0,0,3,kworker/u9:1-br,[kworker/u9:1-brcmf_wq/mmc1:0001:1] 
+12-08-26 13:34,827,650,0.9,1.7,73328,952212,2,python3,python3 /opt/ros/jazzy/lib/leo_fw/firmware_parameter_bridge
+12-08-26 13:34,828,650,0.8,1.9,80740,1147684,2,component_conta,/opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args
+12-08-26 13:34,829,650,0.8,1.6,66948,941900,2,python3,python3 /opt/ros/jazzy/lib/leo_bringup/leo_system
+12-08-26 13:34,821,650,0.7,1.9,81280,1253212,2,web_video_serve,/opt/ros/jazzy/lib/web_video_server/web_video_server --ros-args
+12-08-26 13:34,627,611,0.4,2.8,115188,454088,1,Xorg,/usr/lib/xorg/Xorg -core
+12-08-26 13:34,1,0,0.3,0.2,11640,21616,0,systemd,/sbin/init fixrtc
+12-08-26 13:34,1133,1075,0.2,2.7,110748,843492,0,lxqt-panel,/usr/bin/lxqt-panel 
+12-08-26 13:34,1129,1075,0.2,1.1,46516,520180,0,blueman-applet,/usr/bin/python3 /usr/bin/blueman-applet
+12-08-26 13:34,59,2,0.1,0,0,0,0,kworker/0:3-eve,[kworker/0:3-events] 
+12-08-26 13:34,61,2,0.1,0,0,0,0,kworker/0:5-eve,[kworker/0:5-events] 
+12-08-26 13:34,87,2,0.1,0,0,0,0,kworker/1:1-eve,[kworker/1:1-events] 
+12-08-26 13:34,1201,1075,0.1,0.8,34756,356416,0,blueman-tray,/usr/bin/python3 /usr/bin/blueman-tray
+12-08-26 13:34,670,628,0.1,0.4,16820,29248,0,X0tigervnc,/usr/bin/X0tigervnc -display
+12-08-26 13:34,1325,1075,0.1,2.5,102424,539008,0,qterminal,/usr/bin/qterminal 
+12-08-26 13:34,225,1,0.1,0.4,18556,50336,0,systemd-journal,/usr/lib/systemd/systemd-journald 
+12-08-26 13:34,651,605,0.1,0.6,27256,185636,0,ros2,/usr/bin/python3 /opt/ros/jazzy/bin/ros2
+12-08-26 13:34,60,2,0.1,0,0,0,0,kworker/0:4-eve,[kworker/0:4-events] 
+12-08-26 13:34,1979,1328,0.1,0,2944,4596,0,bash,bash ./log_proc_usage_csv.sh
+12-08-26 13:34,23,2,0.1,0,0,0,0,kworker/1:0+eve,[kworker/1:0+events] 
+12-08-26 13:34,1130,1075,0.1,2.4,101664,1047584,0,pcmanfm-qt,/usr/bin/pcmanfm-qt --desktop
+12-08-26 13:34,1075,744,0,0.9,37592,341852,0,lxqt-session,lxqt-session 
+12-08-26 13:34,1131,1075,0,0.8,36672,341544,0,lxqt-globalkeys,/usr/bin/lxqt-globalkeysd 
+12-08-26 13:34,1135,1075,0,1.1,46676,286964,0,lxqt-runner,/usr/bin/lxqt-runner 
+12-08-26 13:34,411,1,0,0.1,4096,9236,0,dbus-daemon,@dbus-daemon --system
+12-08-26 13:34,50,2,0,0,0,0,0,kworker/u8:3-v3,[kworker/u8:3-v3d_render] 
+12-08-26 13:34,146,2,0,0,0,0,0,kworker/u8:4-ev,[kworker/u8:4-events_unbound] 
+12-08-26 13:34,471,1,0,0.4,17560,335168,0,NetworkManager,/usr/sbin/NetworkManager --no-daemon
+12-08-26 13:34,404,2,0,0,0,0,0,RTW_CMD_THREAD,[RTW_CMD_THREAD] 
+12-08-26 13:34,17,2,0,0,0,0,0,rcu_preempt,[rcu_preempt] 

@@ -1,0 +1,22 @@
+WARNING: topic [/odom] does not appear to be published yet
+average rate: 27.149
+	min: 0.032s max: 0.043s std dev: 0.00249s window: 29
+average rate: 26.983
+	min: 0.031s max: 0.045s std dev: 0.00287s window: 56
+average rate: 26.970
+	min: 0.031s max: 0.045s std dev: 0.00273s window: 83
+average rate: 26.929
+	min: 0.031s max: 0.045s std dev: 0.00256s window: 110
+average rate: 26.865
+	min: 0.031s max: 0.045s std dev: 0.00264s window: 137
+average rate: 26.965
+	min: 0.030s max: 0.045s std dev: 0.00265s window: 165
+average rate: 26.981
+	min: 0.030s max: 0.046s std dev: 0.00264s window: 193
+average rate: 30.654
+	min: -1.085s max: 0.046s std dev: 0.07074s window: 251
+average rate: 30.250
+	min: -1.085s max: 0.046s std dev: 0.06712s window: 279
+average rate: 29.938
+	min: -1.085s max: 0.046s std dev: 0.06400s window: 307
+failed to initialize wait set: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/wait.c:130

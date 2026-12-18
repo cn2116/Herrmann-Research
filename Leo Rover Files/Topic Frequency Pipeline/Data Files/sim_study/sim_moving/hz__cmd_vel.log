@@ -1,0 +1,27 @@
+average rate: 1781.108
+	min: 0.000s max: 0.005s std dev: 0.00042s window: 1782
+average rate: 1794.020
+	min: 0.000s max: 0.005s std dev: 0.00041s window: 3590
+average rate: 1771.233
+	min: 0.000s max: 0.005s std dev: 0.00043s window: 5316
+average rate: 1757.411
+	min: 0.000s max: 0.008s std dev: 0.00045s window: 7032
+average rate: 1746.260
+	min: 0.000s max: 0.008s std dev: 0.00045s window: 8734
+average rate: 1743.435
+	min: 0.000s max: 0.008s std dev: 0.00046s window: 10000
+average rate: 1740.266
+	min: 0.000s max: 0.008s std dev: 0.00046s window: 10000
+average rate: 1742.250
+	min: 0.000s max: 0.008s std dev: 0.00046s window: 10000
+average rate: 1753.102
+	min: 0.000s max: 0.007s std dev: 0.00045s window: 10000
+average rate: 1764.817
+	min: 0.000s max: 0.007s std dev: 0.00045s window: 10000
+average rate: 1788.494
+	min: 0.000s max: 0.007s std dev: 0.00045s window: 10000
+average rate: 1791.061
+	min: 0.000s max: 0.007s std dev: 0.00044s window: 10000
+average rate: 1798.814
+	min: 0.000s max: 0.007s std dev: 0.00044s window: 10000
+failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:333

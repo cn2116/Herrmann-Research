@@ -1,0 +1,5 @@
+WARNING: topic [/particle_cloud] does not appear to be published yet
+average rate: 1.502
+	min: 0.400s max: 0.996s std dev: 0.24730s window: 3
+average rate: 1.875
+	min: 0.386s max: 0.996s std dev: 0.21940s window: 6

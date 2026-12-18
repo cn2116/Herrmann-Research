@@ -1,0 +1,13 @@
+WARNING: topic [/tf] does not appear to be published yet
+average rate: 49.774
+	min: 0.000s max: 0.037s std dev: 0.01101s window: 50
+average rate: 50.820
+	min: 0.000s max: 0.038s std dev: 0.01129s window: 102
+average rate: 51.208
+	min: 0.000s max: 0.040s std dev: 0.01164s window: 154
+average rate: 51.402
+	min: 0.000s max: 0.040s std dev: 0.01142s window: 206
+average rate: 51.496
+	min: 0.000s max: 0.040s std dev: 0.01156s window: 259
+average rate: 51.650
+	min: 0.000s max: 0.040s std dev: 0.01168s window: 312

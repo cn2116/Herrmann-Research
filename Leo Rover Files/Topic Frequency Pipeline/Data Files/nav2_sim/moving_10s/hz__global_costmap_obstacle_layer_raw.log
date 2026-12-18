@@ -1,0 +1,5 @@
+WARNING: topic [/global_costmap/obstacle_layer_raw] does not appear to be published yet
+average rate: 0.500
+	min: 1.998s max: 2.002s std dev: 0.00194s window: 2
+average rate: 0.500
+	min: 1.998s max: 2.002s std dev: 0.00168s window: 3

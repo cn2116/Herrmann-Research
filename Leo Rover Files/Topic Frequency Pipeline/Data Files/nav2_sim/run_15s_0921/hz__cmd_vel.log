@@ -1,0 +1,21 @@
+WARNING: topic [/cmd_vel] does not appear to be published yet
+average rate: 20.108
+	min: 0.028s max: 0.085s std dev: 0.01926s window: 22
+average rate: 20.056
+	min: 0.000s max: 0.103s std dev: 0.02165s window: 42
+average rate: 20.020
+	min: 0.000s max: 0.103s std dev: 0.02036s window: 63
+average rate: 20.196
+	min: 0.000s max: 0.103s std dev: 0.02001s window: 84
+average rate: 20.037
+	min: 0.000s max: 0.103s std dev: 0.01987s window: 104
+average rate: 20.030
+	min: 0.000s max: 0.103s std dev: 0.01977s window: 124
+average rate: 20.085
+	min: 0.000s max: 0.103s std dev: 0.01944s window: 145
+average rate: 22.174
+	min: -0.807s max: 0.103s std dev: 0.06601s window: 183
+average rate: 21.926
+	min: -0.807s max: 0.103s std dev: 0.06283s window: 204
+average rate: 21.731
+	min: -0.807s max: 0.103s std dev: 0.06009s window: 225

@@ -1,0 +1,15 @@
+WARNING: topic [/cmd_vel_smoothed] does not appear to be published yet
+average rate: 19.972
+	min: 0.049s max: 0.053s std dev: 0.00083s window: 22
+average rate: 20.013
+	min: 0.047s max: 0.053s std dev: 0.00082s window: 43
+average rate: 20.008
+	min: 0.046s max: 0.054s std dev: 0.00129s window: 63
+average rate: 20.005
+	min: 0.046s max: 0.054s std dev: 0.00140s window: 83
+average rate: 19.997
+	min: 0.046s max: 0.054s std dev: 0.00135s window: 104
+average rate: 20.005
+	min: 0.046s max: 0.054s std dev: 0.00130s window: 125
+average rate: 20.003
+	min: 0.046s max: 0.054s std dev: 0.00123s window: 145

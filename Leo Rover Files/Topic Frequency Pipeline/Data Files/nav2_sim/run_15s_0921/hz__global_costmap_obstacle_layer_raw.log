@@ -1,0 +1,10 @@
+average rate: 0.500
+	min: 1.998s max: 2.000s std dev: 0.00070s window: 2
+average rate: 0.500
+	min: 1.998s max: 2.001s std dev: 0.00113s window: 3
+average rate: 0.500
+	min: 1.998s max: 2.005s std dev: 0.00235s window: 4
+average rate: 0.500
+	min: 1.995s max: 2.005s std dev: 0.00309s window: 5
+average rate: 0.500
+	min: 1.995s max: 2.005s std dev: 0.00282s window: 6

@@ -1,0 +1,5 @@
+WARNING: topic [/global_costmap/published_footprint] does not appear to be published yet
+average rate: 0.997
+	min: 1.000s max: 1.005s std dev: 0.00263s window: 2
+average rate: 1.000
+	min: 0.994s max: 1.005s std dev: 0.00380s window: 4

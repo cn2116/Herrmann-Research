@@ -1,0 +1,23 @@
+WARNING: topic [/camera/image_raw] does not appear to be published yet
+average rate: 12.107
+	min: 0.069s max: 0.146s std dev: 0.02544s window: 14
+average rate: 12.918
+	min: 0.068s max: 0.146s std dev: 0.01882s window: 28
+average rate: 13.241
+	min: 0.067s max: 0.146s std dev: 0.01567s window: 42
+average rate: 13.135
+	min: 0.066s max: 0.146s std dev: 0.01682s window: 55
+average rate: 13.298
+	min: 0.066s max: 0.146s std dev: 0.01516s window: 69
+average rate: 13.375
+	min: 0.066s max: 0.146s std dev: 0.01394s window: 83
+average rate: 13.442
+	min: 0.066s max: 0.146s std dev: 0.01299s window: 97
+average rate: 13.501
+	min: 0.066s max: 0.146s std dev: 0.01222s window: 111
+average rate: 13.536
+	min: 0.066s max: 0.146s std dev: 0.01157s window: 125
+average rate: 13.580
+	min: 0.066s max: 0.146s std dev: 0.01101s window: 139
+average rate: 13.605
+	min: 0.066s max: 0.146s std dev: 0.01053s window: 153

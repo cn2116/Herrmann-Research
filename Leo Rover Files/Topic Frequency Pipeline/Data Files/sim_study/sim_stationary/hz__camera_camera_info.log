@@ -1,0 +1,24 @@
+average rate: 13.788
+	min: 0.069s max: 0.077s std dev: 0.00209s window: 15
+average rate: 13.861
+	min: 0.068s max: 0.077s std dev: 0.00245s window: 29
+average rate: 13.923
+	min: 0.068s max: 0.077s std dev: 0.00223s window: 44
+average rate: 13.882
+	min: 0.068s max: 0.081s std dev: 0.00255s window: 58
+average rate: 13.818
+	min: 0.068s max: 0.082s std dev: 0.00281s window: 72
+average rate: 13.844
+	min: 0.068s max: 0.082s std dev: 0.00279s window: 86
+average rate: 13.810
+	min: 0.068s max: 0.082s std dev: 0.00284s window: 100
+average rate: 13.788
+	min: 0.068s max: 0.082s std dev: 0.00287s window: 114
+average rate: 13.794
+	min: 0.067s max: 0.082s std dev: 0.00289s window: 128
+average rate: 13.792
+	min: 0.067s max: 0.082s std dev: 0.00286s window: 142
+average rate: 13.775
+	min: 0.067s max: 0.082s std dev: 0.00295s window: 156
+average rate: 13.760
+	min: 0.067s max: 0.082s std dev: 0.00303s window: 170

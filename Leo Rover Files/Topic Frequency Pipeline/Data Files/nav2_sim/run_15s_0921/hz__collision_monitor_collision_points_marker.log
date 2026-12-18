@@ -1,0 +1,23 @@
+WARNING: topic [/collision_monitor/collision_points_marker] does not appear to be published yet
+average rate: 20.262
+	min: 0.026s max: 0.083s std dev: 0.01917s window: 21
+average rate: 19.936
+	min: 0.026s max: 0.084s std dev: 0.01907s window: 41
+average rate: 20.024
+	min: 0.025s max: 0.086s std dev: 0.01949s window: 62
+average rate: 20.116
+	min: 0.025s max: 0.086s std dev: 0.01937s window: 83
+average rate: 20.083
+	min: 0.025s max: 0.086s std dev: 0.01927s window: 103
+average rate: 19.979
+	min: 0.025s max: 0.086s std dev: 0.01869s window: 123
+average rate: 20.038
+	min: 0.025s max: 0.086s std dev: 0.01881s window: 144
+average rate: 20.032
+	min: 0.025s max: 0.086s std dev: 0.01850s window: 164
+average rate: 20.004
+	min: 0.025s max: 0.087s std dev: 0.01862s window: 185
+average rate: 20.045
+	min: 0.025s max: 0.087s std dev: 0.01858s window: 206
+average rate: 20.017
+	min: 0.025s max: 0.087s std dev: 0.01851s window: 226

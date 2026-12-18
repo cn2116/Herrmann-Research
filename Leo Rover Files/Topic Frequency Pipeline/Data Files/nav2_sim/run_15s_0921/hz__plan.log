@@ -1,0 +1,19 @@
+WARNING: topic [/plan] does not appear to be published yet
+average rate: 0.975
+	min: 1.021s max: 1.030s std dev: 0.00423s window: 2
+average rate: 0.852
+	min: 1.021s max: 1.470s std dev: 0.20947s window: 3
+average rate: 0.881
+	min: 1.019s max: 1.470s std dev: 0.19336s window: 4
+average rate: 0.899
+	min: 1.019s max: 1.470s std dev: 0.17897s window: 5
+average rate: 0.910
+	min: 1.019s max: 1.470s std dev: 0.16627s window: 6
+average rate: 0.920
+	min: 1.019s max: 1.470s std dev: 0.15628s window: 7
+average rate: 0.927
+	min: 1.019s max: 1.470s std dev: 0.14779s window: 8
+average rate: 0.933
+	min: 1.017s max: 1.470s std dev: 0.14069s window: 9
+average rate: 0.899
+	min: 1.017s max: 1.475s std dev: 0.17997s window: 10

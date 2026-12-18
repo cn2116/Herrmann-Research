@@ -1,0 +1,21 @@
+WARNING: topic [/tf] does not appear to be published yet
+average rate: 50.344
+	min: 0.000s max: 0.041s std dev: 0.01208s window: 52
+average rate: 51.048
+	min: 0.000s max: 0.045s std dev: 0.01204s window: 104
+average rate: 50.944
+	min: 0.000s max: 0.045s std dev: 0.01175s window: 156
+average rate: 51.054
+	min: 0.000s max: 0.045s std dev: 0.01187s window: 208
+average rate: 51.060
+	min: 0.000s max: 0.045s std dev: 0.01196s window: 260
+average rate: 51.049
+	min: 0.000s max: 0.045s std dev: 0.01181s window: 312
+average rate: 51.112
+	min: 0.000s max: 0.045s std dev: 0.01189s window: 364
+average rate: 58.208
+	min: -1.125s max: 0.045s std dev: 0.05386s window: 474
+average rate: 57.495
+	min: -1.125s max: 0.045s std dev: 0.05123s window: 527
+average rate: 56.949
+	min: -1.125s max: 0.045s std dev: 0.04895s window: 580

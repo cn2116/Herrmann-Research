@@ -1,0 +1,9 @@
+WARNING: topic [/local_costmap/clearing_endpoints] does not appear to be published yet
+average rate: 5.006
+	min: 0.199s max: 0.201s std dev: 0.00077s window: 7
+average rate: 5.002
+	min: 0.199s max: 0.201s std dev: 0.00074s window: 12
+average rate: 5.001
+	min: 0.199s max: 0.201s std dev: 0.00065s window: 17
+average rate: 5.002
+	min: 0.199s max: 0.201s std dev: 0.00065s window: 23

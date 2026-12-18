@@ -1,0 +1,23 @@
+WARNING: topic [/diagnostics] does not appear to be published yet
+average rate: 1.954
+	min: 0.000s max: 1.023s std dev: 0.51138s window: 2
+average rate: 1.965
+	min: 0.000s max: 1.023s std dev: 0.50844s window: 4
+average rate: 1.965
+	min: 0.000s max: 1.023s std dev: 0.50845s window: 6
+average rate: 1.963
+	min: 0.000s max: 1.023s std dev: 0.50912s window: 8
+average rate: 1.960
+	min: 0.000s max: 1.025s std dev: 0.50975s window: 10
+average rate: 1.959
+	min: 0.000s max: 1.025s std dev: 0.51007s window: 12
+average rate: 1.959
+	min: 0.000s max: 1.025s std dev: 0.50974s window: 14
+average rate: 1.953
+	min: 0.000s max: 1.045s std dev: 0.51132s window: 16
+average rate: 1.952
+	min: 0.000s max: 1.045s std dev: 0.51145s window: 18
+average rate: 1.949
+	min: 0.000s max: 1.045s std dev: 0.51224s window: 20
+average rate: 1.950
+	min: 0.000s max: 1.045s std dev: 0.51212s window: 22

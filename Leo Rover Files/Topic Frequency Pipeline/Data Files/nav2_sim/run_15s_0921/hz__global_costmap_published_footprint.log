@@ -1,0 +1,14 @@
+average rate: 1.000
+	min: 1.000s max: 1.000s std dev: 0.00032s window: 3
+average rate: 1.000
+	min: 1.000s max: 1.000s std dev: 0.00034s window: 4
+average rate: 1.000
+	min: 1.000s max: 1.000s std dev: 0.00031s window: 5
+average rate: 1.000
+	min: 1.000s max: 1.000s std dev: 0.00032s window: 7
+average rate: 1.000
+	min: 1.000s max: 1.001s std dev: 0.00036s window: 8
+average rate: 1.000
+	min: 1.000s max: 1.001s std dev: 0.00046s window: 9
+average rate: 1.000
+	min: 0.999s max: 1.001s std dev: 0.00052s window: 11

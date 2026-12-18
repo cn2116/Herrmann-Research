@@ -1,0 +1,13 @@
+WARNING: topic [/optimal_trajectory] does not appear to be published yet
+average rate: 20.043
+	min: 0.046s max: 0.054s std dev: 0.00197s window: 22
+average rate: 20.046
+	min: 0.043s max: 0.057s std dev: 0.00260s window: 43
+average rate: 20.024
+	min: 0.043s max: 0.057s std dev: 0.00255s window: 64
+average rate: 16.156
+	min: 0.043s max: 0.875s std dev: 0.09868s window: 69
+average rate: 16.879
+	min: 0.043s max: 0.875s std dev: 0.08704s window: 89
+average rate: 17.394
+	min: 0.043s max: 0.875s std dev: 0.07838s window: 110

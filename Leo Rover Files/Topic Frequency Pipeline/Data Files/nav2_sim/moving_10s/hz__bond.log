@@ -1,0 +1,17 @@
+WARNING: topic [/bond] does not appear to be published yet
+average rate: 148.245
+	min: 0.000s max: 0.333s std dev: 0.02764s window: 150
+average rate: 194.314
+	min: 0.000s max: 0.333s std dev: 0.01733s window: 391
+average rate: 209.434
+	min: 0.000s max: 0.333s std dev: 0.01378s window: 631
+average rate: 216.782
+	min: 0.000s max: 0.333s std dev: 0.01183s window: 870
+average rate: 221.659
+	min: 0.000s max: 0.333s std dev: 0.01055s window: 1113
+average rate: 224.620
+	min: 0.000s max: 0.333s std dev: 0.00965s window: 1354
+average rate: 226.924
+	min: 0.000s max: 0.333s std dev: 0.00897s window: 1595
+average rate: 228.393
+	min: 0.000s max: 0.333s std dev: 0.00843s window: 1834

@@ -1,0 +1,13 @@
+WARNING: topic [/local_costmap/costmap_raw] does not appear to be published yet
+average rate: 1.667
+	min: 0.599s max: 0.601s std dev: 0.00079s window: 3
+average rate: 1.667
+	min: 0.599s max: 0.601s std dev: 0.00062s window: 5
+average rate: 1.666
+	min: 0.599s max: 0.601s std dev: 0.00060s window: 7
+average rate: 1.667
+	min: 0.598s max: 0.602s std dev: 0.00109s window: 9
+average rate: 1.666
+	min: 0.598s max: 0.602s std dev: 0.00112s window: 11
+average rate: 1.667
+	min: 0.598s max: 0.602s std dev: 0.00108s window: 13

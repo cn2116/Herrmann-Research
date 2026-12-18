@@ -1,0 +1,15 @@
+WARNING: topic [/amcl_pose] does not appear to be published yet
+average rate: 0.979
+	min: 1.016s max: 1.027s std dev: 0.00586s window: 2
+average rate: 0.979
+	min: 1.016s max: 1.027s std dev: 0.00480s window: 3
+average rate: 1.168
+	min: 0.604s max: 1.027s std dev: 0.20287s window: 5
+average rate: 1.229
+	min: 0.602s max: 1.027s std dev: 0.19261s window: 7
+average rate: 1.055
+	min: 0.602s max: 1.882s std dev: 0.39654s window: 8
+average rate: 1.112
+	min: 0.597s max: 1.882s std dev: 0.37077s window: 10
+average rate: 1.171
+	min: 0.597s max: 1.882s std dev: 0.35336s window: 12

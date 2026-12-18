@@ -1,0 +1,22 @@
+WARNING: topic [/cmd_vel_nav] does not appear to be published yet
+average rate: 19.990
+	min: 0.043s max: 0.057s std dev: 0.00244s window: 22
+average rate: 19.992
+	min: 0.043s max: 0.057s std dev: 0.00196s window: 42
+average rate: 20.001
+	min: 0.043s max: 0.057s std dev: 0.00214s window: 63
+average rate: 19.994
+	min: 0.043s max: 0.057s std dev: 0.00193s window: 83
+average rate: 19.992
+	min: 0.043s max: 0.057s std dev: 0.00181s window: 104
+average rate: 17.579
+	min: 0.001s max: 0.882s std dev: 0.07781s window: 114
+average rate: 17.899
+	min: 0.001s max: 0.882s std dev: 0.07182s window: 134
+average rate: 18.148
+	min: 0.001s max: 0.882s std dev: 0.06681s window: 155
+average rate: 18.359
+	min: 0.001s max: 0.882s std dev: 0.06273s window: 176
+average rate: 18.512
+	min: 0.001s max: 0.882s std dev: 0.05931s window: 197
+failed to initialize wait set: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/wait.c:130

@@ -1,0 +1,22 @@
+# Only "Leo Rover Files" is tracked for now. To add another folder or file of
+# this Research folder later, add a "!/<name>/" line below, like the one here.
+/*
+!/.gitignore
+!/Leo Rover Files/
+
+# Generated outputs: the pipeline scripts rebuild these from the raw data.
+Leo Rover Files/**/Plots/
+Leo Rover Files/**/Workspace/*.mat
+
+# Exception: the raw CSV behind this .mat was damaged (re-saved by Excel,
+# seconds lost), so this .mat is the only good copy of the 08-12 Pi run.
+!Leo Rover Files/Process CPU Pipeline/Workspace/20260812_133251.mat
+
+# Pre-cleanup copies of the CPU pipeline scripts (git history replaces them).
+Leo Rover Files/**/_backup_before_cleanup/
+
+# OS / editor clutter
+desktop.ini
+Thumbs.db
+*.asv
+__pycache__/
