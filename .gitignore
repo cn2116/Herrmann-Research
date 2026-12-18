@@ -8,10 +8,6 @@
 Leo Rover Files/**/Plots/
 Leo Rover Files/**/Workspace/*.mat
 
-# Exception: the raw CSV behind this .mat was damaged (re-saved by Excel,
-# seconds lost), so this .mat is the only good copy of the 08-12 Pi run.
-!Leo Rover Files/Process CPU Pipeline/Workspace/20260812_133251.mat
-
 # Pre-cleanup copies of the CPU pipeline scripts (git history replaces them).
 Leo Rover Files/**/_backup_before_cleanup/
 
