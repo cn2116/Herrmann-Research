@@ -5,7 +5,7 @@
 % (Workspace\<exp>.mat); this script reads it and writes PNGs to
 % <plotsDir>\<exp>\: <topic>\ (per-topic figures), session_<label>\ (per-run
 % figures), comparison\ (cross-run figures) and summary.csv. plotsDir is set
-% under SETTINGS. Step-by-step instructions: README.txt. A relative matFile
+% under SETTINGS. Step-by-step instructions: README.md. A relative matFile
 % resolves against this script's own folder (Leo Rover
 % Files\Topic Frequency Pipeline\), so it works from any MATLAB folder.
 %
@@ -47,7 +47,7 @@
 
 % ---------------------------------------------------------------- PLOTS
 % Which plots to make in this run. Delete or %-out a line to skip it;
-% {'all'} makes all 10 plots. Not case-sensitive. See README.txt,
+% {'all'} makes all 10 plots. Not case-sensitive. See README.md,
 % "READING THE PLOTS", for how to interpret each one.
 plotsToMake = { ...
     % --- Per-topic plots (<plotsDir>\<exp>\<topic>\) ---

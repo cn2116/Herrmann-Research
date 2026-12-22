@@ -24,14 +24,14 @@ Leo Rover Files/
 │   ├── Workspace/           .mat files made by the Python script
 │   ├── read_proc_csv.py     step 1: CSV → .mat
 │   ├── plotRos2Procs.m      step 2: .mat → plots
-│   ├── README.txt           full instructions
+│   ├── README.md            full instructions
 │   └── REFACTOR_PLAN.md     plan for simplifying plotRos2Procs.m (not carried out yet)
 └── Topic Frequency Pipeline/
     ├── Data Files/          hz logs, one folder per experiment, one subfolder per run
     ├── Workspace/           .mat files made by the Python script
     ├── read_hz_logs.py      step 1: logs → .mat
     ├── plotRos2Hz.m         step 2: .mat → plots and summary.csv
-    └── README.txt           full instructions
+    └── README.md            full instructions
 Write Up/
 └── Write Up.docx            working draft of the research write-up
 ```
@@ -91,10 +91,10 @@ To choose which plots are made, edit `plotsToMake` at the top of either MATLAB s
 - **Simulated topic rates depend on simulator speed.** Gazebo often runs slower than real time, which lowers every simulated sensor's rate. `plotRos2Hz.m` also reports rates corrected for this.
 - **Topics in the `hz` logs were measured one after another**, so their time axes do not line up with each other.
 
-Each pipeline's `README.txt` explains every plot, setting and option, and covers troubleshooting: [Process CPU](Leo%20Rover%20Files/Process%20CPU%20Pipeline/README.txt), [Topic Frequency](Leo%20Rover%20Files/Topic%20Frequency%20Pipeline/README.txt).
+Each pipeline's `README.md` explains every plot, setting and option, and covers troubleshooting: [Process CPU](Leo%20Rover%20Files/Process%20CPU%20Pipeline/README.md), [Topic Frequency](Leo%20Rover%20Files/Topic%20Frequency%20Pipeline/README.md).
 
 ## Not done yet
 
 - **Reading the 12-15-2026 topic data.** `topic_rates_*.csv` is a different format from the `hz_*.log` files, and `read_hz_logs.py` cannot read it.
-- **Comparing CPU use with topic rates.** Section 8 of the Topic Frequency `README.txt` describes the planned plots.
+- **Comparing CPU use with topic rates.** Section 8 of the Topic Frequency `README.md` describes the planned plots.
 - **Simplifying `plotRos2Procs.m`**, following `REFACTOR_PLAN.md`.

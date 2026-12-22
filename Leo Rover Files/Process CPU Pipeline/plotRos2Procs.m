@@ -4,7 +4,7 @@
 % (Workspace\<exp>.mat); this script reads it and writes PNGs to
 % <plotsDir>\<exp>\<node>\ (per-node figures) and
 % <plotsDir>\<exp>\session_<label>\ (per-run figures); plotsDir is set under
-% SETTINGS. Step-by-step instructions: README.txt. A relative matFile
+% SETTINGS. Step-by-step instructions: README.md. A relative matFile
 % resolves against this script's own folder (Leo Rover Files\Process CPU
 % Pipeline\), so it works from any MATLAB current folder.
 %
@@ -28,7 +28,7 @@
 
 % ---------------------------------------------------------------- PLOTS
 % Which plots to make in this run. Delete or %-out a line to skip it;
-% {'all'} makes every plot. Not case-sensitive. See README.txt,
+% {'all'} makes every plot. Not case-sensitive. See README.md,
 % "READING THE PLOTS", for how to interpret each one.
 plotsToMake = { ...
     'nodeStair'     % <node>_stair.png: cumulative CPU since first seen,

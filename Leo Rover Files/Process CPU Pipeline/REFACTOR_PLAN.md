@@ -9,7 +9,7 @@ Work in this folder (`Leo Rover Files/Process CPU Pipeline/`). Files involved:
 | File | Role | Change |
 |---|---|---|
 | `plotRos2Procs.m` | MATLAB plotting script, 763 lines | Rewrite (target: 250-300 lines) |
-| `README.txt` | User instructions | Update sections 4, 5 and 6 to match |
+| `README.md` | User instructions | Update sections 4, 5 and 6 to match |
 | `read_proc_csv.py` | Turns the `proc_*.csv` logs into `Workspace/<exp>.mat` | Do not change |
 | `Workspace/20260812_133251.mat` | Test input | Do not change |
 
@@ -25,7 +25,7 @@ Do not commit unless the user asks.
 1. Run the old script once and save its console output and PNG list (see
    "Verification").
 2. Rewrite `plotRos2Procs.m` as described in Part 1.
-3. **Edit `README.txt`** so it matches the new script (see "Edit README.txt").
+3. **Edit `README.md`** so it matches the new script (see "Edit README.md").
    This step is required: the refactor is not finished while the README still
    describes the old settings and plots.
 4. Run the verification checklist and report.
@@ -201,9 +201,9 @@ section headings). Add a first line that points to this file for the details.
 The block is the guide for a later agent or reader who opens only the `.m`
 file, so keep it under 40 lines.
 
-### Edit README.txt
+### Edit README.md
 
-Read `README.txt` in full first, then edit it in place. Keep its plain-text
+Read `README.md` in full first, then edit it in place. Keep its Markdown
 format, heading style and Windows-style paths.
 
 - Section 4 (plot step): replace the `plotsToMake` instructions with the
@@ -241,7 +241,7 @@ The refactor is done when:
    stops with the list of nodes.
 6. Look at one PNG of each of the five types and confirm that titles, legends
    and axis labels are readable and nothing overlaps.
-7. `README.txt` mentions no setting or plot that no longer exists.
+7. `README.md` mentions no setting or plot that no longer exists.
 
 Report the old and new line counts, and anything in the list above that could
 not be checked.
@@ -253,7 +253,7 @@ Each entry can be added on its own unless it names a prerequisite. When the
 user asks for one, port the code from commit `3096d97`, adapt it to the new
 data layout (`E`, `CUM`, `SEEN`, `RATE`, `OTHER`, `NPID`), give it its own
 `want.*` flag or setting, update the `OPTIONAL ADD-BACKS` block in the script
-(move the entry out of it), and update `README.txt`.
+(move the entry out of it), and update `README.md`.
 
 Rough costs are lines added to the script.
 
