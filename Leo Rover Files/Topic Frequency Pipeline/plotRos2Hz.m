@@ -3,10 +3,10 @@
 %
 % Plotting only. read_hz_logs.py turns the hz_*.log files into a .mat
 % (Workspace\<exp>.mat); this script reads it and writes PNGs to
-% Plots\<exp>\<topic>\ (per-topic figures), Plots\<exp>\session_<label>\
-% (per-run figures) and Plots\<exp>\comparison\ (cross-run figures), plus
-% Plots\<exp>\summary.csv. Step-by-step instructions: README.txt. All
-% relative paths resolve against this script's own folder (Leo Rover
+% <plotsDir>\<exp>\: <topic>\ (per-topic figures), session_<label>\ (per-run
+% figures), comparison\ (cross-run figures) and summary.csv. plotsDir is set
+% under SETTINGS. Step-by-step instructions: README.txt. A relative matFile
+% resolves against this script's own folder (Leo Rover
 % Files\Topic Frequency Pipeline\), so it works from any MATLAB folder.
 %
 % Overview of the script:
@@ -50,14 +50,14 @@
 % {'all'} makes all 10 plots. Not case-sensitive. See README.txt,
 % "READING THE PLOTS", for how to interpret each one.
 plotsToMake = { ...
-    % --- Per-topic plots (Plots\<exp>\<topic>\) ---
+    % --- Per-topic plots (<plotsDir>\<exp>\<topic>\) ---
     'topicRate'           % <topic>_rate.png: de-cumulated interval rate +
                           %   cumulative average rate, one tile per run
     'topicPeriod'         % <topic>_period.png: inter-message period (ms),
                           %   +/-1 std band, and min/max envelope, per run
     'topicCumulative'     % <topic>_messages.png: cumulative messages vs.
                           %   estimated elapsed time, one line per run
-    % --- Per-run / session plots (Plots\<exp>\session_<label>\) ---
+    % --- Per-run / session plots (<plotsDir>\<exp>\session_<label>\) ---
     'sessionRateGrid'     % session_<label>_rate.png: topicRate tiles for
                           %   every active topic in a run (per-topic y-axis)
     'sessionTrafficShare' % session_<label>_share.png: total msgs/s share by
@@ -66,7 +66,7 @@ plotsToMake = { ...
                           %   chart of all topics (including silent 0 Hz)
     % 'sessionJitterMap'  % session_<label>_jitter.png: frequency (log Hz)
                           %   vs. jitter CV (%), sized/colored by stall factor
-    % --- Cross-run comparison plots (Plots\<exp>\comparison\) ---
+    % --- Cross-run comparison plots (<plotsDir>\<exp>\comparison\) ---
     'trialCompare'        % compare_rates.png: grouped log-Hz rates + % delta
                           %   vs. baseline (raw wall-clock & RTF-normalized)
     'ratioHeatmap'        % compare_ratio_heatmap.png: topics x runs heatmap
@@ -77,12 +77,14 @@ plotsToMake = { ...
 
 % ------------------------------------------------------------- SETTINGS
 matFile     = fullfile('Workspace', 'sim_study.mat');  % from read_hz_logs.py
-outDir      = '';           % '' = Plots\<matFile name>; one subfolder per topic,
+plotsDir    = ['C:\Users\nidro\Desktop\CUA Folders\' ...  % where all plots are saved
+    'CUA--Fifth Semester, Junior\Research\Leo Rover Plots\Topic Rate Plots'];
+outDir      = '';           % '' = <plotsDir>\<matFile name>; one subfolder per topic,
                             % one per session (run) and comparison\ inside it
 saveFigures = true;         % write PNGs (200 dpi)
 closeFigures = false;       % true = close each figure once its PNG is written
                             % (use for experiments with dozens of topics)
-exportSummaryCsv = true;    % also write the console tables to Plots\<exp>\summary.csv
+exportSummaryCsv = true;    % also write the console tables to <outDir>\summary.csv
 topicFilter = {};           % {} = all topics; {'/odom'} = that topic only;
                             % case-insensitive substring match, e.g. {'camera'}
 excludeTopics = {};         % topics left out of every plot and table (exact
@@ -164,7 +166,7 @@ if isempty(here), here = pwd; end
 if isempty(regexp(matFile, '^([A-Za-z]:)?[\\/]', 'once')), matFile = fullfile(here, matFile); end
 % Experiment name = .mat filename without extension; used for the output folder.
 [~, expName] = fileparts(matFile);
-if isempty(outDir), outDir = fullfile(here, 'Plots', expName); end
+if isempty(outDir), outDir = fullfile(plotsDir, expName); end
 
 % Load the variables written by read_hz_logs.py. Cell arrays become column
 % cellstr; the run x topic arrays are reshaped explicitly because a 1-run or

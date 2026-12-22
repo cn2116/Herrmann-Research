@@ -2,9 +2,10 @@
 %
 % Plotting only. read_proc_csv.py turns the proc_*.csv logs into a .mat
 % (Workspace\<exp>.mat); this script reads it and writes PNGs to
-% Plots\<exp>\<node>\ (per-node figures) and Plots\<exp>\session_<label>\
-% (per-run figures). Step-by-step instructions: README.txt. All relative
-% paths resolve against this script's own folder (Leo Rover Files\Process CPU
+% <plotsDir>\<exp>\<node>\ (per-node figures) and
+% <plotsDir>\<exp>\session_<label>\ (per-run figures); plotsDir is set under
+% SETTINGS. Step-by-step instructions: README.txt. A relative matFile
+% resolves against this script's own folder (Leo Rover Files\Process CPU
 % Pipeline\), so it works from any MATLAB current folder.
 %
 % Overview of the script:
@@ -47,7 +48,9 @@ plotsToMake = { ...
 
 % ------------------------------------------------------------- SETTINGS
 matFile     = fullfile('Workspace', '20260812_133251.mat');  % from read_proc_csv.py
-outDir      = '';           % '' = Plots\<matFile name>; one subfolder per node
+plotsDir    = ['C:\Users\nidro\Desktop\CUA Folders\' ...  % where all plots are saved
+    'CUA--Fifth Semester, Junior\Research\Leo Rover Plots\CPU Process Plots'];
+outDir      = '';           % '' = <plotsDir>\<matFile name>; one subfolder per node
                             % and one per session (run) inside it
 saveFigures = true;         % write PNGs (200 dpi); nothing else is saved
 nCores      = struct('pi', 4, 'jetson', 6);  % all cores = 100% on the capacity plot.
@@ -101,7 +104,7 @@ if isempty(here), here = pwd; end
 if isempty(regexp(matFile, '^([A-Za-z]:)?[\\/]', 'once')), matFile = fullfile(here, matFile); end
 % Experiment name = .mat filename without extension; used for the output folder.
 [~, expName] = fileparts(matFile);
-if isempty(outDir), outDir = fullfile(here, 'Plots', expName); end
+if isempty(outDir), outDir = fullfile(plotsDir, expName); end
 
 % Load the variables written by read_proc_csv.py and convert the cell
 % arrays to column cellstr / cell so they index the same way everywhere.
@@ -271,7 +274,7 @@ if want.nodeStair
         fig = stairFigure({'Name', ['Cumulative CPU - ' nodes{idx}]}, E(rr), ser(rr, idx), col(rr.'), ...
             labels(rr), nodes{idx}, [note '; dots = sightings, held flat between them; lines end at last sighting'], ...
             'southeast', xlab);
-        % Saved to Plots\<exp>\<node>\<node>_stair.png
+        % Saved to <plotsDir>\<exp>\<node>\<node>_stair.png
         if saveFigures, savePng(fig, fullfile(outDir, safeName(nodes{idx})), [safeName(nodes{idx}) '_stair']); nSaved = nSaved + 1; end
     end
 end

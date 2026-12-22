@@ -7,16 +7,21 @@ steps: a Python prep step that reads the logs into a .mat file, and a MATLAB
 plot step that draws the figures. No code edits are needed for new logs;
 you only change settings at the top of the MATLAB script.
 
-Folder layout (everything stays inside "Leo Rover Files\Topic Frequency
-Pipeline"; its sibling folder "Leo Rover Files\Process CPU Pipeline" holds
-the separate ps / CPU pipeline, with its own README.txt):
+Folder layout (everything except the plots stays inside "Leo Rover
+Files\Topic Frequency Pipeline"; its sibling folder "Leo Rover
+Files\Process CPU Pipeline" holds the separate ps / CPU pipeline, with its own README.txt):
 
     Data Files\           the hz_*.log files (inputs, never changed), one
                           subfolder per experiment, one per trial inside it
     read_hz_logs.py       prep step (Python)
     plotRos2Hz.m          plot step (MATLAB)
     Workspace\<exp>.mat   written by the prep step
-    Plots\<exp>\          written by the plot step:
+
+The plot step writes its output outside this folder, to
+
+    C:\Users\nidro\Desktop\CUA Folders\CUA--Fifth Semester, Junior\Research\Leo Rover Plots\Topic Rate Plots\
+
+    <exp>\                one folder per experiment:
       <topic>\              <topic>_rate.png, _period.png, _messages.png
                             (one folder per topic, e.g. imu_data_raw\)
       session_<label>\      session_<label>_rate.png, _share.png,
@@ -125,7 +130,7 @@ overrides the guesses for that run:
    Explorer you can click the address bar, type powershell and press Enter.
    Or cd to it from any terminal:
 
-       cd "C:\Users\nidro\Desktop\CUA Folders\CUA--Fifth Semester, Junior\Research\Leo Rover Files\Topic Frequency Pipeline"
+       cd "C:\Users\nidro\Desktop\Herrmann-Research\Leo Rover Files\Topic Frequency Pipeline"
 
 2. Run it on the experiment folder (subfolder mode):
 
@@ -210,7 +215,7 @@ Example: only the camera and IMU topics, labelled as physical rover runs:
 
 1. Start MATLAB and change to this folder, for example:
 
-       cd 'C:\Users\nidro\Desktop\CUA Folders\CUA--Fifth Semester, Junior\Research\Leo Rover Files\Topic Frequency Pipeline'
+       cd 'C:\Users\nidro\Desktop\Herrmann-Research\Leo Rover Files\Topic Frequency Pipeline'
 
 2. Open plotRos2Hz.m. Under SETTINGS, set matFile to the file the prep
    step saved:
@@ -221,8 +226,12 @@ Example: only the camera and IMU topics, labelled as physical rover runs:
 
        plotRos2Hz
 
-4. The PNGs appear in "Plots\<exp>\", for example "Plots\sim_study\". With
-   the 7 default plots and sim_study that is 8 topic folders with 3 PNGs
+4. The PNGs appear in an <exp> folder, for example "sim_study\", inside the
+   plots folder set by plotsDir:
+
+       C:\Users\nidro\Desktop\CUA Folders\CUA--Fifth Semester, Junior\Research\Leo Rover Plots\Topic Rate Plots
+
+   With the 7 default plots and sim_study that is 8 topic folders with 3 PNGs
    each, 2 session folders with 2 PNGs each, comparison\ with 2 PNGs, and
    summary.csv. Re-running overwrites them. The console prints each run's
    RTF, a per-run topic table and the comparison table (section 5).
@@ -254,7 +263,9 @@ expectedHz is set (the run is then compared to the expected rates).
 Settings
 --------
 matFile             the .mat to plot (relative to this folder)
-outDir              '' = Plots\<matFile name>
+plotsDir            the folder all plots are saved under; change it if you
+                    move the plots or use another computer
+outDir              '' = <plotsDir>\<matFile name>
 saveFigures         false = draw the figures but write no PNGs
 closeFigures        true = close each figure after saving it (use it for
                     experiments with dozens of topics, e.g. nav2_sim)
@@ -526,7 +537,7 @@ jitterCompare  [optional, commented out by default]  (comparison\compare_jitter.
 
 summary.csv and the console statistics
 --------------------------------------
-summary.csv (Plots\<exp>\summary.csv, or summary_<topic> / _selected with
+summary.csv (<plotsDir>\<exp>\summary.csv, or summary_<topic> / _selected with
 topicFilter) holds the same two tables the console prints:
 
 1. Per-run topic summary: Reports, Messages (window + 1; "~" = estimated

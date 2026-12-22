@@ -87,7 +87,8 @@ Keep the settings at the top of the file as the only part the user edits:
     want.capacity     = true;   % session_<label>_capacity.png
 
     matFile     = fullfile('Workspace', '20260812_133251.mat');
-    outDir      = '';           % '' = Plots/<matFile name>
+    plotsDir    = ...           % keep the current value (Leo Rover Plots\CPU Process Plots)
+    outDir      = '';           % '' = <plotsDir>\<matFile name>
     saveFigures = true;
     nCores      = struct('pi', 4, 'jetson', 6);
     rateWin_s   = 30;           % window for the CPU rate (s)
@@ -146,7 +147,7 @@ check. Remove every `refine ...` diagnostic line.
 ### Plots
 
 Five plot types. Output folders and filenames stay as they are now:
-`Plots/<exp>/<node>/<node>_stair.png`, `Plots/<exp>/session_<label>/session_<label>_rate.png`,
+`<plotsDir>/<exp>/<node>/<node>_stair.png`, `<plotsDir>/<exp>/session_<label>/session_<label>_rate.png`,
 and so on.
 
 1. **`nodeStair`**: one figure per selected node, one line per run.
@@ -224,7 +225,7 @@ MATLAB is on the PATH. From this folder run:
 
 Before rewriting, run the old script once the same way and save its console
 output and the list of PNGs it writes (set `outDir` to a scratch folder for
-that run so the existing `Plots/` is not overwritten, then restore it).
+that run so the existing plots in `plotsDir` are not overwritten, then restore it).
 
 The refactor is done when:
 

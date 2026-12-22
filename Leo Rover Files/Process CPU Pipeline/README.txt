@@ -7,15 +7,21 @@ into a .mat file, and a MATLAB plot step that draws the figures. No code
 edits are needed for a new log; you only change settings at the top of the
 MATLAB script.
 
-Folder layout (everything stays inside "Leo Rover Files\Process CPU
-Pipeline"; its sibling folder "Leo Rover Files\Topic Frequency Pipeline"
-holds the separate ros2 topic hz pipeline, with its own README.txt):
+Folder layout (everything except the plots stays inside "Leo Rover
+Files\Process CPU Pipeline"; its sibling folder "Leo Rover
+Files\Topic Frequency Pipeline" holds the separate ros2 topic hz pipeline,
+with its own README.txt):
 
     Data Files\           the CSV logs (inputs, never changed)
     read_proc_csv.py      prep step (Python)
     plotRos2Procs.m       plot step (MATLAB)
     Workspace\<exp>.mat   written by the prep step
-    Plots\<exp>\          PNGs written by the plot step:
+
+The plot step writes its PNGs outside this folder, to
+
+    C:\Users\nidro\Desktop\CUA Folders\CUA--Fifth Semester, Junior\Research\Leo Rover Plots\CPU Process Plots\
+
+    <exp>\                one folder per experiment:
       <node>\               <node>_stair.png, <node>_rate.png
                             (one folder per ROS2 node)
       session_<label>\      session_<label>_stair.png, _rate.png,
@@ -64,7 +70,7 @@ snapshot about every 3 s (a "collection") and keeps the top 40 processes.
    Explorer you can click the address bar, type powershell and press Enter.
    (If on Linux, open a terminal there.) Or cd to it from any terminal:
 
-       cd "C:\Users\nidro\Desktop\CUA Folders\CUA--Fifth Semester, Junior\Research\Leo Rover Files\Process CPU Pipeline"
+       cd "C:\Users\nidro\Desktop\Herrmann-Research\Leo Rover Files\Process CPU Pipeline"
 
 2. Run:
 
@@ -136,7 +142,7 @@ Example: keep only nodes from your own workspace and drop rosapi:
 
 1. Start MATLAB and change to this folder, for example:
 
-       cd 'C:\Users\nidro\Desktop\CUA Folders\CUA--Fifth Semester, Junior\Research\Leo Rover Files\Process CPU Pipeline'
+       cd 'C:\Users\nidro\Desktop\Herrmann-Research\Leo Rover Files\Process CPU Pipeline'
 
 2. Open plotRos2Procs.m. Under SETTINGS, set matFile to the file the prep
    step saved:
@@ -153,12 +159,15 @@ Example: keep only nodes from your own workspace and drop rosapi:
 
        plotRos2Procs
 
-4. The PNGs appear in "Plots\<exp>\", for example
-   "Plots\20260812_133251\", sorted into one folder per node and one per
-   session (run):
+4. The PNGs appear in an <exp> folder, for example "20260812_133251\",
+   inside the plots folder set by plotsDir:
 
-       Plots\20260812_133251\micro_ros_agent\micro_ros_agent_rate.png
-       Plots\20260812_133251\session_pi_20260812_133251\
+       C:\Users\nidro\Desktop\CUA Folders\CUA--Fifth Semester, Junior\Research\Leo Rover Plots\CPU Process Plots
+
+   They are sorted into one folder per node and one per session (run):
+
+       20260812_133251\micro_ros_agent\micro_ros_agent_rate.png
+       20260812_133251\session_pi_20260812_133251\
            session_pi_20260812_133251_capacity.png
 
    With all six plots on and 13 nodes, that is 13 node folders with 2
@@ -198,9 +207,10 @@ nodeFilter = {'heading'}; makes only heading_controller_rate.png and
 session_pi_20260812_133251_capacity_heading_controller.png. See READING THE
 PLOTS for what each one shows.
 
-Other settings: outDir ('' = Plots\<exp>; the node and session folders are
-made inside it), saveFigures (false = draw the
-figures but write no PNGs), smoothWin_s (moving-average window, 15 s).
+Other settings: plotsDir (the folder all plots are saved under; change it if
+you move the plots or use another computer), outDir ('' = <plotsDir>\<exp>;
+the node and session folders are made inside it), saveFigures (false = draw
+the figures but write no PNGs), smoothWin_s (moving-average window, 15 s).
 
 
 5. READING THE PLOTS
