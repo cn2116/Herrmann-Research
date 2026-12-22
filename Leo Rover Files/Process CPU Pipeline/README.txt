@@ -74,7 +74,7 @@ snapshot about every 3 s (a "collection") and keeps the top 40 processes.
 
 2. Run:
 
-       python read_proc_csv.py "Data Files" (the folder where the .csv files are)
+       python read_proc_csv.py "Data Files\08-12-2026" (the folder where the .csv files are)
 
    or, for an experiment subfolder:
 
@@ -134,7 +134,7 @@ capacity plot.
 
 Example: keep only nodes from your own workspace and drop rosapi:
 
-    python read_proc_csv.py "Data Files" --include "ros2_ws" --exclude "rosapi"
+    python read_proc_csv.py "Data Files\08-12-2026" --include "ros2_ws" --exclude "rosapi"
 
 
 4. PLOT STEP (MATLAB)
@@ -339,7 +339,7 @@ ratio  (session_<label>_ratio.png, one figure per run)
     run there under another path, tell the prep step what to look for, for
     example:
 
-        python read_proc_csv.py "Data Files" --include "my_ros_ws|ros2"
+        python read_proc_csv.py "Data Files\08-12-2026" --include "my_ros_ws|ros2"
 
 "refinement (%CPU floor): N of M sightings tightened by TIME or monotonicity"
     At N snapshots the range %CPU allows for the CPU time was narrowed,
