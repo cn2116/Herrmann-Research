@@ -12,11 +12,9 @@ plotRos2Hz.m          plot step (MATLAB)
 Workspace\<exp>.mat   written by the prep step
 ```
 
-The plot step writes its output outside this folder, to:
+MATLAB saves plots in a separate folder on your computer, specified by `plotsDir`. By default, each experiment gets its own subfolder.
 
 ```text
-C:\Users\nidro\Desktop\CUA Folders\CUA--Fifth Semester, Junior\Research\Leo Rover Plots\Topic Rate Plots\
-
 <exp>\                one folder per experiment:
   <topic>\              <topic>_rate.png, _period.png, _messages.png
                         (one folder per topic, e.g. imu_data_raw\)
@@ -120,10 +118,10 @@ condition=moving
 
 ## 3. Prep step (Python)
 
-1. Open a terminal in `Leo Rover Files\Topic Frequency Pipeline`. In File Explorer you can click the address bar, type `powershell` and press Enter. Or cd to it from any terminal:
+1. Open a terminal in `Leo Rover Files\Topic Frequency Pipeline`. In File Explorer you can click the address bar, type `powershell` and press Enter. If your terminal is already at the repository root, run this command instead.
 
    ```powershell
-   cd "C:\Users\nidro\Desktop\Herrmann-Research\Leo Rover Files\Topic Frequency Pipeline"
+   cd "Leo Rover Files\Topic Frequency Pipeline"
    ```
 
 2. Run it on the experiment folder (subfolder mode):
@@ -218,10 +216,10 @@ python read_hz_logs.py "Data Files\pi_study" --include "camera|imu" --source pi
 
 ## 4. Plot step (MATLAB)
 
-1. Start MATLAB and change to this folder, for example:
+1. In MATLAB, start at the repository root and change to the pipeline folder.
 
    ```matlab
-   cd 'C:\Users\nidro\Desktop\Herrmann-Research\Leo Rover Files\Topic Frequency Pipeline'
+   cd 'Leo Rover Files\Topic Frequency Pipeline'
    ```
 
 2. Open `plotRos2Hz.m`. Under SETTINGS, set `matFile` to the file the prep step saved:
@@ -230,17 +228,13 @@ python read_hz_logs.py "Data Files\pi_study" --include "camera|imu" --source pi
    matFile = fullfile('Workspace', 'sim_study.mat');
    ```
 
-3. Run it from the MATLAB command window:
+3. Set `plotsDir` under SETTINGS to the folder where you want to save the plots. Then run the script from the MATLAB command window.
 
    ```matlab
    plotRos2Hz
    ```
 
-4. The PNGs appear in an `<exp>` folder, for example `sim_study\`, inside the plots folder set by `plotsDir`:
-
-   ```text
-   C:\Users\nidro\Desktop\CUA Folders\CUA--Fifth Semester, Junior\Research\Leo Rover Plots\Topic Rate Plots
-   ```
+4. In this example, MATLAB saves the plots in `<plotsDir>\sim_study\`.
 
    With the 7 default plots and `sim_study` that is 8 topic folders with 3 PNGs each, 2 session folders with 2 PNGs each, `comparison\` with 2 PNGs, and `summary.csv`. Re-running overwrites them. The console prints each run's RTF, a per-run topic table and the comparison table ([section 5](#summarycsv-and-the-console-statistics)).
 

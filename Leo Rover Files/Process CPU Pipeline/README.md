@@ -11,11 +11,9 @@ plotRos2Procs.m       plot step (MATLAB)
 Workspace\<exp>.mat   written by the prep step
 ```
 
-The plot step writes its PNGs outside this folder, to:
+MATLAB saves plots in a separate folder on your computer, specified by `plotsDir`. By default, each experiment gets its own subfolder.
 
 ```text
-C:\Users\nidro\Desktop\CUA Folders\CUA--Fifth Semester, Junior\Research\Leo Rover Plots\CPU Process Plots\
-
 <exp>\                one folder per experiment:
   <node>\               <node>_stair.png, <node>_rate.png
                         (one folder per ROS2 node)
@@ -62,10 +60,10 @@ Each CSV file is one "run" (one logging session). The logger takes a ps snapshot
 
 ## 3. Prep step (Python)
 
-1. Open a terminal in `Leo Rover Files\Process CPU Pipeline`. In File Explorer you can click the address bar, type `powershell` and press Enter. (If on Linux, open a terminal there.) Or cd to it from any terminal:
+1. Open a terminal in `Leo Rover Files\Process CPU Pipeline`. In File Explorer you can click the address bar, type `powershell` and press Enter. (If on Linux, open a terminal there.) If your terminal is already at the repository root, run this command instead.
 
    ```powershell
-   cd "C:\Users\nidro\Desktop\Herrmann-Research\Leo Rover Files\Process CPU Pipeline"
+   cd "Leo Rover Files\Process CPU Pipeline"
    ```
 
 2. Run it on the folder where the `.csv` files are:
@@ -133,10 +131,10 @@ python read_proc_csv.py "Data Files\08-12-2026" --include "ros2_ws" --exclude "r
 
 ## 4. Plot step (MATLAB)
 
-1. Start MATLAB and change to this folder, for example:
+1. In MATLAB, start at the repository root and change to the pipeline folder.
 
    ```matlab
-   cd 'C:\Users\nidro\Desktop\Herrmann-Research\Leo Rover Files\Process CPU Pipeline'
+   cd 'Leo Rover Files\Process CPU Pipeline'
    ```
 
 2. Open `plotRos2Procs.m`. Under SETTINGS, set `matFile` to the file the prep step saved:
@@ -151,17 +149,13 @@ python read_proc_csv.py "Data Files\08-12-2026" --include "ros2_ws" --exclude "r
    nCores = struct('pi', 4, 'jetson', 6);
    ```
 
-3. Run it from the MATLAB command window:
+3. Set `plotsDir` under SETTINGS to the folder where you want to save the plots. Then run the script from the MATLAB command window.
 
    ```matlab
    plotRos2Procs
    ```
 
-4. The PNGs appear in an `<exp>` folder, for example `20260812_133251\`, inside the plots folder set by `plotsDir`:
-
-   ```text
-   C:\Users\nidro\Desktop\CUA Folders\CUA--Fifth Semester, Junior\Research\Leo Rover Plots\CPU Process Plots
-   ```
+4. In this example, MATLAB saves the plots in `<plotsDir>\20260812_133251\`.
 
    They are sorted into one folder per node and one per session (run):
 
