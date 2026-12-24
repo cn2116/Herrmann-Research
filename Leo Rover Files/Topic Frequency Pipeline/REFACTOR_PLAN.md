@@ -33,14 +33,14 @@ For each data set, save these in `Plots/<data set name>/`:
 | `README.md` | Move the old one, then write a new one. One page |
 | `read_hz_logs.py`, `Workspace/` | Move. No longer needed, because MATLAB reads both formats directly |
 | `Data Files/` | Do not change |
-| `../../.gitignore` | Add `Leo Rover Files/*/Plots/` and `Leo Rover Files/Old Files/`, if they are not there yet |
-| `../../README.md` | Update every part that describes this pipeline |
+| `../../.gitignore` | Add `Leo Rover Files/*/Plots/`, if it is not there yet |
+| `../../README.md` | Update every part that describes this pipeline, and add `Old Files/` to the repository layout |
 
-The old code also stays in git at commit `d78169e`. Do not commit unless the user asks.
+Do not commit unless the user asks. When you do, include the moved files in `Old Files/`.
 
 ## Move the old files first
 
-Before writing anything new, move the old files to `../Old Files/Topic Frequency Pipeline/`, so the user can keep them somewhere else as a reference. Move these together:
+Before writing anything new, move the old files to `../Old Files/Topic Frequency Pipeline/`, so they stay in the repo as a reference. Use `git mv`, so git records them as moved. Move these together:
 
 - `plotRos2Hz.m`
 - `read_hz_logs.py`
@@ -52,7 +52,7 @@ Rules for the move:
 - Keep the file names and the `Workspace/` folder as they are. The old scripts look for `Workspace/` next to themselves, so they still work after the move.
 - Do not change the old files, and do not move `Data Files/` or this prompt.
 - If `../Old Files/Topic Frequency Pipeline/` already has files in it, stop and ask instead of overwriting them.
-- Add `Leo Rover Files/Old Files/` to `../../.gitignore`, so the user can move the folder off this computer without git noticing.
+- Keep `Old Files/` in the repo. Do not add it to `.gitignore`.
 - The new `plotRos2Hz.m` and `README.md` must not depend on anything in `Old Files`.
 
 ## Input
