@@ -30,7 +30,7 @@ For each log, save these in `Plots/<csv file name>/`:
 
 | File | Change |
 |---|---|
-| `plotRos2Procs.m` | Move the old one, then write a new one. Aim for about 80 lines, 110 at most, including comments |
+| `plotRos2Procs.m` | Move the old one, then write a new one. Aim for about 90 lines, 120 at most, including comments |
 | `README.md` | Move the old one, then write a new one. One page |
 | `read_proc_csv.py`, `Workspace/` | Move. No longer needed, because MATLAB reads the `.csv` directly |
 | `Data Files/` | Do not change |
@@ -58,15 +58,23 @@ Rules for the move:
 
 ## Input
 
-A `proc_by_cpu_*.csv` log has one row per process per snapshot, with a snapshot about every 3 seconds. Only the top 40 processes by CPU are listed. The script uses these columns:
+The logger writes two files at the same time. Both have the same columns, and the script needs both:
+
+| File | Lists | Used for |
+|---|---|---|
+| `proc_by_cpu_*.csv` | The 40 processes using the most CPU | The plots |
+| `proc_by_mem_*.csv` | The 40 processes using the most memory | Finding parent processes that are missing from the first file |
+
+Each file has one row per process per snapshot, with a snapshot about every 3 seconds. The script uses these columns:
 
 | Column | Meaning |
 |---|---|
 | `timestamp` | Time of the snapshot |
-| `pid` | Process ID |
+| `pid` | Process ID, a number that identifies one running process |
+| `ppid` | Parent process ID: the `pid` of the process that started this one |
 | `time` | Total CPU time the process has used since it launched, in whole seconds |
-| `comm` | Short command name |
-| `args` | Command line, which contains the full process name |
+| `comm` | Short command name, cut to 15 characters |
+| `args` | Command line. Used only to label the plots |
 
 ## The script
 
@@ -88,14 +96,58 @@ snapshots = unique(log.timestamp);
 time = seconds(snapshots - snapshots(1));
 ```
 
-**2. Keep the ROS2 processes and name them.** The name is the text after the last `/` in the command line, up to the next space. Stop with a clear error if no ROS2 processes are found.
+**2. Find the ROS2 processes from their parents.** Do not search the command lines for ROS2 folder names, as the old Python script did. Use the parent process IDs instead.
+
+`ros2 launch` and `ros2 run` both appear in the log as a process called `ros2`, and that process is the parent of every node it starts. So start from the `ros2` processes, then collect their children, their children's children, and so on until no more are found:
 
 ```matlab
-isRos = contains(log.args, ["/opt/ros/", "install/", "ros2_ws"]) | startsWith(log.comm, "micro_ros");
-log = log(isRos, :);
+% Every process in either log, with its parent
+memoryLog = readtable(strrep(csvFile, '_cpu_', '_mem_'), 'TextType', 'string', 'Delimiter', ',');
+columns = ["pid", "ppid", "comm"];
+family = unique([log(:, columns); memoryLog(:, columns)]);
+
+rosPids = unique(family.pid(family.comm == "ros2"));
+if isempty(rosPids)
+    error('No ROS2 processes found in %s', csvFile)
+end
+count = 0;
+while numel(rosPids) > count
+    count = numel(rosPids);
+    children = family.pid(ismember(family.ppid, rosPids));
+    rosPids = union(rosPids, children);
+end
+log = log(ismember(log.pid, rosPids), :);
+```
+
+For example, in the 12-15-2026 log:
+
+```text
+ros2 (650)
+├── robot_state_publisher (809)
+├── imu_filter (816)
+└── ... 9 more nodes
+ros2 (651)                  only in the memory log
+└── micro_ros_agent (754)
+ros2 (3519)
+├── map_server (3522)
+└── ... 11 more nodes
+```
+
+Three points need a comment:
+
+- The memory log is needed because a `ros2` process uses almost no CPU once its nodes are running, so it can drop out of the CPU log. Without the memory log, `micro_ros_agent` would be missed in the 12-15-2026 data. Only the family tree uses the memory log; all CPU times come from the CPU log.
+- The numbers alone cannot show which parent is ROS2, so the search starts from the exact name `ros2`. That is the only name the search uses.
+- The loop stops when a pass finds nothing new. In the logs so far, every node is a direct child of a `ros2` process, but the loop also finds nodes started through another script.
+
+Then label the processes for the plots. The label must come from `args`, because `comm` is cut to 15 characters and is just `python3` for many nodes. Take the text after the last `/`, up to the next space:
+
+```matlab
+log = log(~contains(log.args, "<defunct>"), :);
 log.name = regexprep(log.args, '^.*/([^/\s]+).*$', '$1');
 names = unique(log.name);
 ```
+
+`<defunct>` marks a process that has finished but is still listed. Its command line is gone, so without the first line it would show up as an extra process with a wrong name.
 
 **3. Find the cumulative CPU time**, one row per snapshot and one column per process name.
 
@@ -145,9 +197,9 @@ Write a new one-page README:
 
 1. What the pipeline does, in two sentences.
 2. The steps from `.csv` to plots, as a numbered list. This should be enough:
-   1. Copy the `.csv` file into `Data Files`.
+   1. Copy the `proc_by_cpu_*.csv` file and its matching `proc_by_mem_*.csv` file into the same folder in `Data Files`.
    2. Open `plotRos2Procs.m` in MATLAB.
-   3. Set `csvFile` to the file's path.
+   3. Set `csvFile` to the path of the `proc_by_cpu_*.csv` file.
    4. Click **Run**. If MATLAB asks, choose **Change Folder**.
    5. Open the plots in `Plots/<csv file name>/`.
 3. What each of the three plots shows and how to read it.
@@ -155,20 +207,21 @@ Write a new one-page README:
    - CPU time is logged in whole seconds, so one second of CPU time in a 15-second bar has a height of 0.067. Small processes look blocky. Longer bars are smoother.
    - Only the top 40 processes are logged. A process missing from a snapshot is drawn as using no CPU.
    - A last block shorter than `barSeconds` is not drawn as a bar.
-5. Fixes for the likely errors: file not found, and no ROS2 processes in the log.
+   - Only nodes started with `ros2 launch` or `ros2 run` are found. A node started directly, such as `python3 my_node.py`, has a terminal as its parent and is left out. So is a node whose `ros2` process is in neither log.
+5. Fixes for the likely errors: CPU file not found, matching memory file not found, and no ROS2 processes in the log.
 6. One line saying that other plots that could be added are described in `REFACTOR_PLAN.md`.
 
 ## Checks
 
 Run the script from this folder with `matlab -batch "plotRos2Procs" > output.txt 2>&1`. Do not pipe the output to another command such as `tail`, because it can hang after MATLAB finishes. Delete `output.txt` afterwards.
 
-1. `12-15-2026/proc_by_cpu_20261215_143210.csv` gives 26 processes and 53 plots.
+1. `12-15-2026/proc_by_cpu_20261215_143210.csv` gives 25 processes and 51 plots. The old script found 26. The extra one, `_local_setup_util.py`, is a setup helper run by a terminal, not a node, so it should now be gone.
 2. `08-12-2026/proc_by_cpu_20260812_133251.csv` gives 13 processes and 27 plots.
 3. The last cumulative value matches this table:
 
    | Log | Process | CPU time (s) |
    |---|---|---|
-   | 12-15-2026 | `micro_ros_agent` | 30 |
+   | 12-15-2026 | `micro_ros_agent` (parent only in the memory log) | 30 |
    | 12-15-2026 | `odom_filter` | 20 |
    | 12-15-2026 | `lifecycle_manager` (4 PIDs) | 18 |
    | 12-15-2026 | `behavior_server` (2 PIDs) | 11 |
