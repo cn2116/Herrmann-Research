@@ -8,9 +8,9 @@ This file is a prompt for an agent. Rewrite this pipeline so that one short MATL
 
 1. **Easy to understand.** Someone with a few months of Python and MATLAB experience can understand every line after 30 minutes of study.
 2. **Easy to use.** Going from a `.csv` file or a folder of text logs to finished plots takes 10 steps or fewer.
-3. **Only two kinds of plot**, listed below.
+3. **Only two kinds of plot**, listed below. The plots being removed are described at the end of this file, so they can be added back later.
 
-When simplicity and a feature conflict, choose simplicity. Do not carry over anything from the old script that this file does not ask for. In particular, drop the jitter, period, message count, traffic share and run comparison plots, the simulation speed correction, the statistics tables and `summary.csv`.
+When simplicity and a feature conflict, choose simplicity. Do not carry over anything from the old script that this file does not ask for. In particular, drop the jitter, period, message count, traffic share and run comparison plots, the simulation speed correction, the statistics tables and `summary.csv`. Do not build anything from "Plots to add later" as part of this refactor.
 
 ## Plots
 
@@ -29,14 +29,31 @@ For each data set, save these in `Plots/<data set name>/`:
 
 | File | Change |
 |---|---|
-| `plotRos2Hz.m` | Rewrite. Aim for about 90 lines, 130 at most, including comments |
-| `README.md` | Rewrite. One page |
-| `read_hz_logs.py`, `Workspace/` | Delete once the new script passes the checks. MATLAB reads both formats directly |
+| `plotRos2Hz.m` | Move the old one, then write a new one. Aim for about 90 lines, 130 at most, including comments |
+| `README.md` | Move the old one, then write a new one. One page |
+| `read_hz_logs.py`, `Workspace/` | Move. No longer needed, because MATLAB reads both formats directly |
 | `Data Files/` | Do not change |
-| `../../.gitignore` | Add `Leo Rover Files/*/Plots/` if it is not there yet |
+| `../../.gitignore` | Add `Leo Rover Files/*/Plots/` and `Leo Rover Files/Old Files/`, if they are not there yet |
 | `../../README.md` | Update every part that describes this pipeline |
 
-The old version stays in git at commit `d78169e`. Do not commit unless the user asks.
+The old code also stays in git at commit `d78169e`. Do not commit unless the user asks.
+
+## Move the old files first
+
+Before writing anything new, move the old files to `../Old Files/Topic Frequency Pipeline/`, so the user can keep them somewhere else as a reference. Move these together:
+
+- `plotRos2Hz.m`
+- `read_hz_logs.py`
+- `README.md`
+- `Workspace/`
+
+Rules for the move:
+
+- Keep the file names and the `Workspace/` folder as they are. The old scripts look for `Workspace/` next to themselves, so they still work after the move.
+- Do not change the old files, and do not move `Data Files/` or this prompt.
+- If `../Old Files/Topic Frequency Pipeline/` already has files in it, stop and ask instead of overwriting them.
+- Add `Leo Rover Files/Old Files/` to `../../.gitignore`, so the user can move the folder off this computer without git noticing.
+- The new `plotRos2Hz.m` and `README.md` must not depend on anything in `Old Files`.
 
 ## Input
 
@@ -136,7 +153,7 @@ Three points need a comment:
 
 ## README
 
-Rewrite it as one page:
+Write a new one-page README:
 
 1. What the pipeline does, in two sentences.
 2. The steps from data to plots, as a numbered list. This should be enough:
@@ -151,6 +168,7 @@ Rewrite it as one page:
    - Text logs with more than 10000 messages show a running average, and their times are estimates.
    - Simulated rates depend on how fast the simulator ran.
 5. Fixes for the likely errors: file not found, and no `hz_*.log` files in the folder (for example, when `dataSet` is set to `sim_study` instead of `sim_study/sim_moving`).
+6. One line saying that other plots that could be added are described in `REFACTOR_PLAN.md`.
 
 ## Checks
 
@@ -180,5 +198,81 @@ Run the script from this folder with `matlab -batch "plotRos2Hz" > output.txt 2>
 4. Setting `dataSet` to `sim_study` stops with the "no `hz_*.log` files" error.
 5. Open a single-topic plot and `all_rates.png` for one data set of each format, and confirm the text is readable and nothing overlaps.
 6. Read the script as a beginner would. Simplify or explain any line that needs outside knowledge.
+7. `../Old Files/Topic Frequency Pipeline/` holds all the old files, unchanged from commit `d78169e`.
 
 Report the old and new line counts, the results of these checks, and anything you could not check.
+
+## Plots to add later
+
+The old script could make these, and the new one does not. **Skip this section during the refactor.** When the user asks for one, add only that one:
+
+- Give it its own `%%` section in the script and its own entry in the README.
+- Build it from the `data` table the new script already has. Do not paste in the old code, which is much more complex.
+- For reference, the old code is in `plotRos2Hz.m` at commit `d78169e`, under the name given in each entry:
+
+      git show "d78169e:Leo Rover Files/Topic Frequency Pipeline/plotRos2Hz.m"
+
+Some plots need the shortest gap, longest gap and standard deviation of the time between messages. **Only the text logs have these** (`min`, `max` and `std dev`), so those plots cannot be made from a `.csv` log. To add one, read the three values in `readHzLogs` the same way as `window`. They describe the whole window so far, not just the last second.
+
+### One topic
+
+**Time between messages** (`<topic>_period.png`, text logs only)
+
+- **Shows:** the average time between messages in milliseconds, a band of one standard deviation around it, and lines for the shortest and longest gaps.
+- **Good for:** finding stalls and uneven publishing that an average rate hides.
+- **How to build it:** the average is `1000 ./ average`; multiply the other values by 1000.
+- **Old code:** `want.topicPeriod`
+
+**Messages received** (`<topic>_messages.png`)
+
+- **Shows:** the total number of messages received over time. The slope is the publishing rate, and a flat part means the topic stopped.
+- **How to build it:** use the `total` column in a `.csv` log, or `window` in a text log. In text logs the count stops at 10000 and must be estimated after that.
+- **Old code:** `want.topicCumulative`
+
+### One data set
+
+**Share of message traffic** (`share.png`)
+
+- **Shows:** a bar for each topic with its percentage of all messages sent. A second panel adds the topics up by the part of the robot they belong to, such as cameras, IMU or navigation.
+- **Good for:** finding which topics send the most messages. It counts messages, not bytes, so a camera image counts the same as a small status message.
+- **How to build it:** average rate of each topic divided by the sum of all of them. The groups come from a hand-written list, `topicGroups` in the old script.
+- **Old code:** `want.sessionTrafficShare`
+
+**Average rate of every topic** (`summary.png`)
+
+- **Shows:** one horizontal bar per topic with its average rate, fastest at the top, on a log scale. Silent topics are listed at the bottom.
+- **Good for:** one simple overview figure for a report.
+- **Old code:** `want.sessionSummary`
+
+**Rate and regularity** (`jitter.png`, text logs only)
+
+- **Shows:** one dot per topic. Left to right is the average rate, and bottom to top is how uneven the timing is (standard deviation divided by average gap, as a percentage). Larger dots had a longer stall, measured as the longest gap divided by the average gap.
+- **Good for:** picking out topics that publish irregularly.
+- **Old code:** `want.sessionJitterMap`
+
+### Comparing data sets
+
+These need two or more data sets. Read each one with `readCsv` or `readHzLogs`, then match the topics by name. Names only match between data sets of the same format, because `/imu/data` in a `.csv` log is `imu_data` in a text log.
+
+**Rate comparison** (`compare_rates.png`)
+
+- **Shows:** on the left, the average rate of each topic in every data set. On the right, the percentage change from a chosen baseline, such as the robot standing still.
+- **Good for:** seeing which topics slow down when the robot moves.
+- **Old code:** `want.trialCompare`
+
+**Rate change heatmap** (`compare_ratio_heatmap.png`)
+
+- **Shows:** one row per topic and one column per data set. The colour is the average rate divided by the baseline rate: red is faster, white is the same, blue is slower.
+- **Good for:** the same question as the rate comparison, when there are many topics or data sets.
+- **Old code:** `want.ratioHeatmap`
+
+**Regularity comparison** (`compare_jitter.png`, text logs only)
+
+- **Shows:** the unevenness and the longest stall of each topic, with one dot per data set.
+- **Good for:** checking whether timing got worse even if the average rate did not change.
+- **Old code:** `want.jitterCompare`
+
+### Extras that are not plots
+
+- **Simulation speed correction:** Gazebo often runs slower than real time, which lowers every simulated rate. The `/clock` topic publishes 1000 times per simulated second, so the simulation speed is the `/clock` rate divided by 1000. Dividing a topic's rate by that speed gives its rate in simulated time. Use this before comparing simulator runs. It does not apply to robot logs, or to topics not timed by the simulator, such as a `/cmd_vel` published from a terminal.
+- **`summary.csv`:** a table with each topic's average rate, message count, timing statistics and warnings, plus significance tests between data sets.
