@@ -59,4 +59,4 @@ A topic that matches no row is left out of the group figures but still gets its 
 | MATLAB cannot find `topic_groups.csv` | Keep it in the same folder as the script, and check that this is MATLAB's current folder |
 | `No hz_*.log files found` | Set `dataSet` to the folder that holds the `.log` files, such as `sim_study/sim_moving` and not `sim_study`. Check the spelling too |
 
-Other plots that could be added are described at the end of [REFACTOR_PLAN.md](REFACTOR_PLAN.md).
+Other plots that could be added are described at the end of [REFACTOR_PLAN_TOPICS.md](../Refactor%20Files/REFACTOR_PLAN_TOPICS.md).

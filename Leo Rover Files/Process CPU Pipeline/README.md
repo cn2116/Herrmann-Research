@@ -50,4 +50,4 @@ If several processes have the same name, their CPU times are added together.
 | MATLAB cannot find the `proc_by_mem` file | Copy the memory log with the same date and time into the same folder |
 | `No ROS2 processes found` | Nothing in the log was started with `ros2`. This is expected for the Jetson log from 08-12-2026 |
 
-Other plots that could be added are described at the end of [REFACTOR_PLAN.md](REFACTOR_PLAN.md).
+Other plots that could be added are described at the end of [REFACTOR_PLAN_PROCESSES.md](../Refactor%20Files/REFACTOR_PLAN_PROCESSES.md).

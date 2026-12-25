@@ -22,16 +22,17 @@ Leo Rover Files/
 ├── Process CPU Pipeline/
 │   ├── Data Files/          ps logs, one folder per date
 │   ├── plotRos2Procs.m      logs → plots
-│   ├── README.md            instructions
-│   └── REFACTOR_PLAN.md     the prompt used to simplify this pipeline, with plots to add later
+│   └── README.md            instructions
 ├── Topic Frequency Pipeline/
 │   ├── Data Files/          topic logs, one .csv file or one folder of .log files per run
 │   ├── plotRos2Hz.m         logs → plots
 │   ├── topic_groups.csv     which topics are plotted together
-│   ├── README.md            instructions
-│   └── REFACTOR_PLAN.md     the prompt used to simplify this pipeline, with plots to add later
+│   └── README.md            instructions
 ├── Old Files/               the previous, more complex version of both pipelines
-└── REFACTOR_CHANGES.md      what changed between the old and new versions
+└── Refactor Files/
+    ├── REFACTOR_PLAN_PROCESSES.md   the prompt used to simplify the CPU pipeline, with plots to add later
+    ├── REFACTOR_PLAN_TOPICS.md      the same for the topic pipeline
+    └── REFACTOR_CHANGES.md          what changed between the old and new versions
 Write Up/
 └── Write Up.docx            working draft of the research write-up
 ```
@@ -79,4 +80,4 @@ Each pipeline's `README.md` explains the steps, the plots and the limits of the 
 ## Not done yet
 
 - **Comparing CPU use with topic rates.** The 12-15-2026 CPU and topic logs cover the same session. Section 8 of the [old Topic Frequency README](Leo%20Rover%20Files/Old%20Files/Topic%20Frequency%20Pipeline/README.md) describes the planned plots.
-- **Adding back other plots**, such as the share of total CPU or comparisons between runs. Each pipeline's `REFACTOR_PLAN.md` lists them.
+- **Adding back other plots**, such as the share of total CPU or comparisons between runs. They are listed in the refactor plans for [CPU](Leo%20Rover%20Files/Refactor%20Files/REFACTOR_PLAN_PROCESSES.md) and [topics](Leo%20Rover%20Files/Refactor%20Files/REFACTOR_PLAN_TOPICS.md).
