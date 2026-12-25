@@ -1,8 +1,10 @@
 # Refactor prompt: a simple topic rate pipeline
 
+> **Status:** this refactor was finished on December 24, 2026. This file is kept as a record, and for the list of plots to add later. The topic groups were added after the refactor, and this file was updated to match. File paths are relative to `Topic Frequency Pipeline/`, not to this folder.
+
 This file is a prompt for an agent. Rewrite this pipeline so that one short MATLAB script reads a topic data set and saves the plots. It must read both formats we have: `.csv` logs from the robot, and folders of `ros2 topic hz` text logs.
 
-`../Process CPU Pipeline/REFACTOR_PLAN.md` is the matching prompt for the CPU pipeline. The two scripts should look alike: same section order, same variable style, same plot style.
+[REFACTOR_PLAN_PROCESSES.md](REFACTOR_PLAN_PROCESSES.md) is the matching prompt for the CPU pipeline. The two scripts should look alike: same section order, same variable style, same plot style.
 
 ## Goals
 
@@ -19,9 +21,10 @@ For each data set, save these in `Plots/<data set name>/`:
 | File | Shows | Type |
 |---|---|---|
 | `<topic>_rate.png` | Publishing rate of one topic over time, in Hz | Bar chart |
-| `all_rates.png` | The rate charts of all topics in the data set, one small tile each | Bar charts |
+| `group_<name>.png` | The rate charts of related topics, one tile each. One figure per group in `topic_groups.csv` | Bar charts |
 
-- Each tile in `all_rates.png` has its own y-axis range, because rates run from under 1 Hz to over 1000 Hz.
+- Each tile in a group figure has its own y-axis range, because rates run from under 1 Hz to over 1000 Hz. All tiles have the same time range.
+- A group with no topics in the data set gets no figure. Topics that are not in any group still get their own plot. Print their names, so they can be added to the list.
 - Topics that never published get no plot. Print their names instead.
 - Every plot has a title, axis labels with units, and a white background.
 
@@ -29,7 +32,8 @@ For each data set, save these in `Plots/<data set name>/`:
 
 | File | Change |
 |---|---|
-| `plotRos2Hz.m` | Move the old one, then write a new one. Aim for about 90 lines, 130 at most, including comments |
+| `plotRos2Hz.m` | Move the old one, then write a new one. Aim for about 120 lines, 150 at most, including comments |
+| `topic_groups.csv` | New. The list of topic groups |
 | `README.md` | Move the old one, then write a new one. One page |
 | `read_hz_logs.py`, `Workspace/` | Move. No longer needed, because MATLAB reads both formats directly |
 | `Data Files/` | Do not change |
@@ -50,7 +54,7 @@ Before writing anything new, move the old files to `../Old Files/Topic Frequency
 Rules for the move:
 
 - Keep the file names and the `Workspace/` folder as they are. The old scripts look for `Workspace/` next to themselves, so they still work after the move.
-- Do not change the old files, and do not move `Data Files/` or this prompt.
+- Do not change the old files, and do not move `Data Files/`.
 - If `../Old Files/Topic Frequency Pipeline/` already has files in it, stop and ask instead of overwriting them.
 - Keep `Old Files/` in the repo. Do not add it to `.gitignore`.
 - The new `plotRos2Hz.m` and `README.md` must not depend on anything in `Old Files`.
@@ -76,6 +80,15 @@ average rate: 199.023
 - `average rate` is the average over that whole window, **not** the rate during the last second.
 - A file with no reports is a topic that never published. Files may also contain warnings, which can be ignored.
 
+**The topic groups: `topic_groups.csv`.** One general list for every data set. Each row is one group:
+
+| Column | Meaning |
+|---|---|
+| `name` | Group name, used for the figure title and file name |
+| `pattern` | A regular expression that describes the topic names in the group. Names are written like `imu_data`, so one pattern works for both formats |
+
+A topic goes in the first group it matches, so the order of the rows matters. `transition_event` is in the first row because `planner_server_transition_event` would also match `plan`.
+
 ## The script
 
 Settings go at the top and are the only lines a user edits:
@@ -86,7 +99,7 @@ dataSet     = fullfile('Data Files', '12-15-2026', 'topic_rates_20261215_143242.
 plotsFolder = 'Plots';
 ```
 
-Then three steps, each under its own `%%` heading, and two functions at the end of the file. The code below was tested on all the data in this folder. Use it, and add comments that explain why each step is needed.
+Then three steps, each under its own `%%` heading, and two functions at the end of the file. The code below was tested on all the data in `Data Files/`. Use it, and add comments that explain why each step is needed.
 
 **1. Read the data.** Both functions return the same table, with columns `topic`, `time` and `rate`. Nothing after this step needs to know which format was used.
 
@@ -105,14 +118,24 @@ topics = unique(data.topic(data.rate > 0));
 silent = setdiff(unique(data.topic), topics);
 ```
 
-**3. Draw and save the plots.** Use `bar(rows.time, rows.rate, 1)` for each topic and `tiledlayout(fig, 'flow')` for `all_rates.png`.
+**3. Draw and save the plots.** Use `bar(rows.time, rows.rate, 1)` for each topic and `tiledlayout(fig, 'flow')` for the group figures. Find the group of each topic first:
+
+```matlab
+groups = readtable('topic_groups.csv', 'TextType', 'string', 'Delimiter', ',', 'ReadVariableNames', true);
+shortNames = replace(strip(topics, 'left', '/'), '/', '_');
+group = strings(size(topics));    % "" means the topic is not in a group yet
+for g = 1:height(groups)
+    match = contains(shortNames, regexpPattern(groups.pattern(g)));
+    group(match & group == "") = groups.name(g);
+end
+```
 
 - Make one hidden figure with `figure('Visible', 'off')` and reuse it for every single-topic plot. Save with `saveas`. A new figure each time is about five times slower.
-- Make the `all_rates.png` figure large (about 2000 x 1300). It can hold more than 50 topics, so use small tile titles: at font size 8 the longest names still run into each other, so try 6.
+- Make each group figure about 1600 x 1000, with tile titles at font size 9. The largest group so far has 14 topics, and the longest names still fit.
 - Call `theme(fig, 'light')` on each figure. Without it, MATLAB's dark mode gives black images.
 - Set `'Interpreter', 'none'` on titles, so underscores in names print correctly.
 - For file names, remove the first `/` of the topic and change the others to `_`.
-- Print how many plots were saved, and where.
+- Print how many topics are in each group figure, and where the plots were saved.
 
 **`readCsv(file)`** reads the file with `readtable` and keeps the three columns, renamed.
 
@@ -162,28 +185,28 @@ Write a new one-page README:
    3. Set `dataSet` to the path of the file or folder.
    4. Click **Run**. If MATLAB asks, choose **Change Folder**.
    5. Open the plots in `Plots/<data set name>/`.
-3. What each of the two plots shows and how to read it.
+3. What each of the two plots shows and how to read it, and how to edit `topic_groups.csv`.
 4. Limits of the data:
    - In text logs, each topic's time starts at its own first message, so times cannot be compared between topics. In `.csv` logs, all topics share one clock.
    - Text logs with more than 10000 messages show a running average, and their times are estimates.
    - Simulated rates depend on how fast the simulator ran.
-5. Fixes for the likely errors: file not found, and no `hz_*.log` files in the folder (for example, when `dataSet` is set to `sim_study` instead of `sim_study/sim_moving`).
-6. One line saying that other plots that could be added are described in `REFACTOR_PLAN.md`.
+5. Fixes for the likely errors: data file not found, `topic_groups.csv` not found, and no `hz_*.log` files in the folder (for example, when `dataSet` is set to `sim_study` instead of `sim_study/sim_moving`).
+6. One line saying that other plots that could be added are described in `../Refactor Files/REFACTOR_PLAN_TOPICS.md`.
 
 ## Checks
 
-Run the script from this folder with `matlab -batch "plotRos2Hz" > output.txt 2>&1`. Do not pipe the output to another command such as `tail`, because it can hang after MATLAB finishes. Delete `output.txt` afterwards.
+Run the script from `Topic Frequency Pipeline/` with `matlab -batch "plotRos2Hz" > output.txt 2>&1`. Do not pipe the output to another command such as `tail`, because it can hang after MATLAB finishes. Delete `output.txt` afterwards.
 
-1. Each data set gives these counts, and the number of plots is the number of published topics plus one:
+1. Each data set gives these counts, and the number of plots is the number of published topics plus the number of groups. Every published topic is in a group:
 
-   | Data set | Published | Silent |
-   |---|---|---|
-   | `12-15-2026/topic_rates_20261215_143242.csv` | 51 | 57 |
-   | `sim_study/sim_moving` | 8 | 4 |
-   | `sim_study/sim_stationary` | 7 | 5 |
-   | `nav2_sim/moving_10s` | 34 | 57 |
-   | `nav2_sim/robot_fixed` | 15 | 34 |
-   | `nav2_sim/run_15s_0921` | 34 | 57 |
+   | Data set | Published | Silent | Groups |
+   |---|---|---|---|
+   | `12-15-2026/topic_rates_20261215_143242.csv` | 51 | 57 | 7 |
+   | `sim_study/sim_moving` | 8 | 4 | 5 |
+   | `sim_study/sim_stationary` | 7 | 5 | 4 |
+   | `nav2_sim/moving_10s` | 34 | 57 | 8 |
+   | `nav2_sim/robot_fixed` | 15 | 34 | 5 |
+   | `nav2_sim/run_15s_0921` | 34 | 57 | 8 |
 
 2. The highest rate of these topics matches, to the nearest 0.1 Hz:
 
@@ -196,7 +219,7 @@ Run the script from this folder with `matlab -batch "plotRos2Hz" > output.txt 2>
 
 3. The two topics that fill the window look right: `cmd_vel` in `sim_study/sim_moving` stays between 1740 and 1800 Hz, and `local_costmap_costmap_raw` in `nav2_sim/robot_fixed` stays close to 1.7 to 2 Hz with no spikes.
 4. Setting `dataSet` to `sim_study` stops with the "no `hz_*.log` files" error.
-5. Open a single-topic plot and `all_rates.png` for one data set of each format, and confirm the text is readable and nothing overlaps.
+5. Open a single-topic plot and a group figure for one data set of each format, and confirm the text is readable and nothing overlaps.
 6. Read the script as a beginner would. Simplify or explain any line that needs outside knowledge.
 7. `../Old Files/Topic Frequency Pipeline/` holds all the old files, unchanged from commit `d78169e`.
 
@@ -235,7 +258,7 @@ Some plots need the shortest gap, longest gap and standard deviation of the time
 
 - **Shows:** a bar for each topic with its percentage of all messages sent. A second panel adds the topics up by the part of the robot they belong to, such as cameras, IMU or navigation.
 - **Good for:** finding which topics send the most messages. It counts messages, not bytes, so a camera image counts the same as a small status message.
-- **How to build it:** average rate of each topic divided by the sum of all of them. The groups come from a hand-written list, `topicGroups` in the old script.
+- **How to build it:** average rate of each topic divided by the sum of all of them. For the second panel, use the `group` variable, which has the group of each topic from `topic_groups.csv`. The old script used its own list, `topicGroups`.
 - **Old code:** `want.sessionTrafficShare`
 
 **Average rate of every topic** (`summary.png`)

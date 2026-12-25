@@ -1,6 +1,6 @@
 # What changed in the pipeline refactor
 
-On December 24, 2026, both Leo Rover pipelines were rewritten to be easier to understand and use. Each one is now a single MATLAB script that reads the raw logs and saves the plots. The instructions the refactor followed are in each pipeline's `REFACTOR_PLAN.md`.
+On December 24, 2026, both Leo Rover pipelines were rewritten to be easier to understand and use. Each one is now a single MATLAB script that reads the raw logs and saves the plots. The instructions the refactor followed are in [REFACTOR_PLAN_PROCESSES.md](REFACTOR_PLAN_PROCESSES.md) for the CPU pipeline and [REFACTOR_PLAN_TOPICS.md](REFACTOR_PLAN_TOPICS.md) for the topic pipeline.
 
 ## Summary
 
@@ -10,14 +10,14 @@ On December 24, 2026, both Leo Rover pipelines were rewritten to be easier to un
 | Files that hold data in between | `.mat` files in `Workspace/` | None |
 | Software | Python, NumPy, SciPy and MATLAB | MATLAB R2025a or newer |
 | CPU code | 1,083 lines (766 MATLAB, 317 Python) | 120 lines |
-| Topic code | 1,855 lines (1,331 MATLAB, 524 Python) | 121 lines |
+| Topic code | 1,855 lines (1,331 MATLAB, 524 Python) | 144 lines, and a list of topic groups (`topic_groups.csv`) |
 | Kinds of plot | 6 for CPU, 10 for topics | 3 for CPU, 2 for topics |
 | Where plots are saved | A folder on one person's computer | `Plots/` inside each pipeline, ignored by git |
 
 ## Both pipelines
 
 - **Rates are bar charts.** Before, they were several layers of bars, lines and shaded bands.
-- **One figure shows everything.** `all_rates.png` has a small rate chart for every process or topic in the data set.
+- **Overview figures.** For CPU, `all_rates.png` has a small rate chart for every process in the log. For topics, there is one `group_<name>.png` for each group of related topics.
 - **Each run plots one data set.** Before, several runs could be combined and compared.
 - **Fewer settings.** Filters, plot lists and other options are gone. The CPU script has three settings and the topic script has two.
 - **White backgrounds.** Plots no longer change with MATLAB's dark mode.
@@ -34,12 +34,13 @@ On December 24, 2026, both Leo Rover pipelines were rewritten to be easier to un
 
 - **It reads the robot's `.csv` logs.** The 12-15-2026 topic data could not be plotted before.
 - **It still reads `ros2 topic hz` text logs.** Set `dataSet` to the folder of one run, such as `sim_study/sim_moving`.
+- **Related topics are plotted together.** `topic_groups.csv` lists the groups, such as Nav2 costmaps, localization and sensors. The script only draws the groups it finds in the data set. This was added after the refactor, to replace a single `all_rates.png` that was too crowded to read with 51 topics.
 - **Rates are not corrected for simulator speed.** The old script could do this for Gazebo runs.
 - **Topic names from text logs have no slashes.** `/imu/data_raw` is shown as `imu_data_raw`, because the log file names do not keep the slashes.
 
 ## Plots that were removed
 
-Each `REFACTOR_PLAN.md` describes these under "Plots to add later", so they can be added back one at a time.
+Each refactor plan describes these under "Plots to add later", so they can be added back one at a time.
 
 | Pipeline | Removed |
 |---|---|
@@ -58,6 +59,7 @@ All eight data sets with ROS2 data (two CPU logs and six topic data sets) were p
 
 - **CPU:** the number of processes and the total CPU time of the processes listed in the prompt matched the expected values for both logs. The bars of every process add up to its total CPU time in the 12-15-2026 log.
 - **Topics:** the number of published and silent topics matched for all six data sets, and so did the highest rates listed in the prompt.
+- **Topic groups:** every published topic in all six data sets is in a group. The group figures were only drawn with the final script for the 12-15-2026 data set.
 - **Errors:** a log with no ROS2 processes, and a folder with no `hz_*.log` files, both stop with a clear message.
 - **Old files:** compared with the last version before the refactor, and identical.
 

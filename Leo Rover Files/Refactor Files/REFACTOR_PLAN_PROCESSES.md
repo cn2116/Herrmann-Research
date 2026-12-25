@@ -1,8 +1,10 @@
 # Refactor prompt: a simple CPU pipeline
 
+> **Status:** this refactor was finished on December 24, 2026. This file is kept as a record, and for the list of plots to add later. File paths are relative to `Process CPU Pipeline/`, not to this folder.
+
 This file is a prompt for an agent. Rewrite this pipeline so that one short MATLAB script reads a robot log (`.csv`) and saves the plots.
 
-`../Topic Frequency Pipeline/REFACTOR_PLAN.md` is the matching prompt for the topic pipeline. The two scripts should look alike: same section order, same variable style, same plot style.
+[REFACTOR_PLAN_TOPICS.md](REFACTOR_PLAN_TOPICS.md) is the matching prompt for the topic pipeline. The two scripts should look alike: same section order, same variable style, same plot style.
 
 ## Goals
 
@@ -51,7 +53,7 @@ Before writing anything new, move the old files to `../Old Files/Process CPU Pip
 Rules for the move:
 
 - Keep the file names and the `Workspace/` folder as they are. The old scripts look for `Workspace/` next to themselves, so they still work after the move.
-- Do not change the old files, and do not move `Data Files/` or this prompt.
+- Do not change the old files, and do not move `Data Files/`.
 - If `../Old Files/Process CPU Pipeline/` already has files in it, stop and ask instead of overwriting them.
 - Keep `Old Files/` in the repo. Do not add it to `.gitignore`.
 - The new `plotRos2Procs.m` and `README.md` must not depend on anything in `Old Files`.
@@ -86,7 +88,7 @@ plotsFolder = 'Plots';
 barSeconds  = 15;    % length of time covered by each bar
 ```
 
-Then five steps, each under its own `%%` heading. The code below was tested on the logs in this folder. Use it, and add comments that explain why each step is needed.
+Then five steps, each under its own `%%` heading. The code below was tested on the logs in `Data Files/`. Use it, and add comments that explain why each step is needed.
 
 **1. Read the log.**
 
@@ -209,11 +211,11 @@ Write a new one-page README:
    - A last block shorter than `barSeconds` is not drawn as a bar.
    - Only nodes started with `ros2 launch` or `ros2 run` are found. A node started directly, such as `python3 my_node.py`, has a terminal as its parent and is left out. So is a node whose `ros2` process is in neither log.
 5. Fixes for the likely errors: CPU file not found, matching memory file not found, and no ROS2 processes in the log.
-6. One line saying that other plots that could be added are described in `REFACTOR_PLAN.md`.
+6. One line saying that other plots that could be added are described in `../Refactor Files/REFACTOR_PLAN_PROCESSES.md`.
 
 ## Checks
 
-Run the script from this folder with `matlab -batch "plotRos2Procs" > output.txt 2>&1`. Do not pipe the output to another command such as `tail`, because it can hang after MATLAB finishes. Delete `output.txt` afterwards.
+Run the script from `Process CPU Pipeline/` with `matlab -batch "plotRos2Procs" > output.txt 2>&1`. Do not pipe the output to another command such as `tail`, because it can hang after MATLAB finishes. Delete `output.txt` afterwards.
 
 1. `12-15-2026/proc_by_cpu_20261215_143210.csv` gives 25 processes and 51 plots. The old script found 26. The extra one, `_local_setup_util.py`, is a setup helper run by a terminal, not a node, so it should now be gone.
 2. `08-12-2026/proc_by_cpu_20260812_133251.csv` gives 13 processes and 27 plots.
