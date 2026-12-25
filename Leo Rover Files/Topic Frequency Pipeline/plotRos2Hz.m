@@ -46,26 +46,49 @@ for i = 1:numel(topics)
 end
 close(fig)
 
-% One figure with the rate of every topic. Each has its own y-axis range,
-% because some topics publish 1000 times faster than others.
-fig = figure('Visible', 'off', 'Position', [0 0 2000 1300]);
-theme(fig, 'light')
-tiles = tiledlayout(fig, 'flow', 'TileSpacing', 'compact');
-for i = 1:numel(topics)
-    rows = data(data.topic == topics(i), :);
-    nexttile
-    bar(rows.time, rows.rate, 1)
-    title(topics(i), 'Interpreter', 'none', 'FontSize', 6)
-    ylim([0, 1.1 * max(rows.rate)])
-    grid on
-end
-title(tiles, "Rate of every topic: " + dataName, 'Interpreter', 'none')
-xlabel(tiles, 'Time (s)')
-ylabel(tiles, 'Rate (Hz)')
-saveas(fig, fullfile(outputFolder, 'all_rates.png'))
-close(fig)
+% Read the general list of topic groups. Each row has a group name and a pattern
+% that describes the topic names in that group.
+groups = readtable('topic_groups.csv', 'TextType', 'string', 'Delimiter', ',', 'ReadVariableNames', true);
 
-fprintf('Saved %d plots in %s\n', numel(topics) + 1, outputFolder)
+% Compare the topics found in this data set with each row of the list. A topic
+% goes in the first group it matches. The patterns use names like imu_data, so
+% write /imu/data that way first.
+shortNames = replace(strip(topics, 'left', '/'), '/', '_');
+group = strings(size(topics));    % "" means the topic is not in a group yet
+for g = 1:height(groups)
+    match = contains(shortNames, regexpPattern(groups.pattern(g)));
+    group(match & group == "") = groups.name(g);
+end
+
+% Draw one figure per group, in the same order as the list.
+for name = unique(groups.name, 'stable')'
+    members = topics(group == name);
+    if isempty(members), continue, end    % this data set has no topics in the group
+
+    fig = figure('Visible', 'off', 'Position', [0 0 1600 1000]);
+    theme(fig, 'light')
+    tiles = tiledlayout(fig, 'flow', 'TileSpacing', 'compact');
+    for topic = members'
+        rows = data(data.topic == topic, :);
+        nexttile
+        bar(rows.time, rows.rate, 1)
+        title(topic, 'Interpreter', 'none', 'FontSize', 9)
+        xlim([0, max(data.time)])          % same time range on every tile
+        ylim([0, 1.1 * max(rows.rate)])    % each tile has its own rate range
+        grid on
+    end
+    title(tiles, name + ": " + dataName, 'Interpreter', 'none')
+    xlabel(tiles, 'Time (s)')
+    ylabel(tiles, 'Rate (Hz)')
+    saveas(fig, fullfile(outputFolder, "group_" + replace(name, " ", "_") + ".png"))
+    close(fig)
+    fprintf('%s: %d topics\n', name, numel(members))
+end
+
+% Print the topics that are not in any group, so that they can be added.
+fprintf('%d topics are not in topic_groups.csv\n', nnz(group == ""))
+fprintf('  %s\n', topics(group == ""))
+fprintf('Saved the plots in %s\n', outputFolder)
 
 %% Functions that read each format
 function data = readCsv(file)

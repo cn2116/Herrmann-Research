@@ -27,6 +27,7 @@ Leo Rover Files/
 ├── Topic Frequency Pipeline/
 │   ├── Data Files/          topic logs, one .csv file or one folder of .log files per run
 │   ├── plotRos2Hz.m         logs → plots
+│   ├── topic_groups.csv     which topics are plotted together
 │   ├── README.md            instructions
 │   └── REFACTOR_PLAN.md     the prompt used to simplify this pipeline, with plots to add later
 ├── Old Files/               the previous, more complex version of both pipelines

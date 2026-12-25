@@ -1,0 +1,9 @@
+name,pattern
+Nav2 startup and health,transition_event|(^|_)bond$|diagnostics
+Nav2 costmaps,costmap
+Nav2 goals and actions,_action_|behavior_tree|goal|waypoint|dock|staging_pose
+Nav2 planning and control,plan|trajector|cmd_vel|route_graph|speed_limit|collision|lookahead|_selector$|teleop
+Robot hardware,firmware|joint_states|battery|motor|wheel_states
+Localization,(^|_)tf(_|$)|odom|(^|_)pose|initialpose|amcl|particle|(^|_)map(_|$)|slam|uwb|gps|gnss|navsat
+Sensors,(^|_)imu|scan|lidar|laser|pointcloud|points|camera|image|depth|sonar|ultrasonic|bumper
+System,clock|rosout|parameter_events|robot_description|robot_namespace|client

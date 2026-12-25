@@ -1,6 +1,6 @@
 # Publishing rates of ROS2 topics
 
-This pipeline reads a log of ROS2 topics and plots how often each topic published over time. One MATLAB script, `plotRos2Hz.m`, does everything.
+This pipeline reads a log of ROS2 topics and plots how often each topic published over time. One MATLAB script, `plotRos2Hz.m`, does everything. A list, `topic_groups.csv`, tells it which topics to plot together.
 
 You need MATLAB R2025a or newer. No toolboxes are needed.
 
@@ -20,16 +20,29 @@ The script reads two formats: a `topic_rates_*.csv` file from the robot, or a fo
 4. Click **Run**. If MATLAB asks, choose **Change Folder**.
 5. Open the plots in `Plots/<data set name>/`.
 
-A data set with 51 topics makes 52 plots and takes about a minute and a half.
+The 12-15-2026 data set has 51 topics that published. It makes 58 plots, one per topic and one for each of 7 groups, and takes about a minute and a half.
 
 ## The plots
 
 | File | Shows | How to read it |
 |---|---|---|
 | `<topic>_rate.png` | Publishing rate of one topic, in messages per second (Hz) | Each bar is one measurement: about 3 seconds in a `.csv` file, and usually about 1 second in a text log. A gap means nothing was published |
-| `all_rates.png` | The rate charts of all topics | Each tile has its own y-axis, so check the numbers before comparing two topics |
+| `group_<name>.png` | The rate charts of related topics, such as `group_Nav2_costmaps.png` | Each tile has its own y-axis, so check the numbers before comparing two topics. All tiles have the same time range |
 
 Topics that never published get no plot. The script prints their names instead.
+
+## The topic groups
+
+`topic_groups.csv` is a general list for robots that use Nav2. Each row has a group name and a pattern that describes the topic names in that group. The script compares the list with the topics it finds in the data set, and only makes a figure for the groups that have topics.
+
+To change the groups, edit the list:
+
+- **Names:** the patterns use `_` in place of `/`, without the first `/`. `/imu/data` is matched as `imu_data`.
+- **Symbols:** `|` means "or", `^` means the start of the name, and `$` means the end. `(^|_)imu` finds `imu` only at the start of a word, so it does not match `simulation`.
+- **Order:** a topic goes in the first group it matches, so the order of the rows matters. For example, `planner_server_transition_event` matches both `transition_event` and `plan`, and goes in the higher row.
+- **Merging:** two rows with the same name share one figure.
+
+A topic that matches no row is left out of the group figures but still gets its own plot. The script prints these names, so you can add them to the list.
 
 ## Limits of the data
 
@@ -43,6 +56,7 @@ Topics that never published get no plot. The script prints their names instead.
 | Problem | Fix |
 |---|---|
 | MATLAB cannot find the `.csv` file | Check `dataSet`, and check that MATLAB's current folder is this one |
+| MATLAB cannot find `topic_groups.csv` | Keep it in the same folder as the script, and check that this is MATLAB's current folder |
 | `No hz_*.log files found` | Set `dataSet` to the folder that holds the `.log` files, such as `sim_study/sim_moving` and not `sim_study`. Check the spelling too |
 
 Other plots that could be added are described at the end of [REFACTOR_PLAN.md](REFACTOR_PLAN.md).
