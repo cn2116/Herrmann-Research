@@ -21,7 +21,7 @@ For each data set, save these in `Plots/<data set name>/`:
 | File | Shows | Type |
 |---|---|---|
 | `<topic>_rate.png` | Publishing rate of one topic over time, in Hz | Bar chart |
-| `group_<name>.png` | The rate charts of related topics, one tile each. One figure per group in `topic_groups.csv` | Bar charts |
+| `Topic Groups/group_<name>.png` | The rate charts of related topics, one tile each. One figure per group in `topic_groups.csv` | Bar charts |
 
 - Each tile in a group figure has its own y-axis range, because rates run from under 1 Hz to over 1000 Hz. All tiles have the same time range.
 - A group with no topics in the data set gets no figure. Topics that are not in any group still get their own plot. Print their names, so they can be added to the list.

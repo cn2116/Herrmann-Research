@@ -10,14 +10,14 @@ On December 24, 2026, both Leo Rover pipelines were rewritten to be easier to un
 | Files that hold data in between | `.mat` files in `Workspace/` | None |
 | Software | Python, NumPy, SciPy and MATLAB | MATLAB R2025a or newer |
 | CPU code | 1,083 lines (766 MATLAB, 317 Python) | 120 lines |
-| Topic code | 1,855 lines (1,331 MATLAB, 524 Python) | 144 lines, and a list of topic groups (`topic_groups.csv`) |
+| Topic code | 1,855 lines (1,331 MATLAB, 524 Python) | 147 lines, and a list of topic groups (`topic_groups.csv`) |
 | Kinds of plot | 6 for CPU, 10 for topics | 3 for CPU, 2 for topics |
 | Where plots are saved | A folder on one person's computer | `Plots/` inside each pipeline, ignored by git |
 
 ## Both pipelines
 
 - **Rates are bar charts.** Before, they were several layers of bars, lines and shaded bands.
-- **Overview figures.** For CPU, `all_rates.png` has a small rate chart for every process in the log. For topics, there is one `group_<name>.png` for each group of related topics.
+- **Overview figures.** For CPU, `all_rates.png` has a small rate chart for every process in the log. For topics, there is one `group_<name>.png` for each group of related topics, in the `Topic Groups` folder.
 - **Each run plots one data set.** Before, several runs could be combined and compared.
 - **Fewer settings.** Filters, plot lists and other options are gone. The CPU script has three settings and the topic script has two.
 - **White backgrounds.** Plots no longer change with MATLAB's dark mode.

@@ -60,7 +60,10 @@ for g = 1:height(groups)
     group(match & group == "") = groups.name(g);
 end
 
-% Draw one figure per group, in the same order as the list.
+% Draw one figure per group, in the same order as the list. Save them in their
+% own folder, apart from the single-topic plots.
+groupFolder = fullfile(outputFolder, 'Topic Groups');
+if ~isfolder(groupFolder), mkdir(groupFolder); end
 for name = unique(groups.name, 'stable')'
     members = topics(group == name);
     if isempty(members), continue, end    % this data set has no topics in the group
@@ -80,7 +83,7 @@ for name = unique(groups.name, 'stable')'
     title(tiles, name + ": " + dataName, 'Interpreter', 'none')
     xlabel(tiles, 'Time (s)')
     ylabel(tiles, 'Rate (Hz)')
-    saveas(fig, fullfile(outputFolder, "group_" + replace(name, " ", "_") + ".png"))
+    saveas(fig, fullfile(groupFolder, "group_" + replace(name, " ", "_") + ".png"))
     close(fig)
     fprintf('%s: %d topics\n', name, numel(members))
 end

@@ -27,7 +27,7 @@ The 12-15-2026 data set has 51 topics that published. It makes 58 plots, one per
 | File | Shows | How to read it |
 |---|---|---|
 | `<topic>_rate.png` | Publishing rate of one topic, in messages per second (Hz) | Each bar is one measurement: about 3 seconds in a `.csv` file, and usually about 1 second in a text log. A gap means nothing was published |
-| `group_<name>.png` | The rate charts of related topics, such as `group_Nav2_costmaps.png` | Each tile has its own y-axis, so check the numbers before comparing two topics. All tiles have the same time range |
+| `Topic Groups/group_<name>.png` | The rate charts of related topics, such as `group_Nav2_costmaps.png` | Each tile has its own y-axis, so check the numbers before comparing two topics. All tiles have the same time range |
 
 Topics that never published get no plot. The script prints their names instead.
 
