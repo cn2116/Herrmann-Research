@@ -52,6 +52,7 @@ class TopicRateLogger(Node):
         self.types = {}     # topic -> type string
         self.counts = {}    # topic -> count in current interval
         self.totals = {}    # topic -> total count
+        self.pubs = {}      # topic -> last known publisher count
 
         self.file = open(out, 'w', newline='')
         self.writer = csv.writer(self.file)
@@ -87,7 +88,8 @@ class TopicRateLogger(Node):
         for topic, types in self.get_topic_names_and_types():
             if topic in self.subs or not self.wanted(topic):
                 continue
-            if not self.get_publishers_info_by_topic(topic):
+            infos = self.get_publishers_info_by_topic(topic)
+            if not infos:
                 continue  # wait until a publisher exists to pick QoS
             try:
                 msg_type = get_message(types[0])
@@ -98,6 +100,7 @@ class TopicRateLogger(Node):
             self.counts[topic] = 0
             self.totals[topic] = 0
             self.types[topic] = types[0]
+            self.pubs[topic] = len(infos)
             # raw=True: receive serialized bytes, no deserialization cost
             self.subs[topic] = self.create_subscription(
                 msg_type, topic, self.make_cb(topic), self.qos_for(topic),
@@ -108,6 +111,16 @@ class TopicRateLogger(Node):
         def cb(_msg):
             self.counts[topic] += 1
         return cb
+
+    def publisher_count(self, topic):
+        """Current publisher count, or the last known one after shutdown."""
+        try:
+            self.pubs[topic] = self.count_publishers(topic)
+        except Exception:
+            if self.context.ok():
+                raise
+            # Ctrl-C shuts ROS down before close() writes the last interval
+        return self.pubs[topic]
 
     def write_row(self):
         now = time.monotonic()
@@ -122,13 +135,15 @@ class TopicRateLogger(Node):
             self.writer.writerow([
                 wall, elapsed, topic, self.types[topic], c,
                 round(c / dt, 3) if dt > 0 else 0.0, self.totals[topic],
-                self.count_publishers(topic)])
+                self.publisher_count(topic)])
         self.file.flush()
 
     def close(self):
         if not self.file.closed:
-            self.write_row()
-            self.file.close()
+            try:
+                self.write_row()
+            finally:
+                self.file.close()
 
 
 def main():
