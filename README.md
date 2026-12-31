@@ -87,7 +87,7 @@ The `Plots` folders are not saved to the repo.
 
 Each pipeline's `README.md` explains the steps, the plots and the limits of the data: [Process CPU](Leo%20Rover%20Files/Process%20CPU%20Pipeline/README.md), [Topic Frequency](Leo%20Rover%20Files/Topic%20Frequency%20Pipeline/README.md).
 
-## Not done yet
+## Things to do
 
 - **Comparing CPU use with topic rates.** The time axes now line up, but no plot shows both together yet. Section 8 of the [old Topic Frequency README](Leo%20Rover%20Files/Old%20Files/Topic%20Frequency%20Pipeline/README.md) describes the planned plots.
 - **Adding back other plots**, such as the share of total CPU or comparisons between runs. They are listed in the refactor plans for [CPU](Leo%20Rover%20Files/Refactor%20Files/REFACTOR_PLAN_PROCESSES.md) and [topics](Leo%20Rover%20Files/Refactor%20Files/REFACTOR_PLAN_TOPICS.md).
