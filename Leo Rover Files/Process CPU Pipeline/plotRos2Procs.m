@@ -11,7 +11,10 @@ barSeconds  = 15;    % length of time covered by each bar
 % Each row is one process in one snapshot. Snapshots are about 3 s apart.
 cpuLog = readtable(csvFile, 'TextType', 'string', 'Delimiter', ',');
 snapshots = unique(cpuLog.timestamp);
-time = seconds(snapshots - snapshots(1));    % seconds since the log started
+addpath('..')    % sharedTimeRange.m is in the folder above
+[startTime, endTime] = sharedTimeRange(csvFile);
+time = seconds(snapshots - startTime);              % seconds since the recording started
+timeRange = [0, seconds(endTime - startTime)];      % same time range on every plot
 
 %% 2. Find the ROS2 processes from their parents
 % pid is a process's own number. ppid is the number of its parent, the process
@@ -71,7 +74,7 @@ end
 % Split the log into equal blocks of time. The rate in a block is the CPU time
 % used in it, divided by its length. interp1 estimates the CPU time at the edges
 % of the blocks, which fall between snapshots.
-edges = (0 : barSeconds : time(end))';
+edges = (time(1) : barSeconds : time(end))';
 rate = diff(interp1(time, cpuTime, edges)) / barSeconds;
 barTime = edges(1:end-1) + barSeconds / 2;    % middle of each block
 
@@ -86,15 +89,17 @@ theme(fig, 'light')
 for i = 1:numel(names)
     bar(barTime, rate(:, i), 1)
     title(names(i), 'Interpreter', 'none')    % 'none' prints underscores as they are
-    xlabel('Time since log start (s)')
+    xlabel('Time since recording start (s)')
     ylabel('CPU rate (1 = one full core)')
+    xlim(timeRange)
     grid on
     saveas(fig, fullfile(outputFolder, names(i) + "_rate.png"))
 
     plot(time, cpuTime(:, i), 'LineWidth', 1.5)
     title(names(i), 'Interpreter', 'none')
-    xlabel('Time since log start (s)')
+    xlabel('Time since recording start (s)')
     ylabel('CPU time used (s)')
+    xlim(timeRange)
     grid on
     saveas(fig, fullfile(outputFolder, names(i) + "_cumulative.png"))
 end
@@ -109,10 +114,11 @@ for i = 1:numel(names)
     bar(barTime, rate(:, i), 1)
     title(names(i), 'Interpreter', 'none')
     ylim([0, 1.05 * max(rate, [], 'all')])
+    xlim(timeRange)
     grid on
 end
 title(tiles, "CPU rate of every process: " + logName, 'Interpreter', 'none')
-xlabel(tiles, 'Time since log start (s)')
+xlabel(tiles, 'Time since recording start (s)')
 ylabel(tiles, 'CPU rate (1 = one full core)')
 saveas(fig, fullfile(outputFolder, 'all_rates.png'))
 close(fig)

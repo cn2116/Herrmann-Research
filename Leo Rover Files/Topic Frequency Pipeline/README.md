@@ -8,7 +8,7 @@ You need MATLAB R2025a or newer. No toolboxes are needed.
 
 The script reads two formats: a `topic_rates_*.csv` file from the robot, or a folder of `hz_*.log` text files made with `ros2 topic hz`.
 
-1. Copy the `.csv` file, or the folder of `hz_*.log` files, into `Data Files`.
+1. Copy the `.csv` file into a date folder in `Data Files`, such as `12-15-2026`. Use the same folder name as the process log from the same recording. Copy a folder of `hz_*.log` files straight into `Data Files`.
 2. Open `plotRos2Hz.m` in MATLAB.
 3. Set `dataSet` to the path of the file or folder, for example one of these:
 
@@ -29,6 +29,8 @@ The 12-15-2026 data set has 51 topics that published. It makes 58 plots, one per
 | `<topic>_rate.png` | Publishing rate of one topic, in messages per second (Hz) | Each bar is one measurement: about 3 seconds in a `.csv` file, and usually about 1 second in a text log. A gap means nothing was published |
 | `Topic Groups/group_<name>.png` | The rate charts of related topics, such as `group_Nav2_costmaps.png` | Each tile has its own y-axis, so check the numbers before comparing two topics. All tiles have the same time range |
 
+All plots have the same time range. For a `.csv` file, 0 s is the first time in any process or topic log in the same date folder, so these plots line up with the process plots. `sharedTimeRange.m`, in the folder above, finds this range.
+
 Topics that never published get no plot. The script prints their names instead.
 
 ## The topic groups
@@ -46,6 +48,8 @@ A topic that matches no row is left out of the group figures but still gets its 
 
 ## Limits of the data
 
+- Keep only one recording in each date folder. For a second recording on the same day, use a new folder name in both pipelines, such as `12-15-2026 run 2`.
+- The process and topic logs only line up if they were recorded on the same computer, because they are matched by clock time.
 - In text logs, each topic's time starts at its own first message, so times cannot be compared between topics. In `.csv` logs, all topics share one clock.
 - `ros2 topic hz` stops counting at 10000 messages. Topics that reach this limit show a running average instead, and their times are estimates.
 - Simulated rates depend on how fast the simulator ran. A slow simulator lowers every rate.

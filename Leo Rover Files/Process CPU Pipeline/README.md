@@ -6,7 +6,7 @@ You need MATLAB R2025a or newer. No toolboxes are needed.
 
 ## From log to plots
 
-1. Copy the `proc_by_cpu_*.csv` file and its matching `proc_by_mem_*.csv` file into the same folder in `Data Files`.
+1. Copy the `proc_by_cpu_*.csv` file and its matching `proc_by_mem_*.csv` file into a date folder in `Data Files`, such as `12-15-2026`. If there is a topic log from the same recording, put it in a folder with the same name in the topic pipeline.
 2. Open `plotRos2Procs.m` in MATLAB.
 3. Set `csvFile` to the path of the `proc_by_cpu_*.csv` file, for example:
 
@@ -27,6 +27,8 @@ A log with 25 processes makes 51 plots and takes about a minute and a half.
 | `<process>_cumulative.png` | Total CPU time one process has used since the log started | The steeper the line, the harder the process is working. A flat line means it used almost no CPU |
 | `all_rates.png` | The rate charts of all processes | All tiles have the same y-axis, so taller bars mean more CPU |
 
+All plots have the same time range. 0 s is the first time in any process or topic log in the same date folder, so these plots line up with the topic plots. `sharedTimeRange.m`, in the folder above, finds this range.
+
 To change the length of the bars, set `barSeconds` at the top of the script.
 
 ## How ROS2 processes are found
@@ -37,6 +39,8 @@ If several processes have the same name, their CPU times are added together.
 
 ## Limits of the data
 
+- Keep only one recording in each date folder. For a second recording on the same day, use a new folder name in both pipelines, such as `12-15-2026 run 2`.
+- The process and topic logs only line up if they were recorded on the same computer, because they are matched by clock time.
 - CPU time is logged in whole seconds, so one second of CPU time in a 15-second bar has a height of 0.067. Small processes look blocky. Longer bars are smoother.
 - Only the top 40 processes are logged. A process missing from a snapshot is drawn as using no CPU.
 - A last block shorter than `barSeconds` is not drawn as a bar.

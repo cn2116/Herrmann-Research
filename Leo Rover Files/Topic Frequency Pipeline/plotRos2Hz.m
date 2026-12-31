@@ -12,9 +12,13 @@ plotsFolder = 'Plots';
 % table, with the columns topic, time (s) and rate (Hz), so the rest of the
 % script does not need to know which format was used.
 if endsWith(dataSet, '.csv')
-    data = readCsv(dataSet);
+    addpath('..')    % sharedTimeRange.m is in the folder above
+    [startTime, endTime] = sharedTimeRange(dataSet);
+    data = readCsv(dataSet, startTime);
+    timeRange = [0, seconds(endTime - startTime)];    % same time range on every plot
 else
     data = readHzLogs(dataSet);
+    timeRange = [0, max(data.time)];    % these logs have no clock times to match
 end
 
 %% 2. Separate the silent topics
@@ -38,6 +42,7 @@ for i = 1:numel(topics)
     title(topics(i), 'Interpreter', 'none')    % 'none' prints underscores as they are
     xlabel('Time (s)')
     ylabel('Rate (Hz)')
+    xlim(timeRange)
     ylim([0, 1.1 * max(rows.rate)])    % leave a little space above the tallest bar
     grid on
     % File names cannot contain "/", so /imu/data becomes imu_data.
@@ -76,7 +81,7 @@ for name = unique(groups.name, 'stable')'
         nexttile
         bar(rows.time, rows.rate, 1)
         title(topic, 'Interpreter', 'none', 'FontSize', 9)
-        xlim([0, max(data.time)])          % same time range on every tile
+        xlim(timeRange)
         ylim([0, 1.1 * max(rows.rate)])    % each tile has its own rate range
         grid on
     end
@@ -94,10 +99,11 @@ fprintf('  %s\n', topics(group == ""))
 fprintf('Saved the plots in %s\n', outputFolder)
 
 %% Functions that read each format
-function data = readCsv(file)
+function data = readCsv(file, startTime)
     % The robot's .csv log already has a rate for each topic about every 3 s.
     csvLog = readtable(file, 'TextType', 'string', 'Delimiter', ',');
-    data = csvLog(:, ["topic", "elapsed_s", "rate_hz"]);
+    csvLog.time = seconds(csvLog.wall_time - startTime);
+    data = csvLog(:, ["topic", "time", "rate_hz"]);
     data.Properties.VariableNames = ["topic", "time", "rate"];
 end
 
