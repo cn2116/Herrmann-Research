@@ -90,4 +90,5 @@ Each pipeline's `README.md` explains the steps, the plots and the limits of the 
 ## Things to do
 
 - **Comparing CPU use with topic rates.** The time axes now line up, but no plot shows both together yet. Section 8 of the [old Topic Frequency README](Leo%20Rover%20Files/Old%20Files/Topic%20Frequency%20Pipeline/README.md) describes the planned plots.
+- **Logging events automatically.** A small `event_logger.py`, run on the rover next to the other two loggers, would save the clock time of each event to an `events_*.csv` file: when a Nav2 goal starts, succeeds, is canceled or is aborted (from `/navigate_to_pose/_action/status`), when nodes appear or disappear, and short notes typed during the run. The MATLAB scripts could then mark each event with a labeled line on the process and topic plots. Until then, write the times down by hand.
 - **Adding back other plots**, such as the share of total CPU or comparisons between runs. They are listed in the refactor plans for [CPU](Leo%20Rover%20Files/Refactor%20Files/REFACTOR_PLAN_PROCESSES.md) and [topics](Leo%20Rover%20Files/Refactor%20Files/REFACTOR_PLAN_TOPICS.md).
