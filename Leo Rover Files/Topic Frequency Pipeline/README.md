@@ -48,9 +48,10 @@ A topic that matches no row is left out of the group figures but still gets its 
 
 ## Limits of the data
 
-- Keep only one recording in each date folder. For a second recording on the same day, use a new folder name in both pipelines, such as `12-15-2026 run 2`.
-- The process and topic logs only line up if they were recorded on the same computer, because they are matched by clock time.
-- In text logs, each topic's time starts at its own first message, so times cannot be compared between topics. In `.csv` logs, all topics share one clock.
+- Keep only one recording in each date folder. For a second recording on the same day, use a new folder name in both pipelines, such as `12-15-2026 run 2`. Otherwise the time axis covers both recordings and the gap between them.
+- Use the same date folder name in both pipelines. If the names do not match, the script gives no warning and uses only its own log's times, so the process and topic plots do not line up.
+- Record the process and topic logs on the same computer. They are matched by clock time, so any difference between two computers' clocks becomes an error in the plots.
+- In text logs, each topic's time starts at its own first message, so times cannot be compared between topics. They contain no clock times, so they cannot be lined up with the process plots either. Their plots still share one time range that starts at 0. In `.csv` logs, all topics share one clock.
 - `ros2 topic hz` stops counting at 10000 messages. Topics that reach this limit show a running average instead, and their times are estimates.
 - Simulated rates depend on how fast the simulator ran. A slow simulator lowers every rate.
 - Text log file names use `_` in place of `/`, so `/imu/data_raw` is shown as `imu_data_raw`.
@@ -60,6 +61,8 @@ A topic that matches no row is left out of the group figures but still gets its 
 | Problem | Fix |
 |---|---|
 | MATLAB cannot find the `.csv` file | Check `dataSet`, and check that MATLAB's current folder is this one |
+| The time axis is much longer than the recording | The date folder holds more than one recording. Move the second one to its own folder in both pipelines |
+| The process and topic plots do not line up | Check that both logs are in date folders with exactly the same name |
 | MATLAB cannot find `topic_groups.csv` | Keep it in the same folder as the script, and check that this is MATLAB's current folder |
 | `No hz_*.log files found` | Set `dataSet` to the folder that holds the `.log` files, such as `sim_study/sim_moving` and not `sim_study`. Check the spelling too |
 

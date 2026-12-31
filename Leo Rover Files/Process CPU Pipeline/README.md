@@ -39,8 +39,9 @@ If several processes have the same name, their CPU times are added together.
 
 ## Limits of the data
 
-- Keep only one recording in each date folder. For a second recording on the same day, use a new folder name in both pipelines, such as `12-15-2026 run 2`.
-- The process and topic logs only line up if they were recorded on the same computer, because they are matched by clock time.
+- Keep only one recording in each date folder. For a second recording on the same day, use a new folder name in both pipelines, such as `12-15-2026 run 2`. Otherwise the time axis covers both recordings and the gap between them.
+- Use the same date folder name in both pipelines. If the names do not match, the script gives no warning and uses only its own log's times, so the process and topic plots do not line up.
+- Record the process and topic logs on the same computer. They are matched by clock time, so any difference between two computers' clocks becomes an error in the plots. For this reason, `proc_jetson` logs are not used to find the time range.
 - CPU time is logged in whole seconds, so one second of CPU time in a 15-second bar has a height of 0.067. Small processes look blocky. Longer bars are smoother.
 - Only the top 40 processes are logged. A process missing from a snapshot is drawn as using no CPU.
 - A last block shorter than `barSeconds` is not drawn as a bar.
@@ -52,6 +53,8 @@ If several processes have the same name, their CPU times are added together.
 |---|---|
 | MATLAB cannot find the `proc_by_cpu` file | Check `csvFile`, and check that MATLAB's current folder is this one |
 | MATLAB cannot find the `proc_by_mem` file | Copy the memory log with the same date and time into the same folder |
+| The time axis is much longer than the recording | The date folder holds more than one recording. Move the second one to its own folder in both pipelines |
+| The process and topic plots do not line up | Check that both logs are in date folders with exactly the same name |
 | `No ROS2 processes found` | Nothing in the log was started with `ros2`. This is expected for the Jetson log from 08-12-2026 |
 
 Other plots that could be added are described at the end of [REFACTOR_PLAN_PROCESSES.md](../Refactor%20Files/REFACTOR_PLAN_PROCESSES.md).
