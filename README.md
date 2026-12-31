@@ -30,6 +30,7 @@ Leo Rover Files/
 │   ├── plotRos2Hz.m         logs → plots
 │   ├── topic_groups.csv     which topics are plotted together
 │   └── README.md            instructions
+├── EXPERIMENT_CHECKLIST.md  what to do before, during and after a run on the rover
 ├── sharedTimeRange.m        finds the time range shared by the process and topic plots
 ├── Old Files/               the previous, more complex version of both pipelines
 └── Refactor Files/
@@ -45,6 +46,8 @@ Write Up/
 MATLAB R2025a or newer (tested on R2026b). No toolboxes are needed.
 
 ## Quick start
+
+To record new data on the rover, follow the [experiment checklist](Leo%20Rover%20Files/EXPERIMENT_CHECKLIST.md).
 
 Before plotting, put the logs in the right folders so that the process and topic plots line up:
 
